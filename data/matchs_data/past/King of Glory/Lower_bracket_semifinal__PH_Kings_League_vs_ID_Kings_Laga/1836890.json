@@ -1,0 +1,193 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1836890,
+        "NOM": "Lower_bracket_semifinal__PH_Kings_League_vs_ID_Kings_Laga",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "06:40:59",
+        "DATE DE FIN": "2026-11-28",
+        "HEURE DE FIN": "10:17:21",
+        "DATE DE MODIFICATION": "2026-11-18",
+        "HEURE DE MODIFICATION": "07:58:31",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19714,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 9,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "06:40:59",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "06:41:09",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139668,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19715,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2206,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "06:41:13",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "07:17:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139670,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19716,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1956,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "07:28:17",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "08:00:53",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139668,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19717,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1251,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "08:14:55",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "08:35:47",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139670,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19718,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1462,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "08:45:15",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "09:09:38",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139670,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19719,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 6,
+            "STATUT": "finished",
+            "LONGUEUR": 1281,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "09:20:55",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "09:42:17",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139668,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19720,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 7,
+            "STATUT": "finished",
+            "LONGUEUR": 924,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "10:01:57",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "10:17:21",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139670,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139668,
+            "NOM": "PH Kings League",
+            "LOCALISATION": "PH",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:18:08"
+        },
+        {
+            "ID": 139670,
+            "NOM": "ID Kings Laga",
+            "LOCALISATION": "ID",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:18:11"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139668
+        },
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 139670
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22495,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "MY",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-27",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-11-29",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-11-27",
+        "HEURE DE MODIFICATION": "07:18:11",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11221,
+        "NOM": "Nation Clash 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-20",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-11-29",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-11-18",
+        "HEURE DE MODIFICATION": "07:58:31"
+    }
+}

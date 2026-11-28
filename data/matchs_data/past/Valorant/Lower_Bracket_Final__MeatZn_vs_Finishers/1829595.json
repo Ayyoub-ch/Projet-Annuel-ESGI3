@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1829595,
+        "NOM": "Lower_Bracket_Final__MeatZn_vs_Finishers",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.09",
+            "current": false
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "08:02:05",
+        "DATE DE FIN": "2026-11-28",
+        "HEURE DE FIN": "11:11:48",
+        "DATE DE MODIFICATION": "2026-11-22",
+        "HEURE DE MODIFICATION": "16:05:29",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53335,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3176,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "08:02:05",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "08:55:02",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139651,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53336,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3600,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "09:03:41",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "10:03:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139553,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53337,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3244,
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "10:17:44",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "11:11:49",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139553,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139553,
+            "NOM": "MeatZn",
+            "LOCALISATION": "AU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:04:41"
+        },
+        {
+            "ID": 139651,
+            "NOM": "Finishers",
+            "LOCALISATION": "AU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:14:17"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139553
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139651
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22512,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "OCE",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-25",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-11-29",
+        "HEURE DE FIN": "11:00:00",
+        "DATE DE MODIFICATION": "2026-11-25",
+        "HEURE DE MODIFICATION": "10:23:07",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11232,
+        "NOM": "Pacific Kickoff: Oceania - Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-25",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-11-29",
+        "HEURE DE FIN": "11:00:00",
+        "DATE DE MODIFICATION": "2026-11-22",
+        "HEURE DE MODIFICATION": "16:05:29"
+    }
+}
