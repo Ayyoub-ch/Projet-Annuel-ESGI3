@@ -3,7 +3,10 @@
         "ID": 1841666,
         "NOM": "Upper_Bracket_Semifinal_1__Fourdaboy_vs_GODX",
         "JEU VIDEO": "Valorant",
-        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
         "STATUT": "finished",
         "NOMBRE DE PARTIE": 3,
         "DATE DE DEBUT": "2026-11-28",
@@ -22,14 +25,14 @@
     "PARTIES": [
         {
             "ID": 53733,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 1,
             "STATUT": "finished",
             "LONGUEUR": "Pas de longueur disponible",
-            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
-            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
-            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
-            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "11:00:00",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "12:00:00",
             "DETAIL STAT": true,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 139571,
@@ -37,14 +40,14 @@
         },
         {
             "ID": 53734,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 2,
             "STATUT": "finished",
             "LONGUEUR": "Pas de longueur disponible",
-            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
-            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
-            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
-            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DATE DE DEBUT DE PARTIE": "2026-11-28",
+            "HEURE DE DEBUT DE PARTIE": "12:10:00",
+            "DATE DE FIN DE PARTIE": "2026-11-28",
+            "HEURE DE FIN DE PARTIE": "13:00:00",
             "DETAIL STAT": true,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 139571,
@@ -57,16 +60,16 @@
             "NOM": "Fourdaboy",
             "LOCALISATION": "TH",
             "ACRONYME": null,
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:34:53"
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:46:23"
         },
         {
             "ID": 139571,
             "NOM": "GODX",
             "LOCALISATION": "TH",
             "ACRONYME": null,
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:25:24"
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:07:18"
         }
     ],
     "RESULTATS": [
@@ -92,8 +95,8 @@
         "HEURE DE DEBUT": "11:00:00",
         "DATE DE FIN": "2026-11-30",
         "HEURE DE FIN": "19:00:00",
-        "DATE DE MODIFICATION": "2026-11-28",
-        "HEURE DE MODIFICATION": "14:38:56",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "11:07:18",
         "STATS DETAILLEES": true,
         "LIVE SUPPORT": false
     },

@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1817120,
+        "NOM": "Round_3__FUT_vs_AST",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-29",
+        "HEURE DE DEBUT": "10:26:43",
+        "DATE DE FIN": "2026-11-29",
+        "HEURE DE FIN": "12:19:47",
+        "DATE DE MODIFICATION": "2026-11-16",
+        "HEURE DE MODIFICATION": "16:24:28",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": true,
+            "OUVERTURE": "2026-11-29T10:10:00.000000Z"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 239819,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3049,
+            "DATE DE DEBUT DE PARTIE": "2026-11-29",
+            "HEURE DE DEBUT DE PARTIE": "10:26:43",
+            "DATE DE FIN DE PARTIE": "2026-11-29",
+            "HEURE DE FIN DE PARTIE": "11:17:33",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136955,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 239820,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2478,
+            "DATE DE DEBUT DE PARTIE": "2026-11-29",
+            "HEURE DE DEBUT DE PARTIE": "11:38:29",
+            "DATE DE FIN DE PARTIE": "2026-11-29",
+            "HEURE DE FIN DE PARTIE": "12:19:47",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136955,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136955,
+            "NOM": "FUT Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FUT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:42:40"
+        },
+        {
+            "ID": 3209,
+            "NOM": "Astralis",
+            "LOCALISATION": "DK",
+            "ACRONYME": "AST",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:05:00"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 136955
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 3209
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22473,
+        "NOM": "Stage 2",
+        "TYPE": "offline",
+        "PAYS": "SG",
+        "REGION": "ASIA",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-01",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-11-28",
+        "HEURE DE MODIFICATION": "08:24:36",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": true
+    },
+    "LIGUE": {
+        "ID": 4163,
+        "NOM": "PGL Major",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "14:52:26"
+    },
+    "SERIE": {
+        "ID": 11176,
+        "NOM": "Singapore 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-23",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-11-16",
+        "HEURE DE MODIFICATION": "16:24:28"
+    }
+}

@@ -41,7 +41,7 @@
         {
             "NOM": "Elimination Match: EAC vs FOR",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -51,33 +51,8 @@
             "HEURE DE DEBUT": "2026-11-29",
             "DATE DE FIN": "2026-11-29",
             "HEURE DE FIN": "2026-11-29",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:57:30",
-            "PRIZEPOOL": "Prizepool du tournoi inconnu",
-            "SLUG": "cs-go-united21-59-2026-group-c",
-            "TIER": "d",
-            "STATISTIQUES DETAILLEES": false,
-            "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/united21_en"
-            }
-        },
-        {
-            "NOM": "Decider Match: PRD vs TBD",
-            "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
-            "LIVE SUPPORTÉ": false,
-            "TYPE DE MATCH": "best_of",
-            "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-02",
-            "HEURE PRÉVUE": "09:00:00",
-            "DATE DE DEBUT": "2026-12-02",
-            "HEURE DE DEBUT": "2026-12-02",
-            "DATE DE FIN": "2026-12-02",
-            "HEURE DE FIN": "2026-12-02",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:58:28",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:30:50",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-59-2026-group-c",
             "TIER": "d",
@@ -137,6 +112,31 @@
                 "LANGUE": "en",
                 "LIEN BRUTE": "https://kick.com/united21_en"
             }
+        },
+        {
+            "NOM": "Decider Match: PRD vs EAC",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-02",
+            "HEURE PRÉVUE": "09:00:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:17:18",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-united21-59-2026-group-c",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
         }
     ],
     "EQUIPES": [
@@ -160,8 +160,8 @@
             "ID": 138685,
             "NOM": "Esport Academy Copenhagen",
             "LOCALISATION": "DK",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:01:18",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:53:43",
             "ACRONYME": "EAC"
         },
         {
@@ -334,8 +334,8 @@
                 "NOM": "Esport Academy Copenhagen",
                 "LOCALISATION": "DK",
                 "ACRONYME": "EAC",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:01:18"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:53:43"
             },
             "JOUEURS": [
                 {
@@ -348,8 +348,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "DK",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
-                    "HEURE DE LA DERNIERE MODIFICATION": "07:32:35"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:44"
                 },
                 {
                     "ID": 55886,

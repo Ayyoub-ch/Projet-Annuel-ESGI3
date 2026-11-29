@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "14:30:00",
         "DATE DE FIN": "2026-11-30",
         "HEURE DE FIN": "17:30:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
-        "HEURE DE LA DERNIERE MODIFICATION": "16:21:26",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+        "HEURE DE LA DERNIERE MODIFICATION": "16:31:37",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -91,7 +91,7 @@
         {
             "NOM": "Elimination match: MISA vs FF",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2026-11-29",
             "HEURE DE FIN": "2026-11-29",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:29:56",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:39:18",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-emea-kickoff-turkiye-qualifier-2027-group-a",
             "TIER": "c",
@@ -110,11 +110,11 @@
             "INFO DE STREAMING": {
                 "MAIN": false,
                 "LANGUE": "tr",
-                "LIEN BRUTE": "https://www.youtube.com/@VALORANTChallengersTR/live"
+                "LIEN BRUTE": "https://www.youtube.com/watch?v=UtdacSd5ar0"
             }
         },
         {
-            "NOM": "Decider match: TT vs TBD",
+            "NOM": "Decider match: TT vs FF",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -126,8 +126,8 @@
             "HEURE DE DEBUT": "2026-11-30",
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:21:26",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:22:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-emea-kickoff-turkiye-qualifier-2027-group-a",
             "TIER": "c",
@@ -160,8 +160,8 @@
             "ID": 137017,
             "NOM": "Misa Esports",
             "LOCALISATION": "TR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-24",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:38:52",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:31:37",
             "ACRONYME": "MISA"
         },
         {
@@ -334,8 +334,8 @@
                 "NOM": "Misa Esports",
                 "LOCALISATION": "TR",
                 "ACRONYME": "MISA",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-24",
-                "HEURE DE LA DERNIERE MODIFICATION": "16:38:52"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:31:37"
             },
             "JOUEURS": [
                 {
@@ -415,6 +415,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-23",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:36:00"
+                },
+                {
+                    "ID": 69208,
+                    "PSEUDO": "MISA rezzy",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:31:37"
                 }
             ]
         },
