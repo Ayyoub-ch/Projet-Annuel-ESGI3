@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1036381,
+        "ARBITRE": null,
+        "ZONE": "UTC",
+        "DATE": "2023-06-20",
+        "HEURE": "15:30:00",
+        "HORODATAGE": 28121250
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": 28121250,
+        "DEUXIEME PERIODE": 28121310
+    },
+    "STADE": {
+        "ID": null,
+        "NOM": "Milliy Stadion",
+        "VILLE": "Tashkent"
+    },
+    "STATUT": {
+        "RESULTAT": "Match Finished",
+        "TEMPS ECOULE": 90,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 1008,
+        "NOM": "CAFA Nations Cup",
+        "PAYS": "World",
+        "SAISON": 2023,
+        "TOUR": "Final",
+        "CLASSEMENT EXISTANT": false
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 1568,
+            "NOM": "Uzbekistan",
+            "VAINQUEUR": false
+        },
+        "VISITEURS": {
+            "ID": 22,
+            "NOM": "Iran",
+            "VAINQUEUR": true
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 1
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

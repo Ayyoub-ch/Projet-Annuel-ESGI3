@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 933464,
+        "ARBITRE": null,
+        "ZONE": "UTC",
+        "DATE": "2022-09-16",
+        "HEURE": "15:00:00",
+        "HORODATAGE": 27722340
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": null,
+        "DEUXIEME PERIODE": null
+    },
+    "STADE": {
+        "ID": null,
+        "NOM": "Nuevo Estadio de Ebebiyín",
+        "VILLE": "Ebebiyín"
+    },
+    "STATUT": {
+        "RESULTAT": "Walkover",
+        "TEMPS ECOULE": null,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 20,
+        "NOM": "CAF Confederation Cup",
+        "PAYS": "World",
+        "SAISON": 2022,
+        "TOUR": "1st Preliminary Round",
+        "CLASSEMENT EXISTANT": false
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 19870,
+            "NOM": "Inter Litoral",
+            "VAINQUEUR": null
+        },
+        "VISITEURS": {
+            "ID": 8113,
+            "NOM": "St Michel United",
+            "VAINQUEUR": null
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 0
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

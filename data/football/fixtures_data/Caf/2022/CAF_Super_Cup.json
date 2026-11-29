@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 884768,
+        "ARBITRE": "M. Ghorbal",
+        "ZONE": "UTC",
+        "DATE": "2022-09-10",
+        "HEURE": "19:00:00",
+        "HORODATAGE": 27713940
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": 27713940,
+        "DEUXIEME PERIODE": 27714000
+    },
+    "STADE": {
+        "ID": 1103,
+        "NOM": "Stade Prince Moulay Abdallah",
+        "VILLE": "Rabat"
+    },
+    "STATUT": {
+        "RESULTAT": "Match Finished",
+        "TEMPS ECOULE": 90,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 533,
+        "NOM": "CAF Super Cup",
+        "PAYS": "World",
+        "SAISON": 2022,
+        "TOUR": "Final",
+        "CLASSEMENT EXISTANT": false
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 968,
+            "NOM": "Wydad AC",
+            "VAINQUEUR": false
+        },
+        "VISITEURS": {
+            "ID": 962,
+            "NOM": "Renaissance Berkane",
+            "VAINQUEUR": true
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 2
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

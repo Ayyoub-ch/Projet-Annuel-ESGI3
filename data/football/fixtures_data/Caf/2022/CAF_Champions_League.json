@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1028260,
+        "ARBITRE": "B. Tessema",
+        "ZONE": "UTC",
+        "DATE": "2023-06-11",
+        "HEURE": "19:00:00",
+        "HORODATAGE": 28108500
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": 28108500,
+        "DEUXIEME PERIODE": 28108560
+    },
+    "STADE": {
+        "ID": 1099,
+        "NOM": "Stade Mohamed V",
+        "VILLE": "Casablanca"
+    },
+    "STATUT": {
+        "RESULTAT": "Match Finished",
+        "TEMPS ECOULE": 90,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 12,
+        "NOM": "CAF Champions League",
+        "PAYS": "World",
+        "SAISON": 2022,
+        "TOUR": "Final",
+        "CLASSEMENT EXISTANT": true
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 968,
+            "NOM": "Wydad AC",
+            "VAINQUEUR": null
+        },
+        "VISITEURS": {
+            "ID": 1577,
+            "NOM": "Al Ahly",
+            "VAINQUEUR": null
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 1,
+        "VISITEURS": 1
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

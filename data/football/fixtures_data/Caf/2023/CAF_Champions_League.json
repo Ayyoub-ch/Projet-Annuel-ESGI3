@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1098362,
+        "ARBITRE": null,
+        "ZONE": "UTC",
+        "DATE": "2023-08-25",
+        "HEURE": "15:30:00",
+        "HORODATAGE": 28216290
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": null,
+        "DEUXIEME PERIODE": null
+    },
+    "STADE": {
+        "ID": 197,
+        "NOM": "Stade de l'Amitié",
+        "VILLE": "Cotonou"
+    },
+    "STATUT": {
+        "RESULTAT": "Walkover",
+        "TEMPS ECOULE": null,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 12,
+        "NOM": "CAF Champions League",
+        "PAYS": "World",
+        "SAISON": 2023,
+        "TOUR": "1st Preliminary Round",
+        "CLASSEMENT EXISTANT": true
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 22006,
+            "NOM": "ASGNN",
+            "VAINQUEUR": null
+        },
+        "VISITEURS": {
+            "ID": 13978,
+            "NOM": "Douanes",
+            "VAINQUEUR": null
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 0
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1316319,
+        "ARBITRE": "V. Amedome",
+        "ZONE": "UTC",
+        "DATE": "2024-11-23",
+        "HEURE": "17:00:00",
+        "HORODATAGE": 28873020
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": 28873020,
+        "DEUXIEME PERIODE": 28873080
+    },
+    "STADE": {
+        "ID": null,
+        "NOM": "Stade Ben Ahmed El Abdi",
+        "VILLE": "Mazghan"
+    },
+    "STATUT": {
+        "RESULTAT": "Match Finished",
+        "TEMPS ECOULE": 90,
+        "EXTRAT": 7
+    },
+    "LIGUE": {
+        "ID": 1164,
+        "NOM": "CAF Women's Champions League",
+        "PAYS": "World",
+        "SAISON": 2024,
+        "TOUR": "Final",
+        "CLASSEMENT EXISTANT": false
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 25379,
+            "NOM": "FAR Rabat W",
+            "VAINQUEUR": false
+        },
+        "VISITEURS": {
+            "ID": 25380,
+            "NOM": "TP Mazembe W",
+            "VAINQUEUR": true
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 1
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

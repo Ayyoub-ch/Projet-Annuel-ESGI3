@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1239851,
+        "ARBITRE": null,
+        "ZONE": "UTC",
+        "DATE": "2024-08-25",
+        "HEURE": "16:00:00",
+        "HORODATAGE": 28743360
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": null,
+        "DEUXIEME PERIODE": null
+    },
+    "STADE": {
+        "ID": 1064,
+        "NOM": "Stade 26 Mars",
+        "VILLE": "Bamako"
+    },
+    "STATUT": {
+        "RESULTAT": "Walkover",
+        "TEMPS ECOULE": null,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 12,
+        "NOM": "CAF Champions League",
+        "PAYS": "World",
+        "SAISON": 2024,
+        "TOUR": "1st Preliminary Round",
+        "CLASSEMENT EXISTANT": true
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 8060,
+            "NOM": "Djoliba",
+            "VAINQUEUR": null
+        },
+        "VISITEURS": {
+            "ID": 104,
+            "NOM": "RED Star FC 93",
+            "VAINQUEUR": null
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 0
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}

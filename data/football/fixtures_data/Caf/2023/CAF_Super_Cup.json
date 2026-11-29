@@ -1,0 +1,66 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1034479,
+        "ARBITRE": "P. Atcho",
+        "ZONE": "UTC",
+        "DATE": "2023-09-15",
+        "HEURE": "18:00:00",
+        "HORODATAGE": 28246680
+    },
+    "PERIODES": {
+        "PREMIERE PERIODE": 28246680,
+        "DEUXIEME PERIODE": 28246740
+    },
+    "STADE": {
+        "ID": null,
+        "NOM": "King Fahd International Stadium",
+        "VILLE": "Riyadh"
+    },
+    "STATUT": {
+        "RESULTAT": "Match Finished",
+        "TEMPS ECOULE": 90,
+        "EXTRAT": null
+    },
+    "LIGUE": {
+        "ID": 533,
+        "NOM": "CAF Super Cup",
+        "PAYS": "World",
+        "SAISON": 2023,
+        "TOUR": "Final",
+        "CLASSEMENT EXISTANT": false
+    },
+    "EQUIPES": {
+        "LOCAUX": {
+            "ID": 1577,
+            "NOM": "Al Ahly",
+            "VAINQUEUR": false
+        },
+        "VISITEURS": {
+            "ID": 910,
+            "NOM": "USM Alger",
+            "VAINQUEUR": true
+        }
+    },
+    "BUTS": {
+        "LOCAUX": 0,
+        "VISITEURS": 1
+    },
+    "SCORES": {
+        "MI-TEMPS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "TEMPS PLEIN": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "EXTRA": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "PENALTY": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        }
+    }
+}
