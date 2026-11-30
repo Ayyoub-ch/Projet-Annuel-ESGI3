@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "05:00:00",
         "DATE DE FIN": "2026-12-13",
         "HEURE DE FIN": "19:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
-        "HEURE DE LA DERNIERE MODIFICATION": "11:06:17",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+        "HEURE DE LA DERNIERE MODIFICATION": "08:02:03",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Round 1: BOOM vs BMG",
+            "NOM": "Round 1: BOOM Esports VN vs BMG",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-03",
             "DATE DE FIN": "2026-12-03",
             "HEURE DE FIN": "2026-12-03",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:25:15",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:00:56",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "kog-arena-of-valor-international-championship-2026-group-stage",
             "TIER": "b",
@@ -852,8 +852,8 @@
             "ID": 133856,
             "NOM": "Deep Cross Gaming",
             "LOCALISATION": "TW",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-10-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:27:03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:00:41",
             "ACRONYME": "DCG"
         },
         {
@@ -884,17 +884,9 @@
             "ID": 133968,
             "NOM": "WANIN Flash Wolves",
             "LOCALISATION": "TW",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-10-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:35:54",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:00:43",
             "ACRONYME": "FW"
-        },
-        {
-            "ID": 135682,
-            "NOM": "BOOM Esports",
-            "LOCALISATION": "ID",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:21:32",
-            "ACRONYME": "BOOM"
         },
         {
             "ID": 135987,
@@ -908,8 +900,8 @@
             "ID": 135988,
             "NOM": "ANK Gaming",
             "LOCALISATION": "TW",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-10-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:35:53",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:02:03",
             "ACRONYME": null
         },
         {
@@ -967,6 +959,14 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
             "HEURE DE LA DERNIERE MODIFICATION": "08:11:19",
             "ACRONYME": "SOL"
+        },
+        {
+            "ID": 139175,
+            "NOM": "BOOM Esports VN",
+            "LOCALISATION": "VN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:00:43",
+            "ACRONYME": null
         }
     ],
     "MEMBRES DE L'EQUIPE": [
@@ -1053,10 +1053,76 @@
                 "NOM": "Deep Cross Gaming",
                 "LOCALISATION": "TW",
                 "ACRONYME": "DCG",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-10-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:27:03"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:00:41"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 59491,
+                    "PSEUDO": "Xcen",
+                    "ROLE": "jun",
+                    "PRENOM": "Chen-Kai",
+                    "NOM": "Wei",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": "2008-12-20",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:41"
+                },
+                {
+                    "ID": 62406,
+                    "PSEUDO": "XinChen",
+                    "ROLE": "mid",
+                    "PRENOM": "Liang-chen",
+                    "NOM": "He",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-11-17",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:41"
+                },
+                {
+                    "ID": 64425,
+                    "PSEUDO": "Weiyu",
+                    "ROLE": null,
+                    "PRENOM": "Liu",
+                    "NOM": "Wei-yu",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:40"
+                },
+                {
+                    "ID": 64427,
+                    "PSEUDO": "YouLun",
+                    "ROLE": null,
+                    "PRENOM": "Chen",
+                    "NOM": "Yu-lun",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-07-19",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:41"
+                },
+                {
+                    "ID": 64428,
+                    "PSEUDO": "Yaooo",
+                    "ROLE": null,
+                    "PRENOM": "Liu",
+                    "NOM": "Po-yao",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:41"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -1295,21 +1361,76 @@
                 "NOM": "WANIN Flash Wolves",
                 "LOCALISATION": "TW",
                 "ACRONYME": "FW",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-10-10",
-                "HEURE DE LA DERNIERE MODIFICATION": "19:35:54"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
             },
-            "JOUEURS": []
-        },
-        {
-            "EQUIPE": {
-                "ID": 135682,
-                "NOM": "BOOM Esports",
-                "LOCALISATION": "ID",
-                "ACRONYME": "BOOM",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
-                "HEURE DE LA DERNIERE MODIFICATION": "08:21:32"
-            },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 51495,
+                    "PSEUDO": "NaiLiu",
+                    "ROLE": null,
+                    "PRENOM": "Zi-Xiu",
+                    "NOM": "Wang",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-08-18",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:42"
+                },
+                {
+                    "ID": 51496,
+                    "PSEUDO": "Zhan",
+                    "ROLE": null,
+                    "PRENOM": "Che-jui",
+                    "NOM": "Chan",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-07-07",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:42"
+                },
+                {
+                    "ID": 51497,
+                    "PSEUDO": "Zhenzhe",
+                    "ROLE": null,
+                    "PRENOM": "Cheng-tze",
+                    "NOM": "Tsai ",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-05-02",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+                },
+                {
+                    "ID": 51498,
+                    "PSEUDO": "Yuxiang",
+                    "ROLE": null,
+                    "PRENOM": "Yu-hsiang",
+                    "NOM": "Hsia ",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-06-14",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:42"
+                },
+                {
+                    "ID": 57818,
+                    "PSEUDO": "WeiZ",
+                    "ROLE": null,
+                    "PRENOM": "Wei-che",
+                    "NOM": "Lin ",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-05-04",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:42"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -1407,10 +1528,89 @@
                 "NOM": "ANK Gaming",
                 "LOCALISATION": "TW",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-10-10",
-                "HEURE DE LA DERNIERE MODIFICATION": "19:35:53"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 57671,
+                    "PSEUDO": "LiTing",
+                    "ROLE": null,
+                    "PRENOM": "Li-Ting",
+                    "NOM": "Lo",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-05-05",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
+                },
+                {
+                    "ID": 62539,
+                    "PSEUDO": "Tao",
+                    "ROLE": null,
+                    "PRENOM": "Tao",
+                    "NOM": "Ching-tang",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
+                },
+                {
+                    "ID": 64431,
+                    "PSEUDO": "WeiT",
+                    "ROLE": null,
+                    "PRENOM": "Ma",
+                    "NOM": "Wei-ting",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:02"
+                },
+                {
+                    "ID": 64432,
+                    "PSEUDO": "Long",
+                    "ROLE": null,
+                    "PRENOM": "Tsai",
+                    "NOM": "Ching-lung",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
+                },
+                {
+                    "ID": 64433,
+                    "PSEUDO": "GuoGuy",
+                    "ROLE": null,
+                    "PRENOM": "Yu-hsiang",
+                    "NOM": "Ku",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
+                },
+                {
+                    "ID": 64434,
+                    "PSEUDO": "BUU",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:02:03"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -1987,6 +2187,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
                     "HEURE DE LA DERNIERE MODIFICATION": "08:11:19"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139175,
+                "NOM": "BOOM Esports VN",
+                "LOCALISATION": "VN",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 51473,
+                    "PSEUDO": "Tama",
+                    "ROLE": null,
+                    "PRENOM": "Võ",
+                    "NOM": "Minh Ân",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-02",
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": false,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+                },
+                {
+                    "ID": 59275,
+                    "PSEUDO": "Anne",
+                    "ROLE": null,
+                    "PRENOM": "Lê Hữu",
+                    "NOM": "Phước",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-04-30",
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+                },
+                {
+                    "ID": 64451,
+                    "PSEUDO": "Failure",
+                    "ROLE": null,
+                    "PRENOM": "Nguyễn Ngọc ",
+                    "NOM": "Phát",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+                },
+                {
+                    "ID": 67612,
+                    "PSEUDO": "ĐứcTiệp",
+                    "ROLE": null,
+                    "PRENOM": "Nguyễn Đức",
+                    "NOM": "Tiệp",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+                },
+                {
+                    "ID": 68162,
+                    "PSEUDO": "VinhHoang",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
                 }
             ]
         }
