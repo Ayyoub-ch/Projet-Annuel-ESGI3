@@ -18,8 +18,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 
 
-# Ligues déja faites : 12, 20, 533
-caf_leagues = [1008, 973, 1015, 1164]
+# Ligues déja faites : 
+caf_leagues = [12, 20, 533, 1008, 973, 1015, 1164]
 seasons = [2022,2023,2024]
 
 
@@ -68,6 +68,9 @@ for caf_league in caf_leagues:
 
         if not isinstance(caf_leagues_data, list):
             raise ValueError("La propriété 'response' de l'API n'est pas une liste.")
+
+        matchs_metadata = []
+        chemin_fichier_json = None
 
         for caf_league_data in caf_leagues_data:
             if not isinstance(caf_league_data, dict):
@@ -177,7 +180,7 @@ for caf_league in caf_leagues:
             penalty_away = penalty.get("away")
             
             nom_dossier = nom_league.replace("/", "_").replace(":", "_").replace(" ", "_")
-            dossier_team = os.path.join(DOSSIER_PRINCIPAL, str(saison_league))
+            dossier_team = os.path.join(DOSSIER_PRINCIPAL, nom_dossier, str(saison_league))
             os.makedirs(dossier_team, exist_ok=True)
 
             chemin_fichier_json = os.path.join(dossier_team, f"{nom_dossier}.json")
@@ -250,10 +253,17 @@ for caf_league in caf_leagues:
                 }
             }
 
+            matchs_metadata.append(metadata)
+
+        if matchs_metadata:
             try:
                 with open(chemin_fichier_json, "w", encoding="utf-8") as f:
-                    json.dump(metadata, f, ensure_ascii=False, indent=4)
-                print(f"Match de la  '{nom_league}' (SAISON {season}) (ID {caf_league}) sauvegardée dans '{chemin_fichier_json}'")
+                    json.dump(matchs_metadata, f, ensure_ascii=False, indent=4)
+                print(
+                    f"{len(matchs_metadata)} matchs de la ligue '{nom_league}' "
+                    f"(SAISON {season}) (ID {caf_league}) sauvegardés dans "
+                    f"'{chemin_fichier_json}'"
+                )
             except OSError as e:
                 print(f"Erreur lors de la sauvegarde de la ligue '{caf_league}' : {e}")
 

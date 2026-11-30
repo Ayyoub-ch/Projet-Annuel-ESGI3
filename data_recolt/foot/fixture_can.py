@@ -69,6 +69,9 @@ for can_league in can_leagues:
         if not isinstance(can_leagues_data, list):
             raise ValueError("La propriété 'response' de l'API n'est pas une liste.")
 
+        matchs_metadata = []
+        chemin_fichier_json = None
+                
         for can_league_data in can_leagues_data:
             if not isinstance(can_league_data, dict):
                 print(f"Entrée de ligue ignorée car elle n'est pas un objet : {can_league_data}")
@@ -177,7 +180,7 @@ for can_league in can_leagues:
             penalty_away = penalty.get("away")
             
             nom_dossier = nom_league.replace("/", "_").replace(":", "_").replace(" ", "_")
-            dossier_team = os.path.join(DOSSIER_PRINCIPAL, str(saison_league))
+            dossier_team = os.path.join(DOSSIER_PRINCIPAL, nom_dossier, str(saison_league))
             os.makedirs(dossier_team, exist_ok=True)
 
             chemin_fichier_json = os.path.join(dossier_team, f"{nom_dossier}.json")
@@ -249,10 +252,16 @@ for can_league in can_leagues:
                     },
                 }
             }
-
-            try:
-                with open(chemin_fichier_json, "w", encoding="utf-8") as f:
-                    json.dump(metadata, f, ensure_ascii=False, indent=4)
-                print(f"Match de la  '{nom_league}' (SAISON {season}) (ID {can_league}) sauvegardée dans '{chemin_fichier_json}'")
-            except OSError as e:
-                print(f"Erreur lors de la sauvegarde de la ligue '{can_league}' : {e}")
+            matchs_metadata.append(metadata)
+            
+            if matchs_metadata:
+                try:
+                    with open(chemin_fichier_json, "w", encoding="utf-8") as f:
+                        json.dump(matchs_metadata, f, ensure_ascii=False, indent=4)
+                    print(
+                        f"{len(matchs_metadata)} matchs de la ligue '{nom_league}' "
+                        f"(SAISON {season}) (ID {can_league}) sauvegardés dans "
+                        f"'{chemin_fichier_json}'"
+                    )
+                except OSError as e:
+                    print(f"Erreur lors de la sauvegarde de la ligue '{can_league}' : {e}")
