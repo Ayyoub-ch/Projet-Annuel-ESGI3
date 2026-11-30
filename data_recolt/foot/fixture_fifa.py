@@ -255,14 +255,14 @@ for fifa_league in fifa_leagues:
 
             matchs_metadata.append(metadata)
             
-            if matchs_metadata:
-                try:
-                    with open(chemin_fichier_json, "w", encoding="utf-8") as f:
-                        json.dump(matchs_metadata, f, ensure_ascii=False, indent=4)
-                    print(
-                        f"{len(matchs_metadata)} matchs de la ligue '{nom_league}' "
-                        f"(SAISON {season}) (ID {fifa_league}) sauvegardés dans "
-                        f"'{chemin_fichier_json}'"
-                    )
-                except OSError as e:
-                    print(f"Erreur lors de la sauvegarde de la ligue '{fifa_league}' : {e}")
+        if matchs_metadata:
+            try:
+                with open(chemin_fichier_json, "w", encoding="utf-8") as f:
+                    json.dump(matchs_metadata, f, ensure_ascii=False, indent=4)
+                print(
+                    f"{len(matchs_metadata)} matchs de la ligue '{nom_league}' "
+                    f"(SAISON {season}) (ID {fifa_league}) sauvegardés dans "
+                    f"'{chemin_fichier_json}'"
+                )
+            except OSError as e:
+                print(f"Erreur lors de la sauvegarde de la ligue '{fifa_league}' : {e}")
