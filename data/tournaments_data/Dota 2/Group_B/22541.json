@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-02",
         "HEURE DE FIN": "22:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-        "HEURE DE LA DERNIERE MODIFICATION": "16:56:06",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:04:43",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -52,7 +52,7 @@
             "DATE DE FIN": "2026-11-29",
             "HEURE DE FIN": "2026-11-29",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:54:50",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:05:08",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-4-2026-group-b",
             "TIER": "d",
@@ -66,7 +66,7 @@
         {
             "NOM": "HKR vs Troll Division",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -77,7 +77,7 @@
             "DATE DE FIN": "2026-11-29",
             "HEURE DE FIN": "2026-11-29",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:18:26",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:08:06",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-4-2026-group-b",
             "TIER": "d",
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:48:40",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:29:35",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-4-2026-group-b",
             "TIER": "d",
@@ -126,8 +126,8 @@
             "HEURE DE DEBUT": "2026-11-30",
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:00:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:30:03",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-4-2026-group-b",
             "TIER": "d",
@@ -410,8 +410,8 @@
             "ID": 139600,
             "NOM": "Red John",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:00:12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:04:43",
             "ACRONYME": null
         },
         {
@@ -426,8 +426,8 @@
             "ID": 139663,
             "NOM": "Troll Division",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:37:55",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:52:35",
             "ACRONYME": null
         },
         {
@@ -613,8 +613,8 @@
                 "NOM": "Red John",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "10:00:12"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                "HEURE DE LA DERNIERE MODIFICATION": "22:04:43"
             },
             "JOUEURS": [
                 {
@@ -631,6 +631,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "10:00:11"
                 },
                 {
+                    "ID": 35723,
+                    "PSEUDO": "Delight",
+                    "ROLE": "5",
+                    "PRENOM": "David",
+                    "NOM": "Fenko",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:04:20"
+                },
+                {
                     "ID": 38192,
                     "PSEUDO": "Panda",
                     "ROLE": "2",
@@ -642,6 +655,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
                     "HEURE DE LA DERNIERE MODIFICATION": "10:00:11"
+                },
+                {
+                    "ID": 42023,
+                    "PSEUDO": "johnnupro",
+                    "ROLE": "5",
+                    "PRENOM": "Oleg",
+                    "NOM": "Sheverda",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-05-21",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:04:21"
                 },
                 {
                     "ID": 46358,
@@ -681,6 +707,45 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
                     "HEURE DE LA DERNIERE MODIFICATION": "10:00:12"
+                },
+                {
+                    "ID": 55722,
+                    "PSEUDO": "hotoke",
+                    "ROLE": "3",
+                    "PRENOM": "Maxim",
+                    "NOM": "Azarov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:04:20"
+                },
+                {
+                    "ID": 61764,
+                    "PSEUDO": "Baymax",
+                    "ROLE": "5",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:04:43"
+                },
+                {
+                    "ID": 63768,
+                    "PSEUDO": "zuyzyan",
+                    "ROLE": "1",
+                    "PRENOM": "Andrey",
+                    "NOM": "Sukhar",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:04:20"
                 }
             ]
         },
@@ -767,8 +832,8 @@
                 "NOM": "Troll Division",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "12:37:55"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:52:35"
             },
             "JOUEURS": [
                 {
@@ -796,6 +861,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-25",
                     "HEURE DE LA DERNIERE MODIFICATION": "12:37:56"
+                },
+                {
+                    "ID": 52545,
+                    "PSEUDO": "tarpedka",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:52:35"
+                },
+                {
+                    "ID": 56139,
+                    "PSEUDO": "Vafelka",
+                    "ROLE": "4",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:52:34"
                 },
                 {
                     "ID": 69142,
