@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1841673,
+        "NOM": "Grand_Final__XE_vs_GODX",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "13:08:38",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "16:03:54",
+        "DATE DE MODIFICATION": "2026-11-28",
+        "HEURE DE MODIFICATION": "14:15:05",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53754,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 5487,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "13:08:38",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "14:40:05",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139571,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53755,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 764,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "15:13:40",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "15:26:24",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135281,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53756,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2248,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "15:26:26",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "16:03:55",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135281,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135281,
+            "NOM": "Xipto Esports",
+            "LOCALISATION": "PH",
+            "ACRONYME": "XE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:36:28"
+        },
+        {
+            "ID": 139571,
+            "NOM": "GODX",
+            "LOCALISATION": "TH",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:07:18"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135281
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139571
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22546,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": "TH",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 135281,
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "16:03:55",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11244,
+        "NOM": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-11-28",
+        "HEURE DE MODIFICATION": "14:15:05"
+    }
+}

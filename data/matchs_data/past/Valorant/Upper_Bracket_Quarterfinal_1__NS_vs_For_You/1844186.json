@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844186,
+        "NOM": "Upper_Bracket_Quarterfinal_1__NS_vs_For_You",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:11:04",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "10:38:47",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53842,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2138,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "08:11:05",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "08:46:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139688,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53843,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2336,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "09:01:32",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "09:40:29",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 132692,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53870,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2584,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "09:55:43",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "10:38:48",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 132692,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 132692,
+            "NOM": "Nongshim RedForce",
+            "LOCALISATION": "KR",
+            "ACRONYME": "NS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:23:41"
+        },
+        {
+            "ID": 139688,
+            "NOM": "For You",
+            "LOCALISATION": "KR",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:49:36"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 132692
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139688
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22549,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "KP",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "12:49:36",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11247,
+        "NOM": "Pacific Kickoff: Korea Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11"
+    }
+}

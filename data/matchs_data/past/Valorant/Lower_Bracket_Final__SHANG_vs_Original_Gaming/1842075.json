@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1842075,
+        "NOM": "Lower_Bracket_Final__SHANG_vs_Original_Gaming",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "11:21:14",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "14:25:46",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:53:11",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53790,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3210,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "11:21:14",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "12:14:44",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139680,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53791,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3721,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "12:14:47",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "13:16:49",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139515,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53792,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 4134,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "13:16:52",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "14:25:47",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139515,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139680,
+            "NOM": "SHANG",
+            "LOCALISATION": "VN",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:38:25"
+        },
+        {
+            "ID": 139515,
+            "NOM": "Original Gaming",
+            "LOCALISATION": "VN",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:34:08"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139680
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139515
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22547,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 130482,
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "16:04:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:53:11",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11245,
+        "NOM": "Pacific Kickoff: Vietnam Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "16:04:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:53:11"
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1842110,
+        "NOM": "Grand_Final__JL_vs_OAS",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "12:21:55",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "14:33:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:52:05",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53826,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2259,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "12:21:55",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "12:59:35",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138708,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53827,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2347,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "12:59:37",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "13:38:45",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129397,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53828,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3253,
+            "DATE DE DEBUT DE PARTIE": "2026-11-30",
+            "HEURE DE DEBUT DE PARTIE": "13:38:47",
+            "DATE DE FIN DE PARTIE": "2026-11-30",
+            "HEURE DE FIN DE PARTIE": "14:33:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129397,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138708,
+            "NOM": "Jade Lions",
+            "LOCALISATION": "PH",
+            "ACRONYME": "JL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:52:02"
+        },
+        {
+            "ID": 129397,
+            "NOM": "Oasis Gaming",
+            "LOCALISATION": "PH",
+            "ACRONYME": "OAS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:52:01"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138708
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129397
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22548,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 129397,
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "14:33:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:52:05",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11246,
+        "NOM": "Pacific Kickoff: Rest of SEA Closed Qualifier #1 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-28",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-11-30",
+        "HEURE DE FIN": "14:33:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "20:52:05"
+    }
+}

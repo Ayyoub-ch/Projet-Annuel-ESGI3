@@ -6,9 +6,9 @@
         "DATE DE DEBUT": "2026-11-30",
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-11-30",
-        "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:47:14",
+        "HEURE DE FIN": "20:13:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+        "HEURE DE LA DERNIERE MODIFICATION": "20:53:40",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,7 +16,7 @@
         {
             "NOM": "maybe vs SAW.Y",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -27,7 +27,7 @@
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:09:59",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:39:13",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-closed-qualifier-series-16-2026-play-in",
             "TIER": "d",
@@ -41,43 +41,18 @@
         {
             "NOM": "TS.A vs LT",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-11-30",
-            "HEURE PRÉVUE": "12:00:00",
+            "HEURE PRÉVUE": "13:00:00",
             "DATE DE DEBUT": "2026-11-30",
             "HEURE DE DEBUT": "2026-11-30",
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:28:09",
-            "PRIZEPOOL": "Prizepool du tournoi inconnu",
-            "SLUG": "cs-go-cct-europe-closed-qualifier-series-16-2026-play-in",
-            "TIER": "d",
-            "STATISTIQUES DETAILLEES": true,
-            "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs2"
-            }
-        },
-        {
-            "NOM": "DNT vs Honvéd",
-            "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
-            "LIVE SUPPORTÉ": false,
-            "TYPE DE MATCH": "best_of",
-            "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-11-30",
-            "HEURE PRÉVUE": "15:00:00",
-            "DATE DE DEBUT": "2026-11-30",
-            "HEURE DE DEBUT": "2026-11-30",
-            "DATE DE FIN": "2026-11-30",
-            "HEURE DE FIN": "2026-11-30",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:28:28",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:55:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-closed-qualifier-series-16-2026-play-in",
             "TIER": "d",
@@ -91,7 +66,7 @@
         {
             "NOM": "MOUZ.N vs SKR",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -102,7 +77,7 @@
             "DATE DE FIN": "2026-11-30",
             "HEURE DE FIN": "2026-11-30",
             "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:28:37",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:21:59",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-closed-qualifier-series-16-2026-play-in",
             "TIER": "d",
@@ -111,6 +86,31 @@
                 "MAIN": true,
                 "LANGUE": "en",
                 "LIEN BRUTE": "https://kick.com/cct_cs2"
+            }
+        },
+        {
+            "NOM": "DNT vs Honvéd",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-11-30",
+            "HEURE PRÉVUE": "16:00:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:45:21",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-cct-europe-closed-qualifier-series-16-2026-play-in",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/jester_andrew"
             }
         }
     ],
@@ -135,8 +135,8 @@
             "ID": 129160,
             "NOM": "MOUZ NXT",
             "LOCALISATION": "DE",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:45:06",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:50:44",
             "ACRONYME": "MOUZ.N"
         },
         {
@@ -151,16 +151,16 @@
             "ID": 135981,
             "NOM": "Donstu Esports",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:44:59",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:44:12",
             "ACRONYME": "DNT"
         },
         {
             "ID": 138899,
             "NOM": "maybe",
             "LOCALISATION": "UA",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:44:52",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:52:07",
             "ACRONYME": null
         },
         {
@@ -175,8 +175,8 @@
             "ID": 139491,
             "NOM": "Lunacy Team",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:44:58",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:44:13",
             "ACRONYME": "LT"
         }
     ],
@@ -341,8 +341,8 @@
                 "NOM": "MOUZ NXT",
                 "LOCALISATION": "DE",
                 "ACRONYME": "MOUZ.N",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:45:06"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:50:44"
             },
             "JOUEURS": [
                 {
@@ -355,8 +355,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "LV",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:45:01"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:50:40"
                 },
                 {
                     "ID": 55439,
@@ -368,8 +368,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "LV",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:45:05"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:50:43"
                 },
                 {
                     "ID": 61271,
@@ -381,8 +381,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "DK",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:45:05"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:50:44"
                 },
                 {
                     "ID": 61363,
@@ -394,8 +394,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "FR",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:45:06"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:50:44"
                 },
                 {
                     "ID": 69153,
@@ -407,8 +407,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "BE",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:45:06"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:50:44"
                 }
             ]
         },
@@ -495,8 +495,8 @@
                 "NOM": "Donstu Esports",
                 "LOCALISATION": "RU",
                 "ACRONYME": "DNT",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:44:59"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
             },
             "JOUEURS": [
                 {
@@ -509,8 +509,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:59"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
                 },
                 {
                     "ID": 47525,
@@ -522,8 +522,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:59"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
                 },
                 {
                     "ID": 59186,
@@ -535,8 +535,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:11"
                 },
                 {
                     "ID": 60005,
@@ -548,8 +548,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:59"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
                 },
                 {
                     "ID": 61608,
@@ -561,8 +561,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:59"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
                 }
             ]
         },
@@ -572,8 +572,8 @@
                 "NOM": "maybe",
                 "LOCALISATION": "UA",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:44:52"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:52:07"
             },
             "JOUEURS": [
                 {
@@ -586,8 +586,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "UA",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:52"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:52:07"
                 },
                 {
                     "ID": 53412,
@@ -599,8 +599,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "UA",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:51"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:52:07"
                 },
                 {
                     "ID": 66717,
@@ -612,8 +612,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "UA",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:51"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:52:06"
                 },
                 {
                     "ID": 66719,
@@ -625,8 +625,21 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "UA",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:52"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:52:07"
+                },
+                {
+                    "ID": 66720,
+                    "PSEUDO": "thirtythird",
+                    "ROLE": null,
+                    "PRENOM": "Denys",
+                    "NOM": "Tabaka",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:52:07"
                 },
                 {
                     "ID": 68947,
@@ -726,8 +739,8 @@
                 "NOM": "Lunacy Team",
                 "LOCALISATION": "RU",
                 "ACRONYME": "LT",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
             },
             "JOUEURS": [
                 {
@@ -740,8 +753,8 @@
                     "DATE DE NAISSANCE": "2003-03-04",
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
                 },
                 {
                     "ID": 36241,
@@ -753,8 +766,8 @@
                     "DATE DE NAISSANCE": "2004-12-19",
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
                 },
                 {
                     "ID": 54002,
@@ -766,8 +779,8 @@
                     "DATE DE NAISSANCE": "2004-05-21",
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
                 },
                 {
                     "ID": 56470,
@@ -779,8 +792,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
                 },
                 {
                     "ID": 67251,
@@ -792,8 +805,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
-                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:58"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:44:13"
                 }
             ]
         }
@@ -807,8 +820,8 @@
         "NOM": "Closed Qualifier: Series #16 2026",
         "ANNEE": 2026,
         "SAISON": null,
-        "DATE DE LA DERNIERE MODIFICATION": "2026-11-23",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:38:24",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+        "HEURE DE LA DERNIERE MODIFICATION": "20:53:40",
         "ID DU VAINQUEUR": null
     }
 }
