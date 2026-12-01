@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844188,
+        "NOM": "Upper_Bracket_Quarterfinal_3__VARREL_vs_DK",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "06:03:52",
+        "DATE DE FIN": "2026-12-01",
+        "HEURE DE FIN": "08:27:27",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53846,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2469,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "06:03:52",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "06:45:02",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 134426,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53847,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2521,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "06:59:12",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "07:41:13",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 132691,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53872,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1990,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "07:54:17",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "08:27:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 134426,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 134426,
+            "NOM": "VARREL",
+            "LOCALISATION": "JP",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:30:19"
+        },
+        {
+            "ID": 132691,
+            "NOM": "Dplus",
+            "LOCALISATION": "KR",
+            "ACRONYME": "DK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:23:47"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 134426
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 132691
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22549,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "KP",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "07:30:19",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11247,
+        "NOM": "Pacific Kickoff: Korea Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11"
+    }
+}

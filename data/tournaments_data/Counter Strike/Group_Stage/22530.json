@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-09",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:52:07",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:55:03",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,7 +16,7 @@
         {
             "NOM": "Round 1: HT vs BMB",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -26,16 +26,16 @@
             "HEURE DE DEBUT": "2026-12-01",
             "DATE DE FIN": "2026-12-01",
             "HEURE DE FIN": "2026-12-01",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:03:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:14:52",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-series-16-2026-group-stage",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs2"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/jester_andrew"
             }
         },
         {
@@ -51,16 +51,16 @@
             "HEURE DE DEBUT": "2026-12-01",
             "DATE DE FIN": "2026-12-01",
             "HEURE DE FIN": "2026-12-01",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:03:31",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:08:05",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-series-16-2026-group-stage",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs2"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/jester_andrew"
             }
         },
         {
@@ -76,16 +76,16 @@
             "HEURE DE DEBUT": "2026-12-01",
             "DATE DE FIN": "2026-12-01",
             "HEURE DE FIN": "2026-12-01",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:03:47",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:10:31",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-series-16-2026-group-stage",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs2"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/jester_andrew"
             }
         },
         {
@@ -101,16 +101,16 @@
             "HEURE DE DEBUT": "2026-12-01",
             "DATE DE FIN": "2026-12-01",
             "HEURE DE FIN": "2026-12-01",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:03:55",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:15:41",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-cct-europe-series-16-2026-group-stage",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs2"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/jester_andrew"
             }
         },
         {
@@ -892,8 +892,8 @@
             "ID": 136516,
             "NOM": "BASEMENT BOYS",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:24:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:55:01",
             "ACRONYME": "BMB"
         },
         {
@@ -1425,10 +1425,23 @@
                 "NOM": "BASEMENT BOYS",
                 "LOCALISATION": "RU",
                 "ACRONYME": "BMB",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:24:00"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:55:01"
             },
             "JOUEURS": [
+                {
+                    "ID": 19644,
+                    "PSEUDO": "neaLaN",
+                    "ROLE": null,
+                    "PRENOM": "Sanzhar",
+                    "NOM": "Ishkakov",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-08-06",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:55:00"
+                },
                 {
                     "ID": 30517,
                     "PSEUDO": "OWNER",

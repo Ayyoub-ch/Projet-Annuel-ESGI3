@@ -1,0 +1,121 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844189,
+        "NOM": "Upper_Bracket_Quarterfinal_4__KRX_vs_30_Attack",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "08:58:13",
+        "DATE DE FIN": "2026-12-01",
+        "HEURE DE FIN": "11:03:13",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53848,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3084,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "08:58:14",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "09:49:39",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130137,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53849,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3682,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "10:01:51",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "11:03:13",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130137,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 130137,
+            "NOM": "Kiwoom DRX",
+            "LOCALISATION": "KR",
+            "ACRONYME": "KRX",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:23:43"
+        },
+        {
+            "ID": 139686,
+            "NOM": "30 Attack",
+            "LOCALISATION": "KR",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:41:12"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 130137
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139686
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22549,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "KP",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "07:30:19",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11247,
+        "NOM": "Pacific Kickoff: Korea Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-11-29",
+        "HEURE DE MODIFICATION": "17:48:11"
+    }
+}
