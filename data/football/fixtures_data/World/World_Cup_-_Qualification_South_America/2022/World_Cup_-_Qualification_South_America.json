@@ -1,0 +1,5942 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293603,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2022-09-22",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 27730080
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 11531,
+            "NOM": "Estadio Jornalista Mário Filho",
+            "VILLE": "Rio de Janeiro, Rio de Janeiro"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Cancelled",
+            "TEMPS ECOULE": null,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": null,
+            "VISITEURS": null
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293579,
+            "ARBITRE": "N. Pitana",
+            "ZONE": "UTC",
+            "DATE": "2020-10-08",
+            "HEURE": "22:30:00",
+            "HORODATAGE": 26703270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26703270,
+            "DEUXIEME PERIODE": 26703330
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293576,
+            "ARBITRE": "E. Aquino",
+            "ZONE": "UTC",
+            "DATE": "2020-10-08",
+            "HEURE": "22:45:00",
+            "HORODATAGE": 26703285
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26703285,
+            "DEUXIEME PERIODE": 26703345
+        },
+        "STADE": {
+            "ID": 1624,
+            "NOM": "Estadio Centenario",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293580,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2020-10-09",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 26703390
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26703390,
+            "DEUXIEME PERIODE": 26703450
+        },
+        "STADE": {
+            "ID": 46,
+            "NOM": "Estadio Alberto José Armando",
+            "VILLE": "Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293577,
+            "ARBITRE": "G. Guerrero",
+            "ZONE": "UTC",
+            "DATE": "2020-10-09",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 26704770
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26704770,
+            "DEUXIEME PERIODE": 26704830
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293578,
+            "ARBITRE": "L. González",
+            "ZONE": "UTC",
+            "DATE": "2020-10-10",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 26704830
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26704830,
+            "DEUXIEME PERIODE": 26704890
+        },
+        "STADE": {
+            "ID": 11531,
+            "NOM": "Neo Química Arena",
+            "VILLE": "São Paulo, São Paulo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293583,
+            "ARBITRE": "D. Haro",
+            "ZONE": "UTC",
+            "DATE": "2020-10-13",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 26710320
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26710320,
+            "DEUXIEME PERIODE": 26710380
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293585,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2020-10-13",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 26710380
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26710380,
+            "DEUXIEME PERIODE": 26710440
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293581,
+            "ARBITRE": "J. Bascuñán",
+            "ZONE": "UTC",
+            "DATE": "2020-10-14",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 26710560
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26710560,
+            "DEUXIEME PERIODE": 26710620
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293582,
+            "ARBITRE": "A. Rojas",
+            "ZONE": "UTC",
+            "DATE": "2020-10-14",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 26710560
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26710560,
+            "DEUXIEME PERIODE": 26710620
+        },
+        "STADE": {
+            "ID": 1657,
+            "NOM": "Estadio Olímpico Metropolitano de Mérida",
+            "VILLE": "Mérida"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293584,
+            "ARBITRE": "D. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2020-10-14",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 26710590
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26710590,
+            "DEUXIEME PERIODE": 26710650
+        },
+        "STADE": {
+            "ID": 316,
+            "NOM": "Estadio Nacional Julio Martínez Prádanos",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293588,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2020-11-12",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 26753520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26753520,
+            "DEUXIEME PERIODE": 26753580
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293589,
+            "ARBITRE": "Raphael Claus",
+            "ZONE": "UTC",
+            "DATE": "2020-11-13",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 26753760
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26753760,
+            "DEUXIEME PERIODE": 26753820
+        },
+        "STADE": {
+            "ID": 46,
+            "NOM": "Estadio Alberto José Armando",
+            "VILLE": "Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293586,
+            "ARBITRE": "F. Rapallini",
+            "ZONE": "UTC",
+            "DATE": "2020-11-13",
+            "HEURE": "20:30:00",
+            "HORODATAGE": 26754990
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26754990,
+            "DEUXIEME PERIODE": 26755050
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293590,
+            "ARBITRE": "E. Ostojich",
+            "ZONE": "UTC",
+            "DATE": "2020-11-13",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 26755140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26755140,
+            "DEUXIEME PERIODE": 26755200
+        },
+        "STADE": {
+            "ID": 316,
+            "NOM": "Estadio Nacional Julio Martínez Prádanos",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293587,
+            "ARBITRE": "J. Benítez",
+            "ZONE": "UTC",
+            "DATE": "2020-11-14",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 26755230
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26755230,
+            "DEUXIEME PERIODE": 26755290
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estádio Cícero Pompeu de Toledo",
+            "VILLE": "São Paulo, São Paulo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293593,
+            "ARBITRE": "P. Loustau",
+            "ZONE": "UTC",
+            "DATE": "2020-11-17",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 26760780
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26760780,
+            "DEUXIEME PERIODE": 26760840
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 4",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293595,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2020-11-17",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 26760780
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26760780,
+            "DEUXIEME PERIODE": 26760840
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 4",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 6,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 6,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293591,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2020-11-17",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 26760900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26760900,
+            "DEUXIEME PERIODE": 26760960
+        },
+        "STADE": {
+            "ID": 1624,
+            "NOM": "Estadio Centenario",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 4",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293594,
+            "ARBITRE": "A. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2020-11-17",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 26760900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26760900,
+            "DEUXIEME PERIODE": 26760960
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 4",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293592,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2020-11-18",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 26760990
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 26760990,
+            "DEUXIEME PERIODE": 26761050
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 4",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293609,
+            "ARBITRE": "J. Ospina",
+            "ZONE": "UTC",
+            "DATE": "2021-06-03",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27045840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27045840,
+            "DEUXIEME PERIODE": 27045900
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293606,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2021-06-03",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 27045960
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27045960,
+            "DEUXIEME PERIODE": 27046020
+        },
+        "STADE": {
+            "ID": 1624,
+            "NOM": "Estadio Centenario",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293610,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2021-06-04",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 27046080
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27046080,
+            "DEUXIEME PERIODE": 27046140
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadio Único Madre de Ciudades",
+            "VILLE": "Santiago del Estero, Prov. de Santiago del Estero"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293607,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2021-06-04",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 27046200
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27046200,
+            "DEUXIEME PERIODE": 27046260
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293608,
+            "ARBITRE": "A. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2021-06-05",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27047550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27047550,
+            "DEUXIEME PERIODE": 27047610
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadio Beira-Rio",
+            "VILLE": "Porto Alegre"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293615,
+            "ARBITRE": "E. Ostojich",
+            "ZONE": "UTC",
+            "DATE": "2021-06-08",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27053100
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27053100,
+            "DEUXIEME PERIODE": 27053160
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293612,
+            "ARBITRE": "Anderson Daronco",
+            "ZONE": "UTC",
+            "DATE": "2021-06-08",
+            "HEURE": "22:30:00",
+            "HORODATAGE": 27053190
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27053190,
+            "DEUXIEME PERIODE": 27053250
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293611,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2021-06-08",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27053220
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27053220,
+            "DEUXIEME PERIODE": 27053280
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293613,
+            "ARBITRE": "P. Loustau",
+            "ZONE": "UTC",
+            "DATE": "2021-06-09",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27053310
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27053310,
+            "DEUXIEME PERIODE": 27053370
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293614,
+            "ARBITRE": "E. Aquino",
+            "ZONE": "UTC",
+            "DATE": "2021-06-09",
+            "HEURE": "01:30:00",
+            "HORODATAGE": 27053370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27053370,
+            "DEUXIEME PERIODE": 27053430
+        },
+        "STADE": {
+            "ID": 345,
+            "NOM": "Estadio San Carlos de Apoquindo",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293618,
+            "ARBITRE": "A. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2021-09-02",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27176880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27176880,
+            "DEUXIEME PERIODE": 27176940
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293620,
+            "ARBITRE": "A. Matonte",
+            "ZONE": "UTC",
+            "DATE": "2021-09-02",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27176940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27176940,
+            "DEUXIEME PERIODE": 27177000
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293617,
+            "ARBITRE": "L. González",
+            "ZONE": "UTC",
+            "DATE": "2021-09-03",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 27177120
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27177120,
+            "DEUXIEME PERIODE": 27177180
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293616,
+            "ARBITRE": "N. Pitana",
+            "ZONE": "UTC",
+            "DATE": "2021-09-03",
+            "HEURE": "01:00:00",
+            "HORODATAGE": 27177180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27177180,
+            "DEUXIEME PERIODE": 27177240
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293619,
+            "ARBITRE": "D. Haro",
+            "ZONE": "UTC",
+            "DATE": "2021-09-03",
+            "HEURE": "01:00:00",
+            "HORODATAGE": 27177180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27177180,
+            "DEUXIEME PERIODE": 27177240
+        },
+        "STADE": {
+            "ID": 319,
+            "NOM": "Estadio Monumental David Arellano",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293605,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2021-09-05",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27181260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27181260,
+            "DEUXIEME PERIODE": 27181320
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293601,
+            "ARBITRE": "E. Aquino",
+            "ZONE": "UTC",
+            "DATE": "2021-09-05",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 27181320
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27181320,
+            "DEUXIEME PERIODE": 27181380
+        },
+        "STADE": {
+            "ID": 1640,
+            "NOM": "Estadio Campeón del Siglo",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293604,
+            "ARBITRE": "Raphael Claus",
+            "ZONE": "UTC",
+            "DATE": "2021-09-05",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 27181320
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27181320,
+            "DEUXIEME PERIODE": 27181380
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293602,
+            "ARBITRE": "L. Quiroz",
+            "ZONE": "UTC",
+            "DATE": "2021-09-06",
+            "HEURE": "01:00:00",
+            "HORODATAGE": 27181500
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27181500,
+            "DEUXIEME PERIODE": 27181560
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293621,
+            "ARBITRE": "Anderson Daronco",
+            "ZONE": "UTC",
+            "DATE": "2021-09-09",
+            "HEURE": "22:30:00",
+            "HORODATAGE": 27187110
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27187110,
+            "DEUXIEME PERIODE": 27187170
+        },
+        "STADE": {
+            "ID": 1640,
+            "NOM": "Estadio Campeón del Siglo",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293624,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2021-09-09",
+            "HEURE": "22:30:00",
+            "HORODATAGE": 27187110
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27187110,
+            "DEUXIEME PERIODE": 27187170
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293622,
+            "ARBITRE": "A. Cunha",
+            "ZONE": "UTC",
+            "DATE": "2021-09-09",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27187140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27187140,
+            "DEUXIEME PERIODE": 27187200
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293625,
+            "ARBITRE": "K. Ortega",
+            "ZONE": "UTC",
+            "DATE": "2021-09-09",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27187170
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27187170,
+            "DEUXIEME PERIODE": 27187230
+        },
+        "STADE": {
+            "ID": 31,
+            "NOM": "Estadio Monumental Antonio Vespucio Liberti",
+            "VILLE": "Capital Federal, Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293623,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2021-09-10",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27187230
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27187230,
+            "DEUXIEME PERIODE": 27187290
+        },
+        "STADE": {
+            "ID": 253,
+            "NOM": "Itaipava Arena Pernambuco",
+            "VILLE": "Recife, Pernambuco"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293626,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2021-10-07",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27227460
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27227460,
+            "DEUXIEME PERIODE": 27227520
+        },
+        "STADE": {
+            "ID": 1639,
+            "NOM": "Estadio Gran Parque Central",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293629,
+            "ARBITRE": "Anderson Daronco",
+            "ZONE": "UTC",
+            "DATE": "2021-10-07",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27227460
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27227460,
+            "DEUXIEME PERIODE": 27227520
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293628,
+            "ARBITRE": "K. Ortega",
+            "ZONE": "UTC",
+            "DATE": "2021-10-07",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27227490
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27227490,
+            "DEUXIEME PERIODE": 27227550
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293630,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2021-10-08",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27227550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27227550,
+            "DEUXIEME PERIODE": 27227610
+        },
+        "STADE": {
+            "ID": 466,
+            "NOM": "Estadio Monumental Banco Pichincha",
+            "VILLE": "Guayaquil"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293627,
+            "ARBITRE": "C. Ferreyra",
+            "ZONE": "UTC",
+            "DATE": "2021-10-08",
+            "HEURE": "01:00:00",
+            "HORODATAGE": 27227580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27227580,
+            "DEUXIEME PERIODE": 27227640
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293598,
+            "ARBITRE": "G. Guerrero",
+            "ZONE": "UTC",
+            "DATE": "2021-10-10",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27231600
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27231600,
+            "DEUXIEME PERIODE": 27231660
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293597,
+            "ARBITRE": "A. Cunha",
+            "ZONE": "UTC",
+            "DATE": "2021-10-10",
+            "HEURE": "20:30:00",
+            "HORODATAGE": 27231630
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27231630,
+            "DEUXIEME PERIODE": 27231690
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293596,
+            "ARBITRE": "P. Loustau",
+            "ZONE": "UTC",
+            "DATE": "2021-10-10",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27231660
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27231660,
+            "DEUXIEME PERIODE": 27231720
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293599,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2021-10-10",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27231810
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27231810,
+            "DEUXIEME PERIODE": 27231870
+        },
+        "STADE": {
+            "ID": 31,
+            "NOM": "Estadio Monumental Antonio Vespucio Liberti",
+            "VILLE": "Capital Federal, Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293600,
+            "ARBITRE": "N. Pitana",
+            "ZONE": "UTC",
+            "DATE": "2021-10-11",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 27231840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27231840,
+            "DEUXIEME PERIODE": 27231900
+        },
+        "STADE": {
+            "ID": 345,
+            "NOM": "Estadio San Carlos de Apoquindo",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293633,
+            "ARBITRE": "A. Matonte",
+            "ZONE": "UTC",
+            "DATE": "2021-10-14",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27237360
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27237360,
+            "DEUXIEME PERIODE": 27237420
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293631,
+            "ARBITRE": "D. Haro",
+            "ZONE": "UTC",
+            "DATE": "2021-10-14",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27237420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27237420,
+            "DEUXIEME PERIODE": 27237480
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293634,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2021-10-14",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27237570
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27237570,
+            "DEUXIEME PERIODE": 27237630
+        },
+        "STADE": {
+            "ID": 31,
+            "NOM": "Estadio Monumental Antonio Vespucio Liberti",
+            "VILLE": "Capital Federal, Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293635,
+            "ARBITRE": "Raphael Claus",
+            "ZONE": "UTC",
+            "DATE": "2021-10-15",
+            "HEURE": "00:00:00",
+            "HORODATAGE": 27237600
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27237600,
+            "DEUXIEME PERIODE": 27237660
+        },
+        "STADE": {
+            "ID": 345,
+            "NOM": "Estadio San Carlos de Apoquindo",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293632,
+            "ARBITRE": "F. Rapallini",
+            "ZONE": "UTC",
+            "DATE": "2021-10-15",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27237630
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27237630,
+            "DEUXIEME PERIODE": 27237690
+        },
+        "STADE": {
+            "ID": 10520,
+            "NOM": "Arena da Amazônia",
+            "VILLE": "Manaus, Amazonas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293640,
+            "ARBITRE": "C. Ferreyra",
+            "ZONE": "UTC",
+            "DATE": "2021-11-11",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27277740
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27277740,
+            "DEUXIEME PERIODE": 27277800
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293639,
+            "ARBITRE": "P. Loustau",
+            "ZONE": "UTC",
+            "DATE": "2021-11-11",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27277860
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27277860,
+            "DEUXIEME PERIODE": 27277920
+        },
+        "STADE": {
+            "ID": 11622,
+            "NOM": "Estadio Defensores del Chaco",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293638,
+            "ARBITRE": "R. Tobar",
+            "ZONE": "UTC",
+            "DATE": "2021-11-12",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27277950
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27277950,
+            "DEUXIEME PERIODE": 27278010
+        },
+        "STADE": {
+            "ID": 11531,
+            "NOM": "Neo Química Arena",
+            "VILLE": "São Paulo, São Paulo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293637,
+            "ARBITRE": "E. Aquino",
+            "ZONE": "UTC",
+            "DATE": "2021-11-12",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 27278040
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27278040,
+            "DEUXIEME PERIODE": 27278100
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293636,
+            "ARBITRE": "A. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2021-11-12",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27279300
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27279300,
+            "DEUXIEME PERIODE": 27279360
+        },
+        "STADE": {
+            "ID": 1640,
+            "NOM": "Estadio Campeón del Siglo",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293642,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2021-11-16",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27284880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27284880,
+            "DEUXIEME PERIODE": 27284940
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293645,
+            "ARBITRE": "Bruno Arleu de Araujo",
+            "ZONE": "UTC",
+            "DATE": "2021-11-16",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27284940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27284940,
+            "DEUXIEME PERIODE": 27285000
+        },
+        "STADE": {
+            "ID": 1653,
+            "NOM": "Estadio Olímpico de la UCV",
+            "VILLE": "Caracas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293641,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2021-11-16",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27285060
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27285060,
+            "DEUXIEME PERIODE": 27285120
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293643,
+            "ARBITRE": "A. Cunha",
+            "ZONE": "UTC",
+            "DATE": "2021-11-16",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27285090
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27285090,
+            "DEUXIEME PERIODE": 27285150
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadio San Juan del Bicentenario",
+            "VILLE": "San Juan, Provincia de San Juan"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293644,
+            "ARBITRE": "F. Rapallini",
+            "ZONE": "UTC",
+            "DATE": "2021-11-17",
+            "HEURE": "00:15:00",
+            "HORODATAGE": 27285135
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27285135,
+            "DEUXIEME PERIODE": 27285195
+        },
+        "STADE": {
+            "ID": 345,
+            "NOM": "Estadio San Carlos de Apoquindo",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293646,
+            "ARBITRE": "W. Roldán",
+            "ZONE": "UTC",
+            "DATE": "2022-01-27",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27388620
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27388620,
+            "DEUXIEME PERIODE": 27388680
+        },
+        "STADE": {
+            "ID": 471,
+            "NOM": "Estadio Rodrigo Paz Delgado",
+            "VILLE": "Quito"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293647,
+            "ARBITRE": "D. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2022-01-27",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27388740
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27388740,
+            "DEUXIEME PERIODE": 27388800
+        },
+        "STADE": {
+            "ID": 1214,
+            "NOM": "Estadio General Pablo Rojas",
+            "VILLE": "Asunción"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293648,
+            "ARBITRE": "Anderson Daronco",
+            "ZONE": "UTC",
+            "DATE": "2022-01-28",
+            "HEURE": "00:15:00",
+            "HORODATAGE": 27388815
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27388815,
+            "DEUXIEME PERIODE": 27388875
+        },
+        "STADE": {
+            "ID": 322,
+            "NOM": "Estadio Zorros del Desierto",
+            "VILLE": "Calama"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293650,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2022-01-28",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 27390060
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27390060,
+            "DEUXIEME PERIODE": 27390120
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293649,
+            "ARBITRE": "G. Guerrero",
+            "ZONE": "UTC",
+            "DATE": "2022-01-28",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 27390120
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27390120,
+            "DEUXIEME PERIODE": 27390180
+        },
+        "STADE": {
+            "ID": 1664,
+            "NOM": "Estadio Rafael Agustín Tovar",
+            "VILLE": "Barinas"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293651,
+            "ARBITRE": "A. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2022-02-01",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 27395760
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27395760,
+            "DEUXIEME PERIODE": 27395820
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293654,
+            "ARBITRE": "Bruno Arleu de Araujo",
+            "ZONE": "UTC",
+            "DATE": "2022-02-01",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 27395940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27395940,
+            "DEUXIEME PERIODE": 27396000
+        },
+        "STADE": {
+            "ID": 1624,
+            "NOM": "Estadio Centenario",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293655,
+            "ARBITRE": "Raphael Claus",
+            "ZONE": "UTC",
+            "DATE": "2022-02-01",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27395970
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27395970,
+            "DEUXIEME PERIODE": 27396030
+        },
+        "STADE": {
+            "ID": 110,
+            "NOM": "Estadio Mario Alberto Kempes",
+            "VILLE": "Ciudad de Córdoba, Provincia de Córdoba"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293653,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2022-02-02",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 27396030
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27396030,
+            "DEUXIEME PERIODE": 27396090
+        },
+        "STADE": {
+            "ID": 234,
+            "NOM": "Estádio Governador Magalhães Pinto",
+            "VILLE": "Belo Horizonte, Minas Gerais"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293652,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2022-02-02",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 27396120
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27396120,
+            "DEUXIEME PERIODE": 27396180
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293658,
+            "ARBITRE": "D. Herrera",
+            "ZONE": "UTC",
+            "DATE": "2022-03-24",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27469410
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27469410,
+            "DEUXIEME PERIODE": 27469470
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadio Jornalista Mário Filho",
+            "VILLE": "Rio de Janeiro, Rio de Janeiro"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293656,
+            "ARBITRE": "Anderson Daronco",
+            "ZONE": "UTC",
+            "DATE": "2022-03-24",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27469410
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27469410,
+            "DEUXIEME PERIODE": 27469470
+        },
+        "STADE": {
+            "ID": 1624,
+            "NOM": "Estadio Centenario",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293657,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2022-03-24",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27469410
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27469410,
+            "DEUXIEME PERIODE": 27469470
+        },
+        "STADE": {
+            "ID": 366,
+            "NOM": "Estadio Metropolitano Roberto Meléndez",
+            "VILLE": "Barranquilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293660,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2022-03-24",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27469410
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27469410,
+            "DEUXIEME PERIODE": 27469470
+        },
+        "STADE": {
+            "ID": 1213,
+            "NOM": "Estadio Antonio Aranda",
+            "VILLE": "Ciudad del Este"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293659,
+            "ARBITRE": "K. Ortega",
+            "ZONE": "UTC",
+            "DATE": "2022-03-25",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27470850
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27470850,
+            "DEUXIEME PERIODE": 27470910
+        },
+        "STADE": {
+            "ID": 46,
+            "NOM": "Estadio Alberto José Armando",
+            "VILLE": "Ciudad de Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293663,
+            "ARBITRE": "F. Rapallini",
+            "ZONE": "UTC",
+            "DATE": "2022-03-30",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27478050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27478050,
+            "DEUXIEME PERIODE": 27478110
+        },
+        "STADE": {
+            "ID": 1228,
+            "NOM": "Estadio Nacional de Lima",
+            "VILLE": "Lima"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2380,
+                "NOM": "Paraguay",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293665,
+            "ARBITRE": "Wilton Pereira Sampaio",
+            "ZONE": "UTC",
+            "DATE": "2022-03-30",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27478050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27478050,
+            "DEUXIEME PERIODE": 27478110
+        },
+        "STADE": {
+            "ID": 1659,
+            "NOM": "CTE Cachamay",
+            "VILLE": "Ciudad Guayana"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2379,
+                "NOM": "Venezuela",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 8,
+                "NOM": "Colombia",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293661,
+            "ARBITRE": "E. Aquino",
+            "ZONE": "UTC",
+            "DATE": "2022-03-30",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27478050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27478050,
+            "DEUXIEME PERIODE": 27478110
+        },
+        "STADE": {
+            "ID": 198,
+            "NOM": "Estadio Hernando Siles",
+            "VILLE": "La Paz"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2381,
+                "NOM": "Bolivia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6,
+                "NOM": "Brazil",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293662,
+            "ARBITRE": "Raphael Claus",
+            "ZONE": "UTC",
+            "DATE": "2022-03-30",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27478050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27478050,
+            "DEUXIEME PERIODE": 27478110
+        },
+        "STADE": {
+            "ID": 466,
+            "NOM": "Estadio Monumental Banco Pichincha",
+            "VILLE": "Guayaquil"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2382,
+                "NOM": "Ecuador",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 26,
+                "NOM": "Argentina",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 293664,
+            "ARBITRE": "P. Loustau",
+            "ZONE": "UTC",
+            "DATE": "2022-03-30",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 27478050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27478050,
+            "DEUXIEME PERIODE": 27478110
+        },
+        "STADE": {
+            "ID": 345,
+            "NOM": "Estadio San Carlos de Apoquindo",
+            "VILLE": "Santiago de Chile"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 34,
+            "NOM": "World Cup - Qualification South America",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2383,
+                "NOM": "Chile",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 7,
+                "NOM": "Uruguay",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

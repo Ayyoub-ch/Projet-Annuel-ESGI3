@@ -1,5 +1,4 @@
 import json
-from datetime import date
 
 from fastapi import APIRouter, HTTPException, Response
 
@@ -9,28 +8,28 @@ from services.matches import get_matches_by_period
 router = APIRouter(prefix="/match", tags=["match"])
 
 
-@router.get("/{videogame_name}/period")
+@router.get("/{league}/period")
 def download_matches_by_period(
-    videogame_name: str,
-    date1: date,
-    date2: date,
+    league: str,
+    year1: int,
+    year2: int,
 ):
-    """Renvoie toutes les matchs compris entre les deux dates.
-    \nJeu Vidéo : Sans Espace + Avec Majuscule pour chaque Mot
-    \nDate au format : YYYY-MM-DD"""
-    if date1 > date2:
+    """Renvoie tous les matchs compris entre les deux années incluses.
+    \nLigue : Sans Espace + Avec Majuscule pour chaque Mot
+    \nAnnées au format : YYYY"""
+    if year1 > year2:
         raise HTTPException(
             status_code=422,
-            detail="date1 doit être antérieure ou égale à date2",
+            detail="year1 doit être inférieur ou égal à year2",
         )
 
     try:
-        matches = get_matches_by_period(videogame_name, date1, date2)
+        matches = get_matches_by_period(league, year1, year2)
     except FileNotFoundError:
-        raise HTTPException(status_code=404, detail="Jeu introuvable")
+        raise HTTPException(status_code=404, detail="Ligue introuvable")
 
     # Remplace les caractères qui ne conviennent pas à un nom de fichier.
-    filename = f"matchs_{videogame_name}_{date1:%Y-%m-%d}__to__{date2:%Y-%m-%d}.json"
+    filename = f"matchs_{league}_{year1}__to__{year2}.json"
 
     return Response(
         content=json.dumps(matches, ensure_ascii=False, indent=2),

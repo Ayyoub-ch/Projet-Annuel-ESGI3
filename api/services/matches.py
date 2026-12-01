@@ -6,166 +6,129 @@ from typing import Any
 # Le chemin est calculé depuis ce fichier, pas depuis le dossier de lancement d'Uvicorn.
 MATCHES_FOLDER = (
     Path(__file__).resolve().parents[2]
-    / "data_recolt"
     / "data"
-    / "matchs_data"
+    / "football"
+    / "fixtures_data"
 )
 
-def get_matches_canceled(
-) -> list[dict[str, Any]]:
-    """Renvoie les matchs annulés."""
-    game_folder = (MATCHES_FOLDER / "past").resolve()
-
-    # Empêche qu'un nom de jeu reçu dans l'URL sorte du dossier des matchs.
-    try:
-        game_folder.relative_to(MATCHES_FOLDER.resolve())
-    except ValueError:
-        raise FileNotFoundError("Jeu introuvable")
-
-    if not game_folder.is_dir():
-        raise FileNotFoundError("Jeu introuvable")
-
-    matching_matches = []
-
-    # rglob("*.json") recherche les JSON dans tous les sous-dossiers.
-    # glob ne parcourt que les niveaux indiqués dans son motif (ici, un seul dossier).
-    for match_path in sorted(game_folder.rglob("*.json")):
-        with match_path.open(encoding="utf-8") as file:
-            match_data = json.load(file)
-
-        matches_data = match_data["DONNEES GENERALES DU MATCH"]
-        if matches_data["STATUT"] == "canceled":
-            matching_matches.append(match_data)
-
-    return matching_matches
-
-def get_matches_by_time(
-    time: str,
-    videogame_name: str
+def get_matches_by_league(
+    league: str,
 ) -> list[dict[str, Any]]:
     """Renvoie les matchs du jeu dont la série est entièrement dans la période."""
-    game_folder = (MATCHES_FOLDER / time / videogame_name).resolve()
+    league_folder = (MATCHES_FOLDER / league).resolve()
 
     # Empêche qu'un nom de jeu reçu dans l'URL sorte du dossier des matchs.
     try:
-        game_folder.relative_to(MATCHES_FOLDER.resolve())
+        league_folder.relative_to(MATCHES_FOLDER.resolve())
     except ValueError:
-        raise FileNotFoundError("Jeu introuvable")
+        raise FileNotFoundError("Ligue introuvable")
 
-    if not game_folder.is_dir():
-        raise FileNotFoundError("Jeu introuvable")
+    if not league_folder.is_dir():
+        raise FileNotFoundError("Ligue introuvable")
 
     matching_matches = []
 
     # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-    for match_path in sorted(game_folder.glob("*/*.json")):
+    for match_path in sorted(league_folder.glob("*/*.json")):
         with match_path.open(encoding="utf-8") as file:
             match_data = json.load(file)
 
-        matching_matches.append(match_data)
+        matching_matches.extend(match_data)
 
     return matching_matches
 
 
 def get_matches_by_period(
-    videogame_name: str,
-    date1: date,
-    date2: date,
+    league: str,
+    year1: int,
+    year2: int,
 ) -> list[dict[str, Any]]:
-    """Renvoie les matchs du jeu dont la série est entièrement dans la période."""
-    game_folder = (MATCHES_FOLDER / "past" / videogame_name).resolve()
-
-    # Empêche qu'un nom de jeu reçu dans l'URL sorte du dossier des matchs.
-    try:
-        game_folder.relative_to(MATCHES_FOLDER.resolve())
-    except ValueError:
-        raise FileNotFoundError("Jeu introuvable")
-
-    if not game_folder.is_dir():
-        raise FileNotFoundError("Jeu introuvable")
+    """Renvoie les matchs dont l'année est comprise entre les bornes incluses."""
+    category_folder = next(
+        (
+            folder
+            for folder in MATCHES_FOLDER.iterdir()
+            if folder.is_dir() and folder.name.casefold() == league.casefold()
+        ),
+        None,
+    )
+    if category_folder is None:
+        raise FileNotFoundError("Ligue introuvable")
 
     matching_matches = []
+    for year in range(year1, year2 + 1):
+        for match_path in sorted(category_folder.glob(f"*/{year}/*.json")):
+            with match_path.open(encoding="utf-8") as file:
+                match_data = json.load(file)
 
-    # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-    for match_path in sorted(game_folder.glob("*/*.json")):
-        with match_path.open(encoding="utf-8") as file:
-            match_data = json.load(file)
-
-        matches_data = match_data["DONNEES GENERALES DU MATCH"]
-        matches_start = date.fromisoformat(matches_data["DATE DE DEBUT"])
-        end_date = matches_data["DATE DE FIN"]
-        if end_date == "Date de fin non définie":
-            continue
-        matches_end = date.fromisoformat(end_date)
-        
-        # Le tournoi doit commencer après date1 et finir avant date2 (bornes incluses).
-        if date1 <= matches_start and matches_end <= date2:
-            matching_matches.append(match_data)
+            if isinstance(match_data, list):
+                if not all(isinstance(match, dict) for match in match_data):
+                    raise ValueError(f"Le fichier {match_path} contient un match invalide.")
+                matching_matches.extend(match_data)
+            elif isinstance(match_data, dict):
+                matching_matches.append(match_data)
+            else:
+                raise ValueError(f"Le fichier {match_path} ne contient pas de matchs valides.")
 
     return matching_matches
 
 
-def get_matches_by_date(
-    videogame_name: str,
-    date1: date
+def get_matches_by_year(
+    league: str,
+    year: int
 ) -> list[dict[str, Any]]:
-    """Renvoie les matchs du jeu dont la date de début du tournoi est entièrement dans la date."""
-    
+    """Renvoie tous les matchs présents dans le dossier de l'année demandée."""
+    category_folder = next(
+        (
+            folder
+            for folder in MATCHES_FOLDER.iterdir()
+            if folder.is_dir() and folder.name.casefold() == league.casefold()
+        ),
+        None,
+    )
+    if category_folder is None:
+        raise FileNotFoundError("Ligue introuvable")
+
     matching_matches = []
-    # Parcourt toutes les catégories pour trouver le jeu sans demander la catégorie.
-    for category_folder in MATCHES_FOLDER.iterdir():
-        game_folder = (category_folder / videogame_name).resolve()
+    for match_path in sorted(category_folder.glob(f"*/{year}/*.json")):
+        with match_path.open(encoding="utf-8") as file:
+            match_data = json.load(file)
 
-        # Empêche qu'un nom de jeu reçu dans l'URL sorte du dossier des matchs.
-        try:
-            game_folder.relative_to(MATCHES_FOLDER.resolve())
-        except ValueError:
-            raise FileNotFoundError("Jeu introuvable")
-
-        if not game_folder.is_dir():
-            continue
-            
-
-        
-
-        # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-        for match_path in sorted(game_folder.glob("*/*.json")):
-            with match_path.open(encoding="utf-8") as file:
-                match_data = json.load(file)
-
-            matches_data = match_data["DONNEES GENERALES DU MATCH"]
-            matches_start = date.fromisoformat(matches_data["DATE DE DEBUT"])
-
-            if date1 == matches_start:
-                matching_matches.append(match_data)
+        if isinstance(match_data, list):
+            if not all(isinstance(match, dict) for match in match_data):
+                raise ValueError(f"Le fichier {match_path} contient un match invalide.")
+            matching_matches.extend(match_data)
+        elif isinstance(match_data, dict):
+            matching_matches.append(match_data)
+        else:
+            raise ValueError(f"Le fichier {match_path} ne contient pas de matchs valides.")
 
     return matching_matches
 
 
 def get_matches_by_now(
-    videogame_name: str
 ) -> list[dict[str, Any]]:
     """Renvoie les matchs du jeu dont la date de début du tournoi est entièrement dans la date."""
-    game_folder = (MATCHES_FOLDER / "running" /videogame_name).resolve()
+    league_folder = (MATCHES_FOLDER / "Live_Matchs").resolve()
 
     # Empêche qu'un nom de jeu reçu dans l'URL sorte du dossier des matchs.
     try:
-        game_folder.relative_to(MATCHES_FOLDER.resolve())
+        league_folder.relative_to(MATCHES_FOLDER.resolve())
     except ValueError:
-        raise FileNotFoundError("Jeu introuvable")
+        raise FileNotFoundError("Ligue introuvable")
 
-    if not game_folder.is_dir():
-        raise FileNotFoundError("Jeu introuvable")
+    if not league_folder.is_dir():
+        raise FileNotFoundError("Ligue introuvable")
 
     matching_matches = []
 
     # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-    for match_path in sorted(game_folder.glob("*/*.json")):
+    for match_path in sorted(league_folder.glob("*/*.json")):
         with match_path.open(encoding="utf-8") as file:
             match_data = json.load(file)
 
         matches_data = match_data["DONNEES GENERALES DU MATCH"]
-        matches_start = date.fromisoformat(matches_data["DATE DE DEBUT"])
+        matches_start = date.fromisoformat(matches_data["DATE"])
 
         # Le tournoi doit commencer après date1 et finir avant date2 (bornes incluses).
         if matches_start <= date.today() :

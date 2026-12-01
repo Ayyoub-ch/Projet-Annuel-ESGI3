@@ -1,0 +1,992 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023091,
+            "ARBITRE": "J. Xhaja",
+            "ZONE": "UTC",
+            "DATE": "2023-07-03",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28140000
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28140000,
+            "DEUXIEME PERIODE": 28140060
+        },
+        "STADE": {
+            "ID": 12090,
+            "NOM": "Tony Bezzina Stadium",
+            "VILLE": "Paola"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10376,
+                "NOM": "Poland U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10343,
+                "NOM": "Portugal U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023090,
+            "ARBITRE": "I. Frid",
+            "ZONE": "UTC",
+            "DATE": "2023-07-03",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28140180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28140180,
+            "DEUXIEME PERIODE": 28140240
+        },
+        "STADE": {
+            "ID": 2614,
+            "NOM": "Ta'Qali National Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10372,
+                "NOM": "Malta U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10338,
+                "NOM": "Italy U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023093,
+            "ARBITRE": "J. Jaanovits",
+            "ZONE": "UTC",
+            "DATE": "2023-07-04",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28141440
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28141440,
+            "DEUXIEME PERIODE": 28141500
+        },
+        "STADE": {
+            "ID": 1067,
+            "NOM": "MFA Centenary Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10342,
+                "NOM": "Norway U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10364,
+                "NOM": "Greece U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 5,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023092,
+            "ARBITRE": "G. Bogár",
+            "ZONE": "UTC",
+            "DATE": "2023-07-04",
+            "HEURE": "19:15:00",
+            "HORODATAGE": 28141635
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28141635,
+            "DEUXIEME PERIODE": 28141695
+        },
+        "STADE": {
+            "ID": 1067,
+            "NOM": "MFA Centenary Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10337,
+                "NOM": "Iceland U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10349,
+                "NOM": "Spain U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023095,
+            "ARBITRE": "S. Jablonski",
+            "ZONE": "UTC",
+            "DATE": "2023-07-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28144320
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28144320,
+            "DEUXIEME PERIODE": 28144380
+        },
+        "STADE": {
+            "ID": 1067,
+            "NOM": "MFA Centenary Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10343,
+                "NOM": "Portugal U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10338,
+                "NOM": "Italy U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023094,
+            "ARBITRE": "Y. Falcón",
+            "ZONE": "UTC",
+            "DATE": "2023-07-06",
+            "HEURE": "19:15:00",
+            "HORODATAGE": 28144515
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28144515,
+            "DEUXIEME PERIODE": 28144575
+        },
+        "STADE": {
+            "ID": 1067,
+            "NOM": "MFA Centenary Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10372,
+                "NOM": "Malta U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10376,
+                "NOM": "Poland U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023097,
+            "ARBITRE": "I. Frid",
+            "ZONE": "UTC",
+            "DATE": "2023-07-07",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28145760
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28145760,
+            "DEUXIEME PERIODE": 28145820
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Gozo Stadium",
+            "VILLE": "Gozo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10364,
+                "NOM": "Greece U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10349,
+                "NOM": "Spain U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 5
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 4
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 5
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023096,
+            "ARBITRE": "J. Xhaja",
+            "ZONE": "UTC",
+            "DATE": "2023-07-07",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28145940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28145940,
+            "DEUXIEME PERIODE": 28146000
+        },
+        "STADE": {
+            "ID": 12090,
+            "NOM": "Tony Bezzina Stadium",
+            "VILLE": "Paola"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10337,
+                "NOM": "Iceland U19",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10342,
+                "NOM": "Norway U19",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023099,
+            "ARBITRE": "G. Bogár",
+            "ZONE": "UTC",
+            "DATE": "2023-07-09",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28148640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28148640,
+            "DEUXIEME PERIODE": 28148700
+        },
+        "STADE": {
+            "ID": 2614,
+            "NOM": "Ta'Qali National Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10338,
+                "NOM": "Italy U19",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10376,
+                "NOM": "Poland U19",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023098,
+            "ARBITRE": "J. Jaanovits",
+            "ZONE": "UTC",
+            "DATE": "2023-07-09",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28148640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28148640,
+            "DEUXIEME PERIODE": 28148700
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Gozo Stadium",
+            "VILLE": "Gozo"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10343,
+                "NOM": "Portugal U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10372,
+                "NOM": "Malta U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023101,
+            "ARBITRE": "Y. Falcón",
+            "ZONE": "UTC",
+            "DATE": "2023-07-10",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28150260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28150260,
+            "DEUXIEME PERIODE": 28150320
+        },
+        "STADE": {
+            "ID": 2614,
+            "NOM": "Ta'Qali National Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10349,
+                "NOM": "Spain U19",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10342,
+                "NOM": "Norway U19",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1023100,
+            "ARBITRE": "S. Jablonski",
+            "ZONE": "UTC",
+            "DATE": "2023-07-10",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28150260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28150260,
+            "DEUXIEME PERIODE": 28150320
+        },
+        "STADE": {
+            "ID": 12090,
+            "NOM": "Tony Bezzina Stadium",
+            "VILLE": "Paola"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10364,
+                "NOM": "Greece U19",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10337,
+                "NOM": "Iceland U19",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1062411,
+            "ARBITRE": "Y. Falcón",
+            "ZONE": "UTC",
+            "DATE": "2023-07-13",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28154400
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28154400,
+            "DEUXIEME PERIODE": 28154460
+        },
+        "STADE": {
+            "ID": 12090,
+            "NOM": "Tony Bezzina Stadium",
+            "VILLE": "Paola"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10343,
+                "NOM": "Portugal U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10342,
+                "NOM": "Norway U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1062412,
+            "ARBITRE": "I. Frid",
+            "ZONE": "UTC",
+            "DATE": "2023-07-13",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28154580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28154580,
+            "DEUXIEME PERIODE": 28154640
+        },
+        "STADE": {
+            "ID": 2614,
+            "NOM": "Ta'Qali National Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10349,
+                "NOM": "Spain U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10338,
+                "NOM": "Italy U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066931,
+            "ARBITRE": "S. Jablonski",
+            "ZONE": "UTC",
+            "DATE": "2023-07-16",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28158900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28158900,
+            "DEUXIEME PERIODE": 28158960
+        },
+        "STADE": {
+            "ID": 2614,
+            "NOM": "Ta'Qali National Stadium",
+            "VILLE": "Ta'Qali"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 493,
+            "NOM": "UEFA U19 Championship",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10343,
+                "NOM": "Portugal U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10338,
+                "NOM": "Italy U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

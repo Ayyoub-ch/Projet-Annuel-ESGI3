@@ -18,7 +18,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 
 
-france_leagues = [ ]
+france_leagues = [66, 65, 61, 62, 63, 64, 67, 68, 69, 70, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 526, 1029]
 seasons = [2022,2023,2024]
 
 

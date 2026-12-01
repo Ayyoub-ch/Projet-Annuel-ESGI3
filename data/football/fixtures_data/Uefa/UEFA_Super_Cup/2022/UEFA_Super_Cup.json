@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 864391,
+            "ARBITRE": "M. Oliver",
+            "ZONE": "UTC",
+            "DATE": "2022-08-10",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 27669300
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27669300,
+            "DEUXIEME PERIODE": 27669360
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Helsingin olympiastadion",
+            "VILLE": "Helsingfors"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 531,
+            "NOM": "UEFA Super Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 541,
+                "NOM": "Real Madrid",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 169,
+                "NOM": "Eintracht Frankfurt",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
