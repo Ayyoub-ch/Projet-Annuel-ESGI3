@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844454,
+        "NOM": "Upper_Bracket_Quarterfinals_Match_3__GSH_vs_GG",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "18:05:56",
+        "DATE DE FIN": "2026-12-01",
+        "HEURE DE FIN": "19:57:28",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53922,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2996,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "18:05:56",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "18:55:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137579,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53923,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3193,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "19:04:15",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "19:57:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137579,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137579,
+            "NOM": "Gesichtenhausen",
+            "LOCALISATION": "",
+            "ACRONYME": "GSH",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:10:02"
+        },
+        {
+            "ID": 136020,
+            "NOM": "Glacial Guardians",
+            "LOCALISATION": "DE",
+            "ACRONYME": "GG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:10:03"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137579
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 136020
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22552,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": "1500 Euro",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "08:50:08",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5583,
+        "NOM": "Spike Series",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32"
+    },
+    "SERIE": {
+        "ID": 11183,
+        "NOM": "Convergence EMEA - DACH 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-10-19",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32"
+    }
+}

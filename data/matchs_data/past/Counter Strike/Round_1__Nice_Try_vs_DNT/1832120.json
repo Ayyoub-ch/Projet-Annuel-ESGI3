@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1832120,
+        "NOM": "Round_1__Nice_Try_vs_DNT",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "18:06:15",
+        "DATE DE FIN": "2026-12-01",
+        "HEURE DE FIN": "20:08:08",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241074,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2980,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "18:06:17",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "18:55:57",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135981,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241075,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3088,
+            "DATE DE DEBUT DE PARTIE": "2026-12-01",
+            "HEURE DE DEBUT DE PARTIE": "19:16:40",
+            "DATE DE FIN DE PARTIE": "2026-12-01",
+            "HEURE DE FIN DE PARTIE": "20:08:08",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135981,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139200,
+            "NOM": "Nice Try",
+            "LOCALISATION": "UA",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:16:22"
+        },
+        {
+            "ID": 135981,
+            "NOM": "Donstu Esports",
+            "LOCALISATION": "RU",
+            "ACRONYME": "DNT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:44:12"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139200
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135981
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22530,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "08:58:09",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11238,
+        "NOM": "Series #16 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59"
+    }
+}

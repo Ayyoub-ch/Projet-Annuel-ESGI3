@@ -1,0 +1,424 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22560,
+        "NOM": "Group_C",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "03:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+        "HEURE DE LA DERNIERE MODIFICATION": "16:01:13",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "MIRA vs BST.A",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 1,
+            "DATE PRÉVUE": "2026-12-02",
+            "HEURE PRÉVUE": "22:30:00",
+            "DATE DE DEBUT": "2026-12-02",
+            "HEURE DE DEBUT": "2026-12-02",
+            "DATE DE FIN": "2026-12-02",
+            "HEURE DE FIN": "2026-12-02",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:00:42",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-gamers-club-liga-serie-a-december-2026-group-c",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        },
+        {
+            "NOM": "NOORG vs QUIN",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 1,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "19:00:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "03:47:09",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-gamers-club-liga-serie-a-december-2026-group-c",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 126712,
+            "NOM": "NOORG",
+            "LOCALISATION": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:01:11",
+            "ACRONYME": null
+        },
+        {
+            "ID": 135743,
+            "NOM": "BESTIA Academy",
+            "LOCALISATION": "BR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:01:12",
+            "ACRONYME": "BST.A"
+        },
+        {
+            "ID": 138524,
+            "NOM": "QUINTESSÊNCIA",
+            "LOCALISATION": "BR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:01:13",
+            "ACRONYME": "QUIN"
+        },
+        {
+            "ID": 139283,
+            "NOM": "Mira",
+            "LOCALISATION": "BR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:01:13",
+            "ACRONYME": "MIRA"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126712,
+                "NOM": "NOORG",
+                "LOCALISATION": null,
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:01:11"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24850,
+                    "PSEUDO": "abr",
+                    "ROLE": null,
+                    "PRENOM": "Abraão",
+                    "NOM": "Campagnac",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-02-15",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:00:03"
+                },
+                {
+                    "ID": 30763,
+                    "PSEUDO": "Bruninho",
+                    "ROLE": null,
+                    "PRENOM": "Bruno",
+                    "NOM": "Rodrigues",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-26",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:10"
+                },
+                {
+                    "ID": 35657,
+                    "PSEUDO": "bsd",
+                    "ROLE": null,
+                    "PRENOM": "Lucas",
+                    "NOM": "Luan",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-11-27",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:00:04"
+                },
+                {
+                    "ID": 52630,
+                    "PSEUDO": "Jerr1",
+                    "ROLE": null,
+                    "PRENOM": "Marcos",
+                    "NOM": "Maier",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:00:04"
+                },
+                {
+                    "ID": 57091,
+                    "PSEUDO": "Invincible",
+                    "ROLE": null,
+                    "PRENOM": "Tadeu",
+                    "NOM": "Gomes",
+                    "AGE": 30,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:10"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 135743,
+                "NOM": "BESTIA Academy",
+                "LOCALISATION": "BR",
+                "ACRONYME": "BST.A",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 40441,
+                    "PSEUDO": "AGT",
+                    "ROLE": null,
+                    "PRENOM": "Gonzalo Agustin",
+                    "NOM": "Altuzarra",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:11"
+                },
+                {
+                    "ID": 45888,
+                    "PSEUDO": "Jotag3",
+                    "ROLE": null,
+                    "PRENOM": "João",
+                    "NOM": "Gabriel",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+                },
+                {
+                    "ID": 50975,
+                    "PSEUDO": "F4QQ",
+                    "ROLE": null,
+                    "PRENOM": "Facundo",
+                    "NOM": "Rivas",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+                },
+                {
+                    "ID": 54223,
+                    "PSEUDO": "Lekzi",
+                    "ROLE": null,
+                    "PRENOM": "Fellipe",
+                    "NOM": "Geraldi",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+                },
+                {
+                    "ID": 61451,
+                    "PSEUDO": "BUSAN",
+                    "ROLE": null,
+                    "PRENOM": "Jeronimo ",
+                    "NOM": "Gonzalez",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138524,
+                "NOM": "QUINTESSÊNCIA",
+                "LOCALISATION": "BR",
+                "ACRONYME": "QUIN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 45975,
+                    "PSEUDO": "diozera",
+                    "ROLE": null,
+                    "PRENOM": "Diogo",
+                    "NOM": "Oliveira Nunes",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:00:04"
+                },
+                {
+                    "ID": 54896,
+                    "PSEUDO": "n0page",
+                    "ROLE": null,
+                    "PRENOM": "João",
+                    "NOM": "Vasconcelos",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 54899,
+                    "PSEUDO": "edv",
+                    "ROLE": null,
+                    "PRENOM": "Eduardo",
+                    "NOM": "Vieira",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 65748,
+                    "PSEUDO": "7171717171",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:12"
+                },
+                {
+                    "ID": 67164,
+                    "PSEUDO": "lipshawty",
+                    "ROLE": null,
+                    "PRENOM": "Felipe ",
+                    "NOM": "Caldeira",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139283,
+                "NOM": "Mira",
+                "LOCALISATION": "BR",
+                "ACRONYME": "MIRA",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 52095,
+                    "PSEUDO": "Tineu",
+                    "ROLE": null,
+                    "PRENOM": "Luiz",
+                    "NOM": "Tineu",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 52826,
+                    "PSEUDO": "sakamoto",
+                    "ROLE": null,
+                    "PRENOM": "Bruno ",
+                    "NOM": "Nosse",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 57097,
+                    "PSEUDO": "snow",
+                    "ROLE": null,
+                    "PRENOM": "Gabriel",
+                    "NOM": "Postal",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 63658,
+                    "PSEUDO": "khowy666",
+                    "ROLE": null,
+                    "PRENOM": "Pedro",
+                    "NOM": "Soares",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                },
+                {
+                    "ID": 68965,
+                    "PSEUDO": "ALENNNCAR",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:01:13"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Gamers Club Liga Série A",
+        "DATE DE LA DERNIERE MODIFICATION": "2022-08-12",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:23:59"
+    },
+    "SERIE": {
+        "NOM": "December 2026",
+        "ANNEE": 2026,
+        "SAISON": "December",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:22:10",
+        "ID DU VAINQUEUR": null
+    }
+}
