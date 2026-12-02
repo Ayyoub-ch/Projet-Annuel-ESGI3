@@ -13,10 +13,10 @@ import numpy as np
 # ========================================
 BASE_URL = "http://127.0.0.1:8000"
 
-API_ESPORT = f"{BASE_URL}"
+API_FOOTBALL = f"{BASE_URL}"
 
 # ========================================
-# VERIFICATION DE LA CONNECTION À L'API E-SPORT
+# VERIFICATION DE LA CONNECTION À L'API FOOTBALL
 # ========================================
 def check_api_connection(api_url):
     try:
@@ -27,7 +27,7 @@ def check_api_connection(api_url):
         return False, str(e)  # Retourne False et le message d'erreur
 
 # ========================================
-# APPEL DE L'API E-SPORT
+# APPEL DE L'API FOOTBALL
 # ========================================
 def fetch_data(endpoint, params=None):
     url = f"{BASE_URL}{endpoint}"
@@ -70,12 +70,28 @@ def extract_name(val):
 # VARIABLES POUR API E-SPORT
 # ========================================
 
-ESPORT_TYPES = ["Choisir une catégorie", "Ligues", "Series", "Tournois","Matchs" ]
-moments_esport_classic = ["Choisir un moment", "Maintenant", "Par Période", "Par Date"]
-moments_esport_match = ["Choisir un moment", "Maintenant", "Par Période", "Par Date", "Par Temps", "Annulé"]
-jeux = ["Choisir un jeu", "Call of Duty", "Counter Strike", "Dota 2", "King of Glory", "League of Legends", 
-        "Mobile Legends : Bang Bang", "Overwatch", "Rainbow 6 Siege", "Starcraft 2", "Valorant"]
-times = ["Passé", "En cours", "A venir"]
+FOOTBALL_TYPES = ["Choisir une catégorie", "Equipes", "Ligues","Matchs" ]
+
+moments_foot_match = ["Choisir un filtre", "Maintenant", "Par Période", "Par Année", "Par Ligue"]
+moments_foot_ligue_team = ["Choisir un filtre", "Par Pays"]
+
+ligues = ["Choisir une ligue", "Can", "Caf", "Copa America", "Euro", "Fifa", "France", "Premier League", "Uefa", "Coupe du Monde"]
+
+pays = ["Choisir un pays", "Albania", "Algeria", "Andorra", "Argentina", "Antigua and Barbuda", "Armenia", "Aruba","Australia", "Austria", "Azerbaijan",
+        "Belgium", "Brazil", "Bulgaria", 
+        "Canada", "Chile", "China", "Colombia", "Croatia", "Czech Republic", 
+        "Denmark", 
+        "Egypt", "England", 
+        "Finland", "France", 
+        "Germany", "Greece", 
+        "Hungary", 
+        "Iceland", "India", "Indonesia", "Iran", "Ireland", "Israel", "Italy", 
+        "Japan", 
+        "Mexico", 
+        "Netherlands", "New Zealand", "Nigeria", "Norway", 
+        "Poland", "Portugal", 
+        "Romania", "Russia", 
+        "Saudi Arabia", "Scotland", "Serbia", "Slovakia", "Slovenia"]
 
 st.title("SportSphere")
 
@@ -86,18 +102,18 @@ st.title("SportSphere")
 st.sidebar.title("Navigation")
 
 # Vérification de la connexion de l'API
-is_connected_esport, api_response_esport = check_api_connection(BASE_URL)
+is_connected_foot, api_response_foot = check_api_connection(BASE_URL)
 
-if is_connected_esport:
-    st.sidebar.success("API E-Sport Connectée")
+if is_connected_foot:
+    st.sidebar.success("API Football Connectée")
 else:
-    st.sidebar.error("API E-Sport Non disponible")
+    st.sidebar.error("API Football Non disponible")
     
 st.sidebar.markdown("---")
 
 router_choice = st.sidebar.radio(
     "Choisir un service :",
-    ["Accueil", "E-Sport"]
+    ["Accueil", "Football"]
 )
 
 # On nettoie les données si on change de page
@@ -119,20 +135,20 @@ if router_choice =="Accueil":
     
     | Service | Description |
     | ------- | ----------- |
-    | **E-Sport** | Récupère les données de l'E-Sport |
+    | **Football** | Récupère les données de football |
     
     ### Statut des APIs 
     """)
     
-    if is_connected_esport:
-        st.success("L'API E-Sports est en ligne et opérationnelle.")
-        st.json(api_response_esport)
+    if is_connected_foot:
+        st.success("L'API Football est en ligne et opérationnelle.")
+        st.json(api_response_foot)
     else:
-        st.error("L'API E-Sports n'est pas accessible. Vérifiez qu'elle est bien lancée sur " + API_ESPORT)
+        st.error("L'API Football n'est pas accessible. Vérifiez qu'elle est bien lancée sur " + API_FOOTBALL)
 
-elif router_choice == "E-Sport":
+elif router_choice == "Football":
     
-    category = st.selectbox("Catégorie :", ESPORT_TYPES)
+    category = st.selectbox("Catégorie :", FOOTBALL_TYPES)
     
     # =============
     # Ligues
@@ -148,21 +164,21 @@ elif router_choice == "E-Sport":
         params = None
         filename = None
         
-        moments = st.selectbox("Moment :", moments_esport_classic)
+        moments = st.selectbox("Moment :", moments_foot_ligue_team)
         
         if moments == "Maintenant":
             
-            videogame = st.selectbox("Jeu Vidéo :", jeux)
+            ligue = st.selectbox("Ligue :", ligues)
             
-            if videogame == "Call of Duty":
-                endpoint = f"/{cat}/{videogame}/now"
-                filename = f"ligues_{videogame}_now.json"
+            if ligue == "Call of Duty":
+                endpoint = f"/{cat}/{ligue}/now"
+                filename = f"ligues_{ligue}_now.json"
                 
                 if st.button("Récupérer les données"):
                     api_response = fetch_data(endpoint)
                                                 
                     if api_response is None:
-                        st.warning(f"Aucune ligue en cours trouvée pour {videogame}.")
+                        st.warning(f"Aucune ligue en cours trouvée pour {ligue}.")
                         st.stop()
                     else:
                         df = pd.json_normalize(fetch_data(endpoint))
@@ -196,15 +212,15 @@ elif router_choice == "E-Sport":
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
             
-            elif videogame == "Counter Strike":
-                endpoint = f"/{cat}/{videogame}/now"
-                filename = f"ligues_{videogame}_now.json"
-                
+            elif ligue == "Counter Strike":
+                endpoint = f"/{cat}/{ligue}/now"
+                filename = f"ligues_{ligue}_now.json"
+
                 if st.button("Récupérer les données"):
                     api_response = fetch_data(endpoint)
                                                                     
                     if api_response is None:
-                        st.warning(f"Aucune ligue en cours trouvée pour {videogame}.")
+                        st.warning(f"Aucune ligue en cours trouvée pour {ligue}.")
                         st.stop()
                     else:
                         df = pd.json_normalize(fetch_data(endpoint))
@@ -238,15 +254,15 @@ elif router_choice == "E-Sport":
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                 
 
-            elif videogame == "Dota 2":
-                endpoint = f"/{cat}/{videogame}/now"
-                filename = f"ligues_{videogame}_now.json"
+            elif ligue == "Dota 2":
+                endpoint = f"/{cat}/{ligue}/now"
+                filename = f"ligues_{ligue}_now.json"
                 
                 if st.button("Récupérer les données"):
                     api_response = fetch_data(endpoint)
                     
                     if api_response is None:
-                        st.warning(f"Aucune ligue en cours trouvée pour {videogame}.")
+                        st.warning(f"Aucune ligue en cours trouvée pour {ligue}.")
                         st.stop()
                     else:
                         df = pd.json_normalize(fetch_data(endpoint))

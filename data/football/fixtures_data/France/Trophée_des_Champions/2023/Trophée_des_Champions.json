@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1029862,
+            "ARBITRE": "H. Ben El Hadj",
+            "ZONE": "UTC",
+            "DATE": "2024-01-03",
+            "HEURE": "19:45:00",
+            "HORODATAGE": 28405185
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28405185,
+            "DEUXIEME PERIODE": 28405245
+        },
+        "STADE": {
+            "ID": 671,
+            "NOM": "Parc des Princes",
+            "VILLE": "Paris"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 526,
+            "NOM": "Trophée des Champions",
+            "PAYS": "France",
+            "SAISON": 2023,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 85,
+                "NOM": "Paris Saint Germain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 96,
+                "NOM": "Toulouse",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

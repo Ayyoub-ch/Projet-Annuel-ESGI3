@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1227615,
+            "ARBITRE": "W. Delajod",
+            "ZONE": "UTC",
+            "DATE": "2025-01-05",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 28934910
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28934910,
+            "DEUXIEME PERIODE": 28934970
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadium 974",
+            "VILLE": "Doha"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 6
+        },
+        "LIGUE": {
+            "ID": 526,
+            "NOM": "Trophée des Champions",
+            "PAYS": "France",
+            "SAISON": 2024,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 85,
+                "NOM": "Paris Saint Germain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 91,
+                "NOM": "Monaco",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
