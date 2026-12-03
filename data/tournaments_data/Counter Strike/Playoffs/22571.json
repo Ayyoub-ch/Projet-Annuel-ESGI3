@@ -1,0 +1,814 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22571,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:53:07",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Upper bracket quarterfinal 1: TTBS vs STA",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "09:10:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:54:57",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-united21-59-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
+        },
+        {
+            "NOM": "Upper bracket quarterfinal 2: IC.A vs EAC",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "running",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "11:40:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:47:05",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-united21-59-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
+        },
+        {
+            "NOM": "Upper bracket quarterfinal 3: FF vs PSN.A",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-04",
+            "HEURE PRÉVUE": "09:00:00",
+            "DATE DE DEBUT": "2026-12-04",
+            "HEURE DE DEBUT": "2026-12-04",
+            "DATE DE FIN": "2026-12-04",
+            "HEURE DE FIN": "2026-12-04",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:34:45",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-united21-59-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
+        },
+        {
+            "NOM": "Upper bracket quarterfinal 4: PCIFIC vs ex-Copenhagen Wolves",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-04",
+            "HEURE PRÉVUE": "11:30:00",
+            "DATE DE DEBUT": "2026-12-04",
+            "HEURE DE DEBUT": "2026-12-04",
+            "DATE DE FIN": "2026-12-04",
+            "HEURE DE FIN": "2026-12-04",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:34:44",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-united21-59-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 135474,
+            "NOM": "Fire Flux Esports",
+            "LOCALISATION": "TR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:51",
+            "ACRONYME": "FF"
+        },
+        {
+            "ID": 137861,
+            "NOM": "STATE",
+            "LOCALISATION": "DK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:54",
+            "ACRONYME": "STA"
+        },
+        {
+            "ID": 138101,
+            "NOM": "Inner Circle Academy",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:48",
+            "ACRONYME": "IC.A"
+        },
+        {
+            "ID": 138281,
+            "NOM": "Passion Academy",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:49",
+            "ACRONYME": "PSN.A"
+        },
+        {
+            "ID": 138660,
+            "NOM": "WRAITH PCIFIC",
+            "LOCALISATION": "TR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:53",
+            "ACRONYME": "PCIFIC"
+        },
+        {
+            "ID": 138685,
+            "NOM": "Esport Academy Copenhagen",
+            "LOCALISATION": "DK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:52",
+            "ACRONYME": "EAC"
+        },
+        {
+            "ID": 139013,
+            "NOM": "Teletubisie",
+            "LOCALISATION": "PL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:46",
+            "ACRONYME": "TTBS"
+        },
+        {
+            "ID": 139626,
+            "NOM": "ex-Copenhagen Wolves",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:47",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 135474,
+                "NOM": "Fire Flux Esports",
+                "LOCALISATION": "TR",
+                "ACRONYME": "FF",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 29942,
+                    "PSEUDO": "Cizzx",
+                    "ROLE": null,
+                    "PRENOM": "Can",
+                    "NOM": "Pars",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-02-22",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:49"
+                },
+                {
+                    "ID": 46178,
+                    "PSEUDO": "Quality",
+                    "ROLE": null,
+                    "PRENOM": "Ali Furkan",
+                    "NOM": "Avcı",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:50"
+                },
+                {
+                    "ID": 60644,
+                    "PSEUDO": "zer0UKY",
+                    "ROLE": null,
+                    "PRENOM": "Ubeyde",
+                    "NOM": "Yalçin",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+                },
+                {
+                    "ID": 61349,
+                    "PSEUDO": "zemix",
+                    "ROLE": null,
+                    "PRENOM": "Semih",
+                    "NOM": "Baykara",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+                },
+                {
+                    "ID": 62034,
+                    "PSEUDO": "xEternaLxx",
+                    "ROLE": null,
+                    "PRENOM": "Eyüphan",
+                    "NOM": "Büken",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 137861,
+                "NOM": "STATE",
+                "LOCALISATION": "DK",
+                "ACRONYME": "STA",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24718,
+                    "PSEUDO": "kwezz",
+                    "ROLE": null,
+                    "PRENOM": "Oliver",
+                    "NOM": "Rasmussen",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-07-20",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+                },
+                {
+                    "ID": 25123,
+                    "PSEUDO": "Queenix",
+                    "ROLE": null,
+                    "PRENOM": "Jonas",
+                    "NOM": "Dideriksen",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-07-15",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+                },
+                {
+                    "ID": 31967,
+                    "PSEUDO": "Altekz",
+                    "ROLE": null,
+                    "PRENOM": "Alexander",
+                    "NOM": "Givskov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-08",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:53"
+                },
+                {
+                    "ID": 36785,
+                    "PSEUDO": "Zanto",
+                    "ROLE": null,
+                    "PRENOM": "André ",
+                    "NOM": "Christiansen",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+                },
+                {
+                    "ID": 49769,
+                    "PSEUDO": "sL1m3",
+                    "ROLE": null,
+                    "PRENOM": "Emil ",
+                    "NOM": "Stolz",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-01-13",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138101,
+                "NOM": "Inner Circle Academy",
+                "LOCALISATION": "UA",
+                "ACRONYME": "IC.A",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 42795,
+                    "PSEUDO": "3ippoch",
+                    "ROLE": null,
+                    "PRENOM": "Volodymyr",
+                    "NOM": "Sivak",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+                },
+                {
+                    "ID": 48092,
+                    "PSEUDO": "NaYz",
+                    "ROLE": null,
+                    "PRENOM": "Dmytro",
+                    "NOM": "Khylchuk",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+                },
+                {
+                    "ID": 59243,
+                    "PSEUDO": "n0rths",
+                    "ROLE": null,
+                    "PRENOM": "Rostyslav",
+                    "NOM": "Zhyvun",
+                    "AGE": 16,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+                },
+                {
+                    "ID": 62198,
+                    "PSEUDO": "L1seYoung",
+                    "ROLE": null,
+                    "PRENOM": "Dmytro",
+                    "NOM": "Liebidynskii",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+                },
+                {
+                    "ID": 65401,
+                    "PSEUDO": "tamefear",
+                    "ROLE": null,
+                    "PRENOM": "Vladyslav",
+                    "NOM": "Yurchenko",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138281,
+                "NOM": "Passion Academy",
+                "LOCALISATION": "UA",
+                "ACRONYME": "PSN.A",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:49"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 62376,
+                    "PSEUDO": "gazela71",
+                    "ROLE": null,
+                    "PRENOM": "Bartosz",
+                    "NOM": "Pawlak",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+                },
+                {
+                    "ID": 67774,
+                    "PSEUDO": "shixiteo",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:49"
+                },
+                {
+                    "ID": 67791,
+                    "PSEUDO": "Hammer",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+                },
+                {
+                    "ID": 68245,
+                    "PSEUDO": "Donto",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+                },
+                {
+                    "ID": 68770,
+                    "PSEUDO": "weyrifv666",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:49"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138660,
+                "NOM": "WRAITH PCIFIC",
+                "LOCALISATION": "TR",
+                "ACRONYME": "PCIFIC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:53"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 44396,
+                    "PSEUDO": "scolleN",
+                    "ROLE": null,
+                    "PRENOM": "Tunahan",
+                    "NOM": "Coşkun",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:53"
+                },
+                {
+                    "ID": 49381,
+                    "PSEUDO": "lugseN",
+                    "ROLE": null,
+                    "PRENOM": "Baha Emir",
+                    "NOM": "Şengül",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                },
+                {
+                    "ID": 55435,
+                    "PSEUDO": "jresy",
+                    "ROLE": null,
+                    "PRENOM": "Berat",
+                    "NOM": "Özcan",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                },
+                {
+                    "ID": 55441,
+                    "PSEUDO": "rim3",
+                    "ROLE": null,
+                    "PRENOM": "Emir",
+                    "NOM": "Dönmez",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:53"
+                },
+                {
+                    "ID": 61347,
+                    "PSEUDO": "oyesil",
+                    "ROLE": null,
+                    "PRENOM": "Yiğit Güven ",
+                    "NOM": "Yeşil",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138685,
+                "NOM": "Esport Academy Copenhagen",
+                "LOCALISATION": "DK",
+                "ACRONYME": "EAC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 53995,
+                    "PSEUDO": "Stesso",
+                    "ROLE": null,
+                    "PRENOM": "Mark",
+                    "NOM": "Sørensen",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                },
+                {
+                    "ID": 55886,
+                    "PSEUDO": "Viggo",
+                    "ROLE": null,
+                    "PRENOM": "Viktor",
+                    "NOM": "Simonsen",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                },
+                {
+                    "ID": 60351,
+                    "PSEUDO": "qx",
+                    "ROLE": null,
+                    "PRENOM": "Sander",
+                    "NOM": "Thomas",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+                },
+                {
+                    "ID": 61244,
+                    "PSEUDO": "ETYYY",
+                    "ROLE": null,
+                    "PRENOM": "Lukas",
+                    "NOM": "Vinder",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+                },
+                {
+                    "ID": 65405,
+                    "PSEUDO": "Fallis",
+                    "ROLE": null,
+                    "PRENOM": "Janus",
+                    "NOM": "Falden Lisbjerg",
+                    "AGE": 16,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:51"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139013,
+                "NOM": "Teletubisie",
+                "LOCALISATION": "PL",
+                "ACRONYME": "TTBS",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17505,
+                    "PSEUDO": "byali",
+                    "ROLE": null,
+                    "PRENOM": "Paweł",
+                    "NOM": "Bieliński",
+                    "AGE": 32,
+                    "DATE DE NAISSANCE": "1994-04-28",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:45"
+                },
+                {
+                    "ID": 20381,
+                    "PSEUDO": "dycha",
+                    "ROLE": null,
+                    "PRENOM": "Paweł",
+                    "NOM": "Dycha",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-08-11",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 20491,
+                    "PSEUDO": "Sobol",
+                    "ROLE": null,
+                    "PRENOM": "Kamil",
+                    "NOM": "Sobolewski",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-01-24",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 23117,
+                    "PSEUDO": "hades",
+                    "ROLE": null,
+                    "PRENOM": "Olek",
+                    "NOM": "Miskiewicz",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-01-01",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 34594,
+                    "PSEUDO": "mASKED",
+                    "ROLE": null,
+                    "PRENOM": "Bartek",
+                    "NOM": "Trybula",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-01-02",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139626,
+                "NOM": "ex-Copenhagen Wolves",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 35775,
+                    "PSEUDO": "sk1tt",
+                    "ROLE": null,
+                    "PRENOM": "Szymon",
+                    "NOM": "Rogoziński",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-27",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+                },
+                {
+                    "ID": 41503,
+                    "PSEUDO": "klyrO",
+                    "ROLE": null,
+                    "PRENOM": "Gert",
+                    "NOM": "Truupõld",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-04-30",
+                    "NATIONALITE": "EE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 52759,
+                    "PSEUDO": "MadeInRed",
+                    "ROLE": null,
+                    "PRENOM": "Erikas",
+                    "NOM": "Musnikas",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "LT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 61815,
+                    "PSEUDO": "adex",
+                    "ROLE": null,
+                    "PRENOM": "Adrian",
+                    "NOM": "Łukaszewski",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:46"
+                },
+                {
+                    "ID": 64024,
+                    "PSEUDO": "Thom",
+                    "ROLE": null,
+                    "PRENOM": "Thomas",
+                    "NOM": "Hedemann",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "United21",
+        "DATE DE LA DERNIERE MODIFICATION": "2023-12-22",
+        "HEURE DE LA DERNIERE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "NOM": "Season 59 2026",
+        "ANNEE": 2026,
+        "SAISON": "59",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-23",
+        "HEURE DE LA DERNIERE MODIFICATION": "03:08:26",
+        "ID DU VAINQUEUR": null
+    }
+}

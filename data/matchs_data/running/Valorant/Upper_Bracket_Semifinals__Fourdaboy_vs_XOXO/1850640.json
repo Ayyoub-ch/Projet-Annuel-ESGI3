@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1850640,
+        "NOM": "Upper_Bracket_Semifinals__Fourdaboy_vs_XOXO",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "11:01:58",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "18:39:36",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54013,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "running",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "11:01:58",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54014,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "not_started",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
+            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54015,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "not_started",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
+            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139569,
+            "NOM": "Fourdaboy",
+            "LOCALISATION": "TH",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:42:46"
+        },
+        {
+            "ID": 135018,
+            "NOM": "XOXO-01",
+            "LOCALISATION": "TH",
+            "ACRONYME": "XOXO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:42:34"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139569
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 135018
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22572,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": "TH",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "18:39:36",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11258,
+        "NOM": "Pacific Kickoff: Thailand Closed Qualifier 2 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "18:39:36"
+    }
+}

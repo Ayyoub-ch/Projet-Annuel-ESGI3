@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "03:00:00",
         "DATE DE FIN": "2026-12-09",
         "HEURE DE FIN": "23:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-        "HEURE DE LA DERNIERE MODIFICATION": "15:58:13",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:46:43",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -41,18 +41,43 @@
         {
             "NOM": "LN vs RVSK",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 1,
             "DATE PRÉVUE": "2026-12-02",
-            "HEURE PRÉVUE": "22:30:00",
+            "HEURE PRÉVUE": "22:50:00",
             "DATE DE DEBUT": "2026-12-02",
             "HEURE DE DEBUT": "2026-12-02",
             "DATE DE FIN": "2026-12-02",
             "HEURE DE FIN": "2026-12-02",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:56:16",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:26:14",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-gamers-club-liga-serie-a-december-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        },
+        {
+            "NOM": "Elimination match: RVSK vs Rush",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "19:00:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:19:41",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-gamers-club-liga-serie-a-december-2026-group-a",
             "TIER": "d",
@@ -93,8 +118,8 @@
             "ID": 139695,
             "NOM": "Ryvask",
             "LOCALISATION": "BR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:58:13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:46:43",
             "ACRONYME": "RVSK"
         }
     ],
@@ -336,8 +361,8 @@
                 "NOM": "Ryvask",
                 "LOCALISATION": "BR",
                 "ACRONYME": "RVSK",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-                "HEURE DE LA DERNIERE MODIFICATION": "15:58:13"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:46:43"
             },
             "JOUEURS": [
                 {
@@ -350,8 +375,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "BR",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-                    "HEURE DE LA DERNIERE MODIFICATION": "15:58:13"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:52:04"
                 },
                 {
                     "ID": 57093,
@@ -363,8 +388,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "BR",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-                    "HEURE DE LA DERNIERE MODIFICATION": "15:58:13"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:52:08"
                 },
                 {
                     "ID": 63605,
@@ -378,6 +403,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:58:13"
+                },
+                {
+                    "ID": 69241,
+                    "PSEUDO": "s1nger",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:52:10"
+                },
+                {
+                    "ID": 69242,
+                    "PSEUDO": "peX",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:52:12"
                 }
             ]
         }

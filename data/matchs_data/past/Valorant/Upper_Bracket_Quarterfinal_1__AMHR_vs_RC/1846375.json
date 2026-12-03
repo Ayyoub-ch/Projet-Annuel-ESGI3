@@ -3,7 +3,10 @@
         "ID": 1846375,
         "NOM": "Upper_Bracket_Quarterfinal_1__AMHR_vs_RC",
         "JEU VIDEO": "Valorant",
-        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.09",
+            "current": false
+        },
         "STATUT": "finished",
         "NOMBRE DE PARTIE": 3,
         "DATE DE DEBUT": "2026-12-02",
@@ -22,7 +25,7 @@
     "PARTIES": [
         {
             "ID": 53960,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 1,
             "STATUT": "finished",
             "LONGUEUR": 2302,
@@ -37,7 +40,7 @@
         },
         {
             "ID": 53961,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 2,
             "STATUT": "finished",
             "LONGUEUR": 2884,
@@ -57,8 +60,8 @@
             "NOM": "雨のち晴れ",
             "LOCALISATION": "JP",
             "ACRONYME": "AMHR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:44:26"
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:33:21"
         },
         {
             "ID": 129281,
@@ -92,8 +95,8 @@
         "HEURE DE DEBUT": "07:00:00",
         "DATE DE FIN": "2026-12-12",
         "HEURE DE FIN": "10:00:00",
-        "DATE DE MODIFICATION": "2026-12-01",
-        "HEURE DE MODIFICATION": "14:44:27",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "09:35:53",
         "STATS DETAILLEES": true,
         "LIVE SUPPORT": false
     },

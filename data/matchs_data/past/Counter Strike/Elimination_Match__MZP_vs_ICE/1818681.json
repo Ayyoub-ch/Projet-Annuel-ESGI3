@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1818681,
+        "NOM": "Elimination_Match__MZP_vs_ICE",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-02",
+        "HEURE DE DEBUT": "14:23:21",
+        "DATE DE FIN": "2026-12-02",
+        "HEURE DE FIN": "16:15:13",
+        "DATE DE MODIFICATION": "2026-11-17",
+        "HEURE DE MODIFICATION": "12:51:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 240338,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2348,
+            "DATE DE DEBUT DE PARTIE": "2026-12-02",
+            "HEURE DE DEBUT DE PARTIE": "14:23:24",
+            "DATE DE FIN DE PARTIE": "2026-12-02",
+            "HEURE DE FIN DE PARTIE": "15:02:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129440,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 240339,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3441,
+            "DATE DE DEBUT DE PARTIE": "2026-12-02",
+            "HEURE DE DEBUT DE PARTIE": "15:17:52",
+            "DATE DE FIN DE PARTIE": "2026-12-02",
+            "HEURE DE FIN DE PARTIE": "16:15:13",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129440,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129440,
+            "NOM": "Metizport",
+            "LOCALISATION": "NO",
+            "ACRONYME": "MZP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:03:08"
+        },
+        {
+            "ID": 136497,
+            "NOM": "Inner Circle Esports",
+            "LOCALISATION": "",
+            "ACRONYME": "ICE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:15:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129440
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 136497
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22488,
+        "NOM": "Group C",
+        "TYPE": "online",
+        "PAYS": "SE",
+        "REGION": "WEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 3222,
+        "DATE DE DEBUT": "2026-12-02",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-02",
+        "HEURE DE FIN": "20:42:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "10:25:27",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5511,
+        "NOM": "ROG Journey",
+        "DATE DE MODIFICATION": "2026-06-11",
+        "HEURE DE MODIFICATION": "13:21:37"
+    },
+    "SERIE": {
+        "ID": 11218,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-17",
+        "HEURE DE MODIFICATION": "12:51:30"
+    }
+}

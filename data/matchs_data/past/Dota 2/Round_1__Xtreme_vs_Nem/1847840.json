@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1847840,
+        "NOM": "Round_1__Xtreme_vs_Nem",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-02",
+        "HEURE DE DEBUT": "10:56:43",
+        "DATE DE FIN": "2026-12-02",
+        "HEURE DE FIN": "14:42:53",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742181,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3409,
+            "DATE DE DEBUT DE PARTIE": "2026-12-02",
+            "HEURE DE DEBUT DE PARTIE": "10:56:45",
+            "DATE DE FIN DE PARTIE": "2026-12-02",
+            "HEURE DE FIN DE PARTIE": "12:08:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136650,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742182,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2666,
+            "DATE DE DEBUT DE PARTIE": "2026-12-02",
+            "HEURE DE DEBUT DE PARTIE": "12:24:41",
+            "DATE DE FIN DE PARTIE": "2026-12-02",
+            "HEURE DE FIN DE PARTIE": "13:25:18",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128329,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742183,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2790,
+            "DATE DE DEBUT DE PARTIE": "2026-12-02",
+            "HEURE DE DEBUT DE PARTIE": "13:40:58",
+            "DATE DE FIN DE PARTIE": "2026-12-02",
+            "HEURE DE FIN DE PARTIE": "14:42:53",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136650,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128329,
+            "NOM": "Xtreme Gaming",
+            "LOCALISATION": "CN",
+            "ACRONYME": "Xtreme",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:12"
+        },
+        {
+            "ID": 136650,
+            "NOM": "Team Nemesis",
+            "LOCALISATION": "PH",
+            "ACRONYME": "Nem",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:13"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 128329
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 136650
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22545,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-02",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "10:24:17",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4125,
+        "NOM": "DreamLeague",
+        "DATE DE MODIFICATION": "2019-03-05",
+        "HEURE DE MODIFICATION": "11:02:02"
+    },
+    "SERIE": {
+        "ID": 11243,
+        "NOM": "Season 30 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49"
+    }
+}

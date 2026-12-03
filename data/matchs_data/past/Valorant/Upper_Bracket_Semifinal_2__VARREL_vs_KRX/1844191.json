@@ -15,7 +15,7 @@
         "HEURE DE FIN": "07:55:22",
         "DATE DE MODIFICATION": "2026-11-29",
         "HEURE DE MODIFICATION": "17:48:11",
-        "STATS DETAILLEES": true,
+        "STATS DETAILLEES": false,
         "LIVE": {
             "SUPPORT": false,
             "OUVERTURE": "Pas d'information sur l'ouverture"
@@ -25,7 +25,7 @@
     "PARTIES": [
         {
             "ID": 53852,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 1,
             "STATUT": "finished",
             "LONGUEUR": 3591,
@@ -33,14 +33,14 @@
             "HEURE DE DEBUT DE PARTIE": "06:01:43",
             "DATE DE FIN DE PARTIE": "2026-12-02",
             "HEURE DE FIN DE PARTIE": "07:01:35",
-            "DETAIL STAT": true,
+            "DETAIL STAT": false,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 134426,
             "TYPE DU VAINQUEUR": "Team"
         },
         {
             "ID": 53853,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 2,
             "STATUT": "finished",
             "LONGUEUR": 2652,
@@ -48,7 +48,7 @@
             "HEURE DE DEBUT DE PARTIE": "07:11:10",
             "DATE DE FIN DE PARTIE": "2026-12-02",
             "HEURE DE FIN DE PARTIE": "07:55:23",
-            "DETAIL STAT": true,
+            "DETAIL STAT": false,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 134426,
             "TYPE DU VAINQUEUR": "Team"
@@ -95,9 +95,9 @@
         "HEURE DE DEBUT": "08:00:00",
         "DATE DE FIN": "2026-12-06",
         "HEURE DE FIN": "12:00:00",
-        "DATE DE MODIFICATION": "2026-12-02",
-        "HEURE DE MODIFICATION": "07:22:24",
-        "STATS DETAILLEES": true,
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "08:34:15",
+        "STATS DETAILLEES": false,
         "LIVE SUPPORT": false
     },
     "LIGUE": {
