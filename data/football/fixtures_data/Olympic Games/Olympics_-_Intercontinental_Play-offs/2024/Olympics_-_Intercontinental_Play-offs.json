@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1199855,
+            "ARBITRE": "F. Letexier",
+            "ZONE": "UTC",
+            "DATE": "2024-05-09",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28587660
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28587660,
+            "DEUXIEME PERIODE": 28587720
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stade Pierre Pibarot",
+            "VILLE": "Clairefontaine-en-Yvelines"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1105,
+            "NOM": "Olympics - Intercontinental Play-offs",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10936,
+                "NOM": "Indonesia U23",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 20547,
+                "NOM": "Guinea U23",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

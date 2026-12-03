@@ -23,9 +23,9 @@ DOSSIER_PRINCIPAL = "./data/football/fixtures_data/Live_Matchs"
 # ================================
 # URL DE L'API JSON
 # ================================
-c=0
+
 url_api= "https://v3.football.api-sports.io/fixtures?live=all"
-c+=1
+
 headers = {
     'x-apisports-key': "dc56c5bba70f6f222790a01874888304"
     }
@@ -43,10 +43,6 @@ try:
     reponse_json = response.json()
     live_matchs_data = reponse_json.get("response", [])
     print(f" {len(live_matchs_data)} ligues de la CAF recuperees depuis l'API")
-
-    if c % 10 == 0:
-        print("Pause d'une minute pour respecter la limite de l'API.")
-        time.sleep(60)
     
 except requests.exceptions.RequestException as e:
     print(f" Erreur lors de la recuperation des donnees depuis l'API: {e}")
@@ -58,6 +54,8 @@ except requests.exceptions.RequestException as e:
 
 if not isinstance(live_matchs_data, list):
     raise ValueError("La propriété 'response' de l'API n'est pas une liste.")
+
+matchs_par_ligue = {}
 
 for live_match_data in live_matchs_data:
     if not isinstance(live_match_data, dict):
@@ -166,11 +164,7 @@ for live_match_data in live_matchs_data:
     penalty_home = penalty.get("home")
     penalty_away = penalty.get("away")
     
-    nom_dossier = nom_league.replace("/", "_").replace(":", "_").replace(" ", "_")
-    dossier_team = os.path.join(DOSSIER_PRINCIPAL, str(saison_league))
-    os.makedirs(dossier_team, exist_ok=True)
-
-    chemin_fichier_json = os.path.join(dossier_team, f"{nom_dossier}.json")
+    nom_fichier = nom_league.replace("/", "_").replace(":", "_").replace(" ", "_")
 
     metadata = {
         "DONNEES GENERALES DU MATCH": {
@@ -240,13 +234,14 @@ for live_match_data in live_matchs_data:
         }
     }
 
+    matchs_par_ligue.setdefault(nom_fichier, []).append(metadata)
+
+os.makedirs(DOSSIER_PRINCIPAL, exist_ok=True)
+for nom_fichier, matchs in matchs_par_ligue.items():
+    chemin_fichier_json = os.path.join(DOSSIER_PRINCIPAL, f"{nom_fichier}.json")
     try:
         with open(chemin_fichier_json, "w", encoding="utf-8") as f:
-            json.dump(metadata, f, ensure_ascii=False, indent=4)
-        print(f"Match de la '{nom_league}' sauvegardée dans '{chemin_fichier_json}'")
+            json.dump(matchs, f, ensure_ascii=False, indent=4)
+        print(f"{len(matchs)} matchs de la ligue '{nom_fichier}' sauvegardés dans '{chemin_fichier_json}'")
     except OSError as e:
-        print(f"Erreur lors de la sauvegarde de la ligue '{nom_league}' : {e}")
-
-
-
-
+        print(f"Erreur lors de la sauvegarde de la ligue '{nom_fichier}' : {e}")

@@ -13,7 +13,6 @@ router = APIRouter(prefix="/match", tags=["match"])
 def download_matches_by_now(
 ):
     """Renvoie toutes les matchs compris entre la date d'aujourd'hui et les dates inférieures ou égal à elle-même.
-    \nLigue : Sans Espace + Avec Majuscule pour chaque Mot
     """
     date_now = date.today()
 

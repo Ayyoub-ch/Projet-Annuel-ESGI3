@@ -123,15 +123,10 @@ def get_matches_by_now(
     matching_matches = []
 
     # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-    for match_path in sorted(league_folder.glob("*/*.json")):
+    for match_path in sorted(league_folder.glob("*.json")):
         with match_path.open(encoding="utf-8") as file:
             match_data = json.load(file)
-
-        matches_data = match_data["DONNEES GENERALES DU MATCH"]
-        matches_start = date.fromisoformat(matches_data["DATE"])
-
-        # Le tournoi doit commencer après date1 et finir avant date2 (bornes incluses).
-        if matches_start <= date.today() :
+            
             matching_matches.append(match_data)
 
     return matching_matches
