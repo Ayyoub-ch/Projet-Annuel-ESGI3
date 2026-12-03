@@ -262,6 +262,55 @@ elif router_choice == "Football":
             
             pays = st.selectbox("Pays :", pays_francais)
             
+            if pays == "Afrique du Sud":
+                pays = "South Africa"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
             if pays == "Albanie":
                 pays = "Albania"
                 endpoint = f"/{cat}/{pays}/pays"
@@ -281,21 +330,15 @@ elif router_choice == "Football":
                             st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
                             st.stop()
                             
-                        # # Suppression de la colonne Tournois pour l'affichage
-                        # df_tn = df.drop(columns=["TOURNOIS"])
-                        
-                        # # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                        # df_exploded = df.explode("TOURNOIS").reset_index(drop=True)
-                        # tournois_details = pd.json_normalize(df_exploded["TOURNOIS"])
                         
                         df = df.rename(
                             columns = {
-                                "DONNEES GENERALES DE LA L'EQUIPE.ID": "ID Equipe",
-                                "DONNEES GENERALES DE LA L'EQUIPE.NOM": "Nom de l'équipe",
-                                "DONNEES GENERALES DE LA L'EQUIPE.CODE": "Code de l'équipe",
-                                "DONNEES GENERALES DE LA L'EQUIPE.PAYS": "Pays de l'équipe",
-                                "DONNEES GENERALES DE LA L'EQUIPE.ANNEE FONDATION": "Année de Fondation de l'équipe",
-                                "DONNEES GENERALES DE LA L'EQUIPE.NATIONALE": "Equipe Nationale",
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
                                
                                 "STADE.ID": "ID Stade",
                                 "STADE.NOM": "Nom du Stade",
@@ -316,7 +359,303 @@ elif router_choice == "Football":
                     st.json(fetch_data(endpoint))
                     if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-    
+                        
+            
+            
+            
+            if pays == "Uruguay":
+                pays = "Uruguay"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données", key="zambie_button_1"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json",key="zambie_download_1"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if pays == "Venezuela":
+                pays = "Venezuela"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données", key="zambie_button_2"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json",key="zambie_download_2"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if pays == "Viêt Nam":
+                pays = "Vietnam"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données", key="zambie_button_3"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json",key="zambie_download_3"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if pays == "Yémen":
+                pays = "Yemen"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données", key="zambie_button_4"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json",key="zambie_download_4"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if pays == "Zambie":
+                pays = "Zambia"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données", key="zambie_button_5"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json",key="zambie_download_5"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if pays == "Zimbabwe":
+                pays = "Zimbabwe"
+                endpoint = f"/{cat}/{pays}/pays"
+                filename = f"teams_{pays}_now.json"
+                
+                if st.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                            
+                    if api_response is None:
+                        st.warning(f"Aucun ligue en cours trouvé pour {pays}.")
+                        st.stop()
+                    else:
+                        df = pd.json_normalize(fetch_data(endpoint))
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {pays} à ce moment.")
+                            st.stop()
+                            
+                        
+                        df = df.rename(
+                            columns = {
+                                "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                
+                                "STADE.ID": "ID Stade",
+                                "STADE.NOM": "Nom du Stade",
+                                "STADE.ADRESSE": "Adresse du Stade",
+                                "STADE.VILLE": "Ville du Stade",
+                                "STADE.CAPACITE": "Capacité du Stade",
+                                "STADE.SURFACE": "Surface du Stade",
+                                
+                            }
+                        )
+                        st.write(f"Données récupérées pour {pays} avec succès !")
+                        st.dataframe(df)
+                        st.write("Données des tournois :")
+                        # st.dataframe(tournois_details)
+                        
+                    
+                    st.write("Données brutes :")
+                    st.json(fetch_data(endpoint))
+                    if st.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
     
     
     # # =============
