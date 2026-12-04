@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1836941,
+        "NOM": "Round_1__FPL_vs_TEN",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "08:24:39",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "10:10:53",
+        "DATE DE MODIFICATION": "2026-11-26",
+        "HEURE DE MODIFICATION": "08:24:42",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19736,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2042,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "08:24:39",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "08:58:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19737,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1530,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "09:08:01",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "09:33:32",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136576,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19738,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1258,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "09:49:55",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "10:10:54",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136576,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136576,
+            "NOM": "FPT Polytechnic",
+            "LOCALISATION": "VN",
+            "ACRONYME": "FPL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:04:18"
+        },
+        {
+            "ID": 138017,
+            "NOM": "Tenacity",
+            "LOCALISATION": "TH",
+            "ACRONYME": "TEN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:11:16"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 136576
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138017
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22544,
+        "NOM": "Group Stage",
+        "TYPE": "offline",
+        "PAYS": "VN",
+        "REGION": "ASIA",
+        "TIER": "b",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "08:02:03",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5168,
+        "NOM": "Arena of Valor International Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:04:27"
+    },
+    "SERIE": {
+        "ID": 11242,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-26",
+        "HEURE DE MODIFICATION": "08:24:42"
+    }
+}

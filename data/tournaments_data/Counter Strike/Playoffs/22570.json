@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "18:00:00",
         "DATE DE FIN": "2026-12-05",
         "HEURE DE FIN": "23:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:20:10",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:16:28",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 4: TBD vs TBD",
+            "NOM": "Quarterfinal 4: Nice Try vs IC.A",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-04",
             "DATE DE FIN": "2026-12-04",
             "HEURE DE FIN": "2026-12-04",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:40:59",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:17:12",
             "PRIZEPOOL": "7000 United States Dollar",
             "SLUG": "cs-go-esl-challenger-league-europe-cup-13-52-2026-playoffs",
             "TIER": "c",
@@ -133,9 +133,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/ESLCS"
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
             }
         },
         {
@@ -158,9 +158,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/ESLCS"
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
             }
         },
         {
@@ -183,9 +183,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/ESLCS"
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
             }
         },
         {
@@ -208,14 +208,186 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/ESLCS"
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 138101,
+            "NOM": "Inner Circle Academy",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:16:28",
+            "ACRONYME": "IC.A"
+        },
+        {
+            "ID": 139200,
+            "NOM": "Nice Try",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:16:26",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 138101,
+                "NOM": "Inner Circle Academy",
+                "LOCALISATION": "UA",
+                "ACRONYME": "IC.A",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:16:28"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 47880,
+                    "PSEUDO": "Flierax",
+                    "ROLE": null,
+                    "PRENOM": "Artem ",
+                    "NOM": "Khioara",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-10-12",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:27"
+                },
+                {
+                    "ID": 48092,
+                    "PSEUDO": "NaYz",
+                    "ROLE": null,
+                    "PRENOM": "Dmytro",
+                    "NOM": "Khylchuk",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                },
+                {
+                    "ID": 62198,
+                    "PSEUDO": "L1seYoung",
+                    "ROLE": null,
+                    "PRENOM": "Dmytro",
+                    "NOM": "Liebidynskii",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:27"
+                },
+                {
+                    "ID": 65401,
+                    "PSEUDO": "tamefear",
+                    "ROLE": null,
+                    "PRENOM": "Vladyslav",
+                    "NOM": "Yurchenko",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:27"
+                },
+                {
+                    "ID": 65720,
+                    "PSEUDO": "Trou",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:28"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139200,
+                "NOM": "Nice Try",
+                "LOCALISATION": "UA",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 29957,
+                    "PSEUDO": "Woro2k",
+                    "ROLE": null,
+                    "PRENOM": "Volodymyr",
+                    "NOM": "Veletniuk",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-08",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                },
+                {
+                    "ID": 55025,
+                    "PSEUDO": "fakerealityy",
+                    "ROLE": null,
+                    "PRENOM": "Danylo",
+                    "NOM": "Rud",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                },
+                {
+                    "ID": 55996,
+                    "PSEUDO": "zogeN",
+                    "ROLE": null,
+                    "PRENOM": "Oleksandr",
+                    "NOM": "Baranyshyn",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                },
+                {
+                    "ID": 61690,
+                    "PSEUDO": "ta9z",
+                    "ROLE": null,
+                    "PRENOM": "Maksym",
+                    "NOM": "Hrytsai",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": "2009-03-08",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                },
+                {
+                    "ID": 67749,
+                    "PSEUDO": "ryuzak1",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:16:26"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "ESL Challenger League",
         "DATE DE LA DERNIERE MODIFICATION": "2022-01-19",
