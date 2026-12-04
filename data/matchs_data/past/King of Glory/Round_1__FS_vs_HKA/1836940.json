@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1836940,
+        "NOM": "Round_1__FS_vs_HKA",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "06:18:41",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "07:25:23",
+        "DATE DE MODIFICATION": "2026-11-26",
+        "HEURE DE MODIFICATION": "08:24:42",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19733,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1637,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "06:18:41",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "06:45:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133966,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19734,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1927,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "06:53:16",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "07:25:23",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133966,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135989,
+            "NOM": "FULL SENSE",
+            "LOCALISATION": "TH",
+            "ACRONYME": "FS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:11:18"
+        },
+        {
+            "ID": 133966,
+            "NOM": "Hong Kong Attitude",
+            "LOCALISATION": "HK",
+            "ACRONYME": "HKA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:06:17"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 135989
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133966
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22544,
+        "NOM": "Group Stage",
+        "TYPE": "offline",
+        "PAYS": "VN",
+        "REGION": "ASIA",
+        "TIER": "b",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-11-30",
+        "HEURE DE MODIFICATION": "08:02:03",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5168,
+        "NOM": "Arena of Valor International Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:04:27"
+    },
+    "SERIE": {
+        "ID": 11242,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-26",
+        "HEURE DE MODIFICATION": "08:24:42"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1848719,
+        "NOM": "Elimination_Match__G2.A_vs_VLQ",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "18:24:46",
+        "DATE DE FIN": "2026-12-03",
+        "HEURE DE FIN": "20:53:46",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "19:20:10",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241746,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1481,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "18:24:46",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "18:49:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135321,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241747,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3715,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "19:00:45",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "20:02:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139703,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241748,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2268,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "20:15:58",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "20:53:46",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135321,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135321,
+            "NOM": "G2 Ares",
+            "LOCALISATION": "DE",
+            "ACRONYME": "G2.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:23:27"
+        },
+        {
+            "ID": 139703,
+            "NOM": "VELQOR",
+            "LOCALISATION": "",
+            "ACRONYME": "VLQ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:44:45"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135321
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139703
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22568,
+        "NOM": "Group C",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 139575,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "20:32:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11257,
+        "NOM": "Europe Cup #13 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "19:20:10"
+    }
+}

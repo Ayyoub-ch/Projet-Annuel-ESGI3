@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1848728,
+        "NOM": "Elimination_Match__BAL_vs_Nice_Try",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "18:09:02",
+        "DATE DE FIN": "2026-12-03",
+        "HEURE DE FIN": "20:46:38",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "19:20:10",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241761,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2625,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "18:09:02",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "18:52:48",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139529,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241762,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2491,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "19:11:05",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "19:52:37",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139200,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241763,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1395,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "20:23:23",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "20:46:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139200,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139529,
+            "NOM": "Balkan Outlaws",
+            "LOCALISATION": "RO",
+            "ACRONYME": "BAL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:16:23"
+        },
+        {
+            "ID": 139200,
+            "NOM": "Nice Try",
+            "LOCALISATION": "UA",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:16:22"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139529
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139200
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22569,
+        "NOM": "Group D",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 137546,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "12:22:43",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11257,
+        "NOM": "Europe Cup #13 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "19:20:10"
+    }
+}

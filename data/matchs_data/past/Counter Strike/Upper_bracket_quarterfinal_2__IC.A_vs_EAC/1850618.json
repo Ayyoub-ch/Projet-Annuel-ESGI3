@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1850618,
+        "NOM": "Upper_bracket_quarterfinal_2__IC.A_vs_EAC",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "11:47:05",
+        "DATE DE FIN": "2026-12-03",
+        "HEURE DE FIN": "14:15:17",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "03:08:26",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241799,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 4017,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "11:47:05",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "12:54:03",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138685,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241800,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1996,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "13:08:22",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "13:41:38",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138101,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241801,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 23,
+            "DATE DE DEBUT DE PARTIE": "2026-12-03",
+            "HEURE DE DEBUT DE PARTIE": "14:14:54",
+            "DATE DE FIN DE PARTIE": "2026-12-03",
+            "HEURE DE FIN DE PARTIE": "14:15:17",
+            "DETAIL STAT": false,
+            "FORFAIT": true,
+            "ID DU VAINQUEUR": 138685,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138101,
+            "NOM": "Inner Circle Academy",
+            "LOCALISATION": "UA",
+            "ACRONYME": "IC.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:48"
+        },
+        {
+            "ID": 138685,
+            "NOM": "Esport Academy Copenhagen",
+            "LOCALISATION": "DK",
+            "ACRONYME": "EAC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138101
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138685
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22571,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "10000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "19:30:56",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11233,
+        "NOM": "Season 59 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-23",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "03:08:26"
+    }
+}

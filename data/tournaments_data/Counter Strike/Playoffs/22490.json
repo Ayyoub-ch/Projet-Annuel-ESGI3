@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-05",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
-        "HEURE DE LA DERNIERE MODIFICATION": "16:13:11",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:14:05",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Quarterfinal 1: TBD vs TBD",
+            "NOM": "Quarterfinal 1: FNC vs SNG",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-04",
             "DATE DE FIN": "2026-12-04",
             "HEURE DE FIN": "2026-12-04",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:54:01",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:15:18",
             "PRIZEPOOL": "30000 United States Dollar",
             "SLUG": "cs-go-journey-winter-2026-playoffs",
             "TIER": "b",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 2: TBD vs TBD",
+            "NOM": "Quarterfinal 2: BIG vs NXS",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-04",
             "DATE DE FIN": "2026-12-04",
             "HEURE DE FIN": "2026-12-04",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:54:01",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:15:25",
             "PRIZEPOOL": "30000 United States Dollar",
             "SLUG": "cs-go-journey-winter-2026-playoffs",
             "TIER": "b",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 3: TBD vs TBD",
+            "NOM": "Quarterfinal 3: ENVY vs SAW",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-04",
             "DATE DE FIN": "2026-12-04",
             "HEURE DE FIN": "2026-12-04",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:54:01",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:15:30",
             "PRIZEPOOL": "30000 United States Dollar",
             "SLUG": "cs-go-journey-winter-2026-playoffs",
             "TIER": "b",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 4: TBD vs TBD",
+            "NOM": "Quarterfinal 4: B8 vs APG",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-04",
             "DATE DE FIN": "2026-12-04",
             "HEURE DE FIN": "2026-12-04",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:54:01",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:15:37",
             "PRIZEPOOL": "30000 United States Dollar",
             "SLUG": "cs-go-journey-winter-2026-playoffs",
             "TIER": "b",
@@ -197,6 +197,38 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
             "HEURE DE LA DERNIERE MODIFICATION": "16:12:57",
             "ACRONYME": "FNC"
+        },
+        {
+            "ID": 3222,
+            "NOM": "Envy",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:59",
+            "ACRONYME": "ENVY"
+        },
+        {
+            "ID": 3249,
+            "NOM": "BIG",
+            "LOCALISATION": "DE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:47",
+            "ACRONYME": "BIG"
+        },
+        {
+            "ID": 126699,
+            "NOM": "Nexus",
+            "LOCALISATION": "RO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:57",
+            "ACRONYME": "NXS"
+        },
+        {
+            "ID": 126738,
+            "NOM": "SAW",
+            "LOCALISATION": "PT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:14:05",
+            "ACRONYME": "SAW"
         },
         {
             "ID": 127365,
@@ -298,6 +330,314 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
                     "HEURE DE LA DERNIERE MODIFICATION": "16:12:57"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 3222,
+                "NOM": "Envy",
+                "LOCALISATION": "US",
+                "ACRONYME": "ENVY",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:13:59"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 18297,
+                    "PSEUDO": "Maka",
+                    "ROLE": null,
+                    "PRENOM": "Bryan",
+                    "NOM": "Canda",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-07-06",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:58"
+                },
+                {
+                    "ID": 20212,
+                    "PSEUDO": "Lucky",
+                    "ROLE": null,
+                    "PRENOM": "Lucas",
+                    "NOM": "Chastang",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-04-06",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:58"
+                },
+                {
+                    "ID": 24779,
+                    "PSEUDO": "Misutaaa",
+                    "ROLE": null,
+                    "PRENOM": "Kévin",
+                    "NOM": "Rabier",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-15",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:59"
+                },
+                {
+                    "ID": 31586,
+                    "PSEUDO": "Kursy",
+                    "ROLE": null,
+                    "PRENOM": "Jeremy",
+                    "NOM": "Gast",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-17",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:58"
+                },
+                {
+                    "ID": 32624,
+                    "PSEUDO": "Graviti",
+                    "ROLE": null,
+                    "PRENOM": "Filip",
+                    "NOM": "Brankovic",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-08",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:57"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 3249,
+                "NOM": "BIG",
+                "LOCALISATION": "DE",
+                "ACRONYME": "BIG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:13:47"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17683,
+                    "PSEUDO": "tabseN",
+                    "ROLE": null,
+                    "PRENOM": "Johannes",
+                    "NOM": "Wodarz",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-04-05",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:47"
+                },
+                {
+                    "ID": 18189,
+                    "PSEUDO": "faveN",
+                    "ROLE": null,
+                    "PRENOM": "Josef ",
+                    "NOM": "Baumann",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-02-08",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:46"
+                },
+                {
+                    "ID": 18290,
+                    "PSEUDO": "blameF",
+                    "ROLE": null,
+                    "PRENOM": "Benjamin",
+                    "NOM": "Bremer",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-06-10",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:38"
+                },
+                {
+                    "ID": 25135,
+                    "PSEUDO": "JDC",
+                    "ROLE": null,
+                    "PRENOM": "Jon",
+                    "NOM": "de Castro",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-04-07",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:47"
+                },
+                {
+                    "ID": 47893,
+                    "PSEUDO": "gr1ks",
+                    "ROLE": null,
+                    "PRENOM": "Gleb",
+                    "NOM": "Gazin",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:46"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 126699,
+                "NOM": "Nexus",
+                "LOCALISATION": "RO",
+                "ACRONYME": "NXS",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:13:57"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 28479,
+                    "PSEUDO": "shield",
+                    "ROLE": null,
+                    "PRENOM": "Roberts",
+                    "NOM": "Tipsis",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-19",
+                    "NATIONALITE": "LV",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:57"
+                },
+                {
+                    "ID": 29181,
+                    "PSEUDO": "fNk",
+                    "ROLE": null,
+                    "PRENOM": "Mihai ",
+                    "NOM": "Costache",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-02-07",
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:47"
+                },
+                {
+                    "ID": 29416,
+                    "PSEUDO": "s0und",
+                    "ROLE": null,
+                    "PRENOM": "Alexandru ",
+                    "NOM": "Ștefan",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-09-25",
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:56"
+                },
+                {
+                    "ID": 32758,
+                    "PSEUDO": "Nexius",
+                    "ROLE": null,
+                    "PRENOM": "Bram",
+                    "NOM": "Campana",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2003-12-19",
+                    "NATIONALITE": "BE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:56"
+                },
+                {
+                    "ID": 61609,
+                    "PSEUDO": "HOLY",
+                    "ROLE": null,
+                    "PRENOM": "Radu",
+                    "NOM": "Vrânceanu",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:56"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 126738,
+                "NOM": "SAW",
+                "LOCALISATION": "PT",
+                "ACRONYME": "SAW",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:14:05"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 21908,
+                    "PSEUDO": "MUTiRiS",
+                    "ROLE": null,
+                    "PRENOM": "Christopher",
+                    "NOM": "Fernandes",
+                    "AGE": 33,
+                    "DATE DE NAISSANCE": "1992-12-26",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:14:04"
+                },
+                {
+                    "ID": 29845,
+                    "PSEUDO": "ewjerkz",
+                    "ROLE": null,
+                    "PRENOM": "Michel ",
+                    "NOM": "Pinto",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-09-24",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:14:05"
+                },
+                {
+                    "ID": 29847,
+                    "PSEUDO": "story",
+                    "ROLE": null,
+                    "PRENOM": "João",
+                    "NOM": "Vieira",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-04-23",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:14:04"
+                },
+                {
+                    "ID": 42939,
+                    "PSEUDO": "krazy",
+                    "ROLE": null,
+                    "PRENOM": "Adones",
+                    "NOM": "Nobry",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2003-12-29",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:14:04"
+                },
+                {
+                    "ID": 53025,
+                    "PSEUDO": "Jayy2s",
+                    "ROLE": null,
+                    "PRENOM": "Gonçalo",
+                    "NOM": "Machado\t",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:13:59"
                 }
             ]
         },
