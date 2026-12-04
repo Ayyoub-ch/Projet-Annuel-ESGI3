@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834873,
+        "NOM": "MH_vs_HOU",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "20:15:42",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "22:39:58",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 9961,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2395,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "20:15:42",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "20:55:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133927,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 9962,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 928,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "20:56:15",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "21:11:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 9963,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1085,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "21:20:40",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "21:38:46",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 9964,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 922,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "22:07:21",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "22:22:44",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133927,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 9965,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 852,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "22:25:46",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "22:39:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133927,
+            "NOM": "Miami Heretics",
+            "LOCALISATION": "US",
+            "ACRONYME": "MH",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:07:22"
+        },
+        {
+            "ID": 139709,
+            "NOM": "Houston Empire",
+            "LOCALISATION": "US",
+            "ACRONYME": "HOU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:29:21"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133927
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139709
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22533,
+        "NOM": "Group A",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "09:12:25",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}

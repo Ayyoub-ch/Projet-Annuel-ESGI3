@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1818695,
+        "NOM": "Quarterfinal_3__ENVY_vs_SAW",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "15:00:06",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "17:46:39",
+        "DATE DE MODIFICATION": "2026-11-17",
+        "HEURE DE MODIFICATION": "12:51:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 240365,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3138,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "15:00:08",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "15:52:27",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3222,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 240366,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2577,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "16:02:53",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "16:45:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 240367,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2923,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "16:57:56",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "17:46:39",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 3222,
+            "NOM": "Envy",
+            "LOCALISATION": "US",
+            "ACRONYME": "ENVY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:59"
+        },
+        {
+            "ID": 126738,
+            "NOM": "SAW",
+            "LOCALISATION": "PT",
+            "ACRONYME": "SAW",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:14:05"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 3222
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 126738
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22490,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": "SE",
+        "REGION": "WEU",
+        "TIER": "b",
+        "CASH PRIZE": "30000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "21:14:05",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5511,
+        "NOM": "ROG Journey",
+        "DATE DE MODIFICATION": "2026-06-11",
+        "HEURE DE MODIFICATION": "13:21:37"
+    },
+    "SERIE": {
+        "ID": 11218,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-17",
+        "HEURE DE MODIFICATION": "12:51:30"
+    }
+}

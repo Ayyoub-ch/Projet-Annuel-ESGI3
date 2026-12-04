@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1832134,
+        "NOM": "Round_2__BTF_vs_LT",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "15:05:24",
+        "DATE DE FIN": "2026-12-04",
+        "HEURE DE FIN": "16:34:03",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241110,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1969,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "15:05:26",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "15:38:16",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138975,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241111,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2611,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "15:50:32",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "16:34:04",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138975,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138975,
+            "NOM": "Butterfly",
+            "LOCALISATION": "RU",
+            "ACRONYME": "BTF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:22:06"
+        },
+        {
+            "ID": 139491,
+            "NOM": "Lunacy Team",
+            "LOCALISATION": "RU",
+            "ACRONYME": "LT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:25:05"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138975
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139491
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22530,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "18:35:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11238,
+        "NOM": "Series #16 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59"
+    }
+}
