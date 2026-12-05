@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1847908,
+        "NOM": "Round_4__PARI_vs_1W",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "18:03:05",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "21:20:55",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742313,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2268,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "18:03:07",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "18:58:24",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 134536,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742314,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1882,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "19:14:07",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "20:02:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135712,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742315,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3751,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "20:18:24",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "21:20:56",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 134536,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135712,
+            "NOM": "PARIVISION",
+            "LOCALISATION": "RU",
+            "ACRONYME": "PARI",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:44"
+        },
+        {
+            "ID": 134536,
+            "NOM": "1w Team",
+            "LOCALISATION": "RU",
+            "ACRONYME": "1W",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:36"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 135712
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 134536
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22545,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-02",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-02",
+        "HEURE DE MODIFICATION": "10:24:17",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4125,
+        "NOM": "DreamLeague",
+        "DATE DE MODIFICATION": "2019-03-05",
+        "HEURE DE MODIFICATION": "11:02:02"
+    },
+    "SERIE": {
+        "ID": 11243,
+        "NOM": "Season 30 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49"
+    }
+}

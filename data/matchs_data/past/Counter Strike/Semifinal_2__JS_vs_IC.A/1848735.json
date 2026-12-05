@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1848735,
+        "NOM": "Semifinal_2__JS_vs_IC.A",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "14:03:18",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "16:04:15",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "19:38:25",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241782,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3982,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "14:03:20",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "15:09:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138101,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241783,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2799,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "15:17:36",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "16:04:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138101,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 134188,
+            "NOM": "Johnny Speeds",
+            "LOCALISATION": "SE",
+            "ACRONYME": "JS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:25:00"
+        },
+        {
+            "ID": 138101,
+            "NOM": "Inner Circle Academy",
+            "LOCALISATION": "UA",
+            "ACRONYME": "IC.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:16:28"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 134188
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138101
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22570,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "7000 United States Dollar",
+        "VAINQUEUR": 137739,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "19:38:25",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11257,
+        "NOM": "Europe Cup #13 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": 137739,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "19:38:25"
+    }
+}

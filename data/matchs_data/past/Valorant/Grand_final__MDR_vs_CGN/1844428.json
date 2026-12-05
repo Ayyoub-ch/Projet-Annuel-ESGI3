@@ -1,0 +1,166 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844428,
+        "NOM": "Grand_final__MDR_vs_CGN",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "16:08:44",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "21:04:46",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "16:51:11",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53900,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2726,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "16:08:45",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "16:54:12",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130398,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53901,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2792,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "17:07:57",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "17:54:29",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130398,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53902,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2363,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "18:13:39",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "18:53:03",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130451,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53903,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2981,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "19:15:44",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "20:05:25",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130451,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53904,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 2549,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "20:22:17",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "21:04:47",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130451,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 130451,
+            "NOM": "Mandatory",
+            "LOCALISATION": "FR",
+            "ACRONYME": "MDR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+        },
+        {
+            "ID": 130398,
+            "NOM": "CGN Esports",
+            "LOCALISATION": "DE",
+            "ACRONYME": "CGN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:10:00"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 130451
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 130398
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22550,
+        "NOM": "Group A",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 130451,
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "21:04:47",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11236,
+        "NOM": "EMEA Kickoff: Europe - Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-25",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "16:51:11"
+    }
+}

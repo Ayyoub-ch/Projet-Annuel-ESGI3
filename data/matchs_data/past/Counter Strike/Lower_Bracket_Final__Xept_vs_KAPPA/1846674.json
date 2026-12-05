@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1846674,
+        "NOM": "Lower_Bracket_Final__Xept_vs_KAPPA",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "16:34:32",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "19:18:58",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "00:05:43",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241386,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2279,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "16:34:32",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "17:12:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138689,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241387,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2653,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "17:26:27",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "18:10:40",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129494,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241388,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3171,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "18:26:07",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "19:18:59",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129494,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138689,
+            "NOM": "Xept",
+            "LOCALISATION": "SE",
+            "ACRONYME": "Xept",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:13:59"
+        },
+        {
+            "ID": 129494,
+            "NOM": "Kappa Bar",
+            "LOCALISATION": "SE",
+            "ACRONYME": "KAPPA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:40:49"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138689
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129494
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22555,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "SE",
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-04",
+        "HEURE DE MODIFICATION": "14:13:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4272,
+        "NOM": "Svenska Elitserien",
+        "DATE DE MODIFICATION": "2019-12-05",
+        "HEURE DE MODIFICATION": "10:21:28"
+    },
+    "SERIE": {
+        "ID": 11250,
+        "NOM": "Fall 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "00:05:43"
+    }
+}
