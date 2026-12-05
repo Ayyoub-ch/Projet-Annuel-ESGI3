@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-07",
         "HEURE DE FIN": "20:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:34:37",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:32:42",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -116,7 +116,7 @@
         {
             "NOM": "Round of 16 Match 5: G1 vs Leo",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -126,33 +126,33 @@
             "HEURE DE DEBUT": "2026-12-05",
             "DATE DE FIN": "2026-12-05",
             "HEURE DE FIN": "2026-12-05",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:06:40",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:32:15",
             "PRIZEPOOL": "25000 United States Dollar",
             "SLUG": "cs-go-cct-europe-2026-playoffs",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/cct_cs"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/bolt_ru"
             }
         },
         {
             "NOM": "Round of 16 Match 6: LUN vs FORZE.R",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-05",
-            "HEURE PRÉVUE": "12:00:00",
+            "HEURE PRÉVUE": "12:15:00",
             "DATE DE DEBUT": "2026-12-05",
             "HEURE DE DEBUT": "2026-12-05",
             "DATE DE FIN": "2026-12-05",
             "HEURE DE FIN": "2026-12-05",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:07:25",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:34:27",
             "PRIZEPOOL": "25000 United States Dollar",
             "SLUG": "cs-go-cct-europe-2026-playoffs",
             "TIER": "c",
@@ -239,7 +239,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 2: XMETA vs TBD",
+            "NOM": "Quarterfinal 2: XMETA vs G1",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -251,8 +251,8 @@
             "HEURE DE DEBUT": "2026-12-06",
             "DATE DE FIN": "2026-12-06",
             "HEURE DE FIN": "2026-12-06",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-04",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:05:42",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:24:35",
             "PRIZEPOOL": "25000 United States Dollar",
             "SLUG": "cs-go-cct-europe-2026-playoffs",
             "TIER": "c",
@@ -434,8 +434,8 @@
             "ID": 135126,
             "NOM": "FORZE Reload",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:34:27",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:32:41",
             "ACRONYME": "FORZE.R"
         },
         {
@@ -911,8 +911,8 @@
                 "NOM": "FORZE Reload",
                 "LOCALISATION": "RU",
                 "ACRONYME": "FORZE.R",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:34:27"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:32:41"
             },
             "JOUEURS": [
                 {
@@ -942,6 +942,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "21:34:24"
                 },
                 {
+                    "ID": 31887,
+                    "PSEUDO": "YumsaN",
+                    "ROLE": null,
+                    "PRENOM": "Vadim",
+                    "NOM": "Toropynin",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-19",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:32:41"
+                },
+                {
                     "ID": 42771,
                     "PSEUDO": "KusMe",
                     "ROLE": null,
@@ -953,6 +966,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
                     "HEURE DE LA DERNIERE MODIFICATION": "21:34:26"
+                },
+                {
+                    "ID": 47935,
+                    "PSEUDO": "finW",
+                    "ROLE": null,
+                    "PRENOM": "Aleksandr",
+                    "NOM": "Potapov",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:32:39"
                 },
                 {
                     "ID": 48844,
