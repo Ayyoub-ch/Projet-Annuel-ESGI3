@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834888,
+        "NOM": "FAZE.V_vs_GMG",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "00:56:35",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "02:09:52",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 10031,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 536,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "00:56:35",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "01:05:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10032,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1427,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "01:05:44",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "01:29:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139666,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10033,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1240,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "01:29:33",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "01:50:14",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10034,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1177,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "01:50:15",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "02:09:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137602,
+            "NOM": "FaZe Vegas",
+            "LOCALISATION": "US",
+            "ACRONYME": "FAZE.V",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:24:58"
+        },
+        {
+            "ID": 139666,
+            "NOM": "Gentle Green",
+            "LOCALISATION": "US",
+            "ACRONYME": "GMG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:24:56"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 137602
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139666
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22536,
+        "NOM": "Group D",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-07",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-11-27",
+        "HEURE DE MODIFICATION": "13:24:58",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}

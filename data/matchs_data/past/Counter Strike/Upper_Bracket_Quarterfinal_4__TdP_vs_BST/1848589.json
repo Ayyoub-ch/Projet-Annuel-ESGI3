@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1848589,
+        "NOM": "Upper_Bracket_Quarterfinal_4__TdP_vs_BST",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "22:08:37",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "00:57:25",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "18:00:14",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241476,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3536,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "22:08:37",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "23:07:34",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138620,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241477,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1543,
+            "DATE DE DEBUT DE PARTIE": "2026-12-04",
+            "HEURE DE DEBUT DE PARTIE": "23:26:57",
+            "DATE DE FIN DE PARTIE": "2026-12-04",
+            "HEURE DE FIN DE PARTIE": "23:52:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 132800,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241478,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2915,
+            "DATE DE DEBUT DE PARTIE": "2026-12-05",
+            "HEURE DE DEBUT DE PARTIE": "00:08:50",
+            "DATE DE FIN DE PARTIE": "2026-12-05",
+            "HEURE DE FIN DE PARTIE": "00:57:25",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138620,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138620,
+            "NOM": "Turma do Pagode",
+            "LOCALISATION": "BR",
+            "ACRONYME": "TdP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:08:10"
+        },
+        {
+            "ID": 132800,
+            "NOM": "BESTIA",
+            "LOCALISATION": "AR",
+            "ACRONYME": "BST",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:59:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138620
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 132800
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22563,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "SA",
+        "TIER": "c",
+        "CASH PRIZE": "17500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "22:00:00",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "23:52:15",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11254,
+        "NOM": "South America Cup #4 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "22:00:00",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "18:00:14"
+    }
+}
