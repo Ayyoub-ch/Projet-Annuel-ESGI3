@@ -17681,6 +17681,9 @@ elif router_choice == "Football":
         st.write("Explication sur les données des Matchs :")   
         st.write("1 ligne = 1 match")
         
+        st.write("Pour les équipes locales et visiteuses, l'ID correspond au match")
+        st.write("Exemple: Equipe 0 Local a affrontée Equipe 0 Visiteur")
+                 
         st.write("Horodatage : exprimée en secondes")
     
         st.write("Pour les périodes : exprimée en secondes")
