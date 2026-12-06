@@ -21,7 +21,7 @@ APIS = {
 }
 
 # ========================================
-# VERIFICATION DE LA CONNECTION À L'API E-SPORT
+# VERIFICATION DE LA CONNECTION À L'API 
 # ========================================
 def check_api_connection(api_url):
     try:
@@ -11805,12 +11805,12 @@ elif router_choice == "Football":
                         st.json(fetch_data(endpoint))
                         if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
                             st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-    # Explications
-    st.write("Explication sur les données des Equipes :")   
-    st.write("- La colonne Nationale vérifie si l'équipe en question est l'équipe nationale du pays")    
-    st.write("- La Surface désigne la matière utilisée pour le terrain")
-    st.write("  - grass : Gazon")
-    st.write("  - artificial turf : Gazon Synthétique")
+        # Explications
+        st.write("Explication sur les données des Equipes :")   
+        st.write("- La colonne Nationale vérifie si l'équipe en question est l'équipe nationale du pays")    
+        st.write("- La Surface désigne la matière utilisée pour le terrain")
+        st.write("  - grass : Gazon")
+        st.write("  - artificial turf : Gazon Synthétique")
 
     
     # =============
