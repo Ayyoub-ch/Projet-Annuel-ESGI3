@@ -17642,11 +17642,11 @@ elif router_choice == "Football":
                     if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
-    st.write("Explication sur les données des Matchs :")   
-    st.write("Horodatage : exprimée en secondes")
-
-    st.write("Pour les périodes : exprimée en secondes")
-
-    st.write("Pour les statuts, le temps écoulé est exprimé en minutes")
-
-    st.write("Extra : Temps supplémentaire")
+        st.write("Explication sur les données des Matchs :")   
+        st.write("Horodatage : exprimée en secondes")
+    
+        st.write("Pour les périodes : exprimée en secondes")
+    
+        st.write("Pour les statuts, le temps écoulé est exprimé en minutes")
+    
+        st.write("Extra : Temps supplémentaire")
