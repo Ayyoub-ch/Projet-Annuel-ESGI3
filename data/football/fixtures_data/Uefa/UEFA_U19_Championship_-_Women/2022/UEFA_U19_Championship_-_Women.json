@@ -1,0 +1,992 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879800,
+            "ARBITRE": "K. Sipos",
+            "ZONE": "UTC",
+            "DATE": "2022-06-27",
+            "HEURE": "09:00:00",
+            "HORODATAGE": 27605340
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27605340,
+            "DEUXIEME PERIODE": 27605400
+        },
+        "STADE": {
+            "ID": 2495,
+            "NOM": "Městský stadion - Vítkovice Aréna",
+            "VILLE": "Ostrava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19060,
+                "NOM": "Czech Republic U19 W",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 19062,
+                "NOM": "France U19 W",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879801,
+            "ARBITRE": "Catarina Ferreira",
+            "ZONE": "UTC",
+            "DATE": "2022-06-27",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 27605580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27605580,
+            "DEUXIEME PERIODE": 27605640
+        },
+        "STADE": {
+            "ID": 5287,
+            "NOM": "Stadion Stovky",
+            "VILLE": "Frýdek-Místek"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19067,
+                "NOM": "Sweden U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19063,
+                "NOM": "Germany U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879803,
+            "ARBITRE": "K. Lisiecka-Sęk",
+            "ZONE": "UTC",
+            "DATE": "2022-06-27",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27605730
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27605730,
+            "DEUXIEME PERIODE": 27605790
+        },
+        "STADE": {
+            "ID": 2498,
+            "NOM": "Městský Stadión",
+            "VILLE": "Karviná"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19061,
+                "NOM": "England U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19065,
+                "NOM": "Norway U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879802,
+            "ARBITRE": "L. van der Helm",
+            "ZONE": "UTC",
+            "DATE": "2022-06-27",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27605730
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27605730,
+            "DEUXIEME PERIODE": 27605790
+        },
+        "STADE": {
+            "ID": 2499,
+            "NOM": "Stadion v Městských sadech",
+            "VILLE": "Opava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19066,
+                "NOM": "Spain U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19064,
+                "NOM": "Italy U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879804,
+            "ARBITRE": "J. Pejkovic",
+            "ZONE": "UTC",
+            "DATE": "2022-06-30",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 27609900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27609900,
+            "DEUXIEME PERIODE": 27609960
+        },
+        "STADE": {
+            "ID": 18760,
+            "NOM": "Bazaly",
+            "VILLE": "Slezská Ostrava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19064,
+                "NOM": "Italy U19 W",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 19062,
+                "NOM": "France U19 W",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879805,
+            "ARBITRE": "I. Peşu",
+            "ZONE": "UTC",
+            "DATE": "2022-06-30",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 27609900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27609900,
+            "DEUXIEME PERIODE": 27609960
+        },
+        "STADE": {
+            "ID": 2498,
+            "NOM": "Městský Stadión",
+            "VILLE": "Karviná"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19065,
+                "NOM": "Norway U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19063,
+                "NOM": "Germany U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879806,
+            "ARBITRE": "K. Lisiecka-Sęk",
+            "ZONE": "UTC",
+            "DATE": "2022-06-30",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27610050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27610050,
+            "DEUXIEME PERIODE": 27610110
+        },
+        "STADE": {
+            "ID": 2499,
+            "NOM": "Stadion v Městských sadech",
+            "VILLE": "Opava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19060,
+                "NOM": "Czech Republic U19 W",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 19066,
+                "NOM": "Spain U19 W",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 5
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 5
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879807,
+            "ARBITRE": "K. Sipos",
+            "ZONE": "UTC",
+            "DATE": "2022-06-30",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27610050
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27610050,
+            "DEUXIEME PERIODE": 27610110
+        },
+        "STADE": {
+            "ID": 5287,
+            "NOM": "Stadion Stovky",
+            "VILLE": "Frýdek-Místek"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19067,
+                "NOM": "Sweden U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19061,
+                "NOM": "England U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879808,
+            "ARBITRE": "Catarina Ferreira",
+            "ZONE": "UTC",
+            "DATE": "2022-07-03",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27614370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27614370,
+            "DEUXIEME PERIODE": 27614430
+        },
+        "STADE": {
+            "ID": 18760,
+            "NOM": "Bazaly",
+            "VILLE": "Slezská Ostrava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19062,
+                "NOM": "France U19 W",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 19066,
+                "NOM": "Spain U19 W",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879809,
+            "ARBITRE": "I. Peşu",
+            "ZONE": "UTC",
+            "DATE": "2022-07-03",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27614370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27614370,
+            "DEUXIEME PERIODE": 27614430
+        },
+        "STADE": {
+            "ID": 5287,
+            "NOM": "Stadion Stovky",
+            "VILLE": "Frýdek-Místek"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19064,
+                "NOM": "Italy U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19060,
+                "NOM": "Czech Republic U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879811,
+            "ARBITRE": "J. Pejkovic",
+            "ZONE": "UTC",
+            "DATE": "2022-07-03",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 27614520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27614520,
+            "DEUXIEME PERIODE": 27614580
+        },
+        "STADE": {
+            "ID": 2498,
+            "NOM": "Městský Stadión",
+            "VILLE": "Karviná"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19063,
+                "NOM": "Germany U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19061,
+                "NOM": "England U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 879810,
+            "ARBITRE": "L. van der Helm",
+            "ZONE": "UTC",
+            "DATE": "2022-07-03",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 27614520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27614520,
+            "DEUXIEME PERIODE": 27614580
+        },
+        "STADE": {
+            "ID": 2499,
+            "NOM": "Stadion v Městských sadech",
+            "VILLE": "Opava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19065,
+                "NOM": "Norway U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19067,
+                "NOM": "Sweden U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 883570,
+            "ARBITRE": "Catarina Ferreira",
+            "ZONE": "UTC",
+            "DATE": "2022-07-06",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 27618540
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27618540,
+            "DEUXIEME PERIODE": 27618600
+        },
+        "STADE": {
+            "ID": 2499,
+            "NOM": "Stadion v Městských sadech",
+            "VILLE": "Opava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19066,
+                "NOM": "Spain U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19067,
+                "NOM": "Sweden U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 883571,
+            "ARBITRE": "L. van der Helm",
+            "ZONE": "UTC",
+            "DATE": "2022-07-06",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27618690
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27618690,
+            "DEUXIEME PERIODE": 27618750
+        },
+        "STADE": {
+            "ID": 2498,
+            "NOM": "Městský Stadión",
+            "VILLE": "Karviná"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19065,
+                "NOM": "Norway U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19062,
+                "NOM": "France U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 885361,
+            "ARBITRE": "I. Peşu",
+            "ZONE": "UTC",
+            "DATE": "2022-07-09",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 27622860
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27622860,
+            "DEUXIEME PERIODE": 27622920
+        },
+        "STADE": {
+            "ID": 2495,
+            "NOM": "Městský stadion - Vítkovice Aréna",
+            "VILLE": "Ostrava"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 918,
+            "NOM": "UEFA U19 Championship - Women",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19066,
+                "NOM": "Spain U19 W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19065,
+                "NOM": "Norway U19 W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

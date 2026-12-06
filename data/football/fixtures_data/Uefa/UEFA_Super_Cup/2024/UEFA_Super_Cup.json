@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1202168,
+            "ARBITRE": "S. Schärer",
+            "ZONE": "UTC",
+            "DATE": "2024-08-14",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28727700
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28727700,
+            "DEUXIEME PERIODE": 28727760
+        },
+        "STADE": {
+            "ID": 1245,
+            "NOM": "Stadion Narodowy",
+            "VILLE": "Warszawa"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 531,
+            "NOM": "UEFA Super Cup",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 541,
+                "NOM": "Real Madrid",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 499,
+                "NOM": "Atalanta",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

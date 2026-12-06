@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1081806,
+            "ARBITRE": "R. Obrenović",
+            "ZONE": "UTC",
+            "DATE": "2023-07-19",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 28163280
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28163280,
+            "DEUXIEME PERIODE": 28163340
+        },
+        "STADE": {
+            "ID": 1494,
+            "NOM": "Estadio Ramón Sánchez Pizjuán",
+            "VILLE": "Sevilla"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1024,
+            "NOM": "UEFA - CONMEBOL - Club Challenge",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 536,
+                "NOM": "Sevilla",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1153,
+                "NOM": "Independiente del Valle",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            }
+        }
+    }
+]

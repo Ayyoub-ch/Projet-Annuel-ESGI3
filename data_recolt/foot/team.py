@@ -302,3 +302,7 @@ for country in countries:
             print(f"Equipe '{nom_team}' (PAYS {pays_team}) (ID {id_team}) sauvegardée dans '{chemin_fichier_json}'")
         except OSError as e:
             print(f"Erreur lors de la sauvegarde de la ligue '{id_team}' : {e}")
+
+
+
+

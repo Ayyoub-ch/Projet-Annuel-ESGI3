@@ -1,0 +1,3368 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145509,
+            "ARBITRE": "C. Turpin",
+            "ZONE": "UTC",
+            "DATE": "2024-06-14",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28639860
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28639860,
+            "DEUXIEME PERIODE": 28639920
+        },
+        "STADE": {
+            "ID": 700,
+            "NOM": "Allianz Arena",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 25,
+                "NOM": "Germany",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1108,
+                "NOM": "Scotland",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145510,
+            "ARBITRE": "S. Vinčić",
+            "ZONE": "UTC",
+            "DATE": "2024-06-15",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28640940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28640940,
+            "DEUXIEME PERIODE": 28641000
+        },
+        "STADE": {
+            "ID": 731,
+            "NOM": "RheinEnergieSTADION",
+            "VILLE": "Köln"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 769,
+                "NOM": "Hungary",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 15,
+                "NOM": "Switzerland",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145511,
+            "ARBITRE": "M. Oliver",
+            "ZONE": "UTC",
+            "DATE": "2024-06-15",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28641120
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28641120,
+            "DEUXIEME PERIODE": 28641180
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3,
+                "NOM": "Croatia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145512,
+            "ARBITRE": "F. Zwayer",
+            "ZONE": "UTC",
+            "DATE": "2024-06-15",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28641300
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28641300,
+            "DEUXIEME PERIODE": 28641360
+        },
+        "STADE": {
+            "ID": 19381,
+            "NOM": "SIGNAL IDUNA PARK",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 768,
+                "NOM": "Italy",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 778,
+                "NOM": "Albania",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189846,
+            "ARBITRE": "Artur Soares Dias",
+            "ZONE": "UTC",
+            "DATE": "2024-06-16",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28642380
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28642380,
+            "DEUXIEME PERIODE": 28642440
+        },
+        "STADE": {
+            "ID": 720,
+            "NOM": "Volksparkstadion",
+            "VILLE": "Hamburg"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24,
+                "NOM": "Poland",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145513,
+            "ARBITRE": "S. Schärer",
+            "ZONE": "UTC",
+            "DATE": "2024-06-16",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28642560
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28642560,
+            "DEUXIEME PERIODE": 28642620
+        },
+        "STADE": {
+            "ID": 20473,
+            "NOM": "MHPArena",
+            "VILLE": "Stuttgart"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1091,
+                "NOM": "Slovenia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 21,
+                "NOM": "Denmark",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145514,
+            "ARBITRE": "D. Orsato",
+            "ZONE": "UTC",
+            "DATE": "2024-06-16",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28642740
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28642740,
+            "DEUXIEME PERIODE": 28642800
+        },
+        "STADE": {
+            "ID": 741,
+            "NOM": "VELTINS-Arena",
+            "VILLE": "Gelsenkirchen"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 14,
+                "NOM": "Serbia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189847,
+            "ARBITRE": "G. Nyberg",
+            "ZONE": "UTC",
+            "DATE": "2024-06-17",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28643820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28643820,
+            "DEUXIEME PERIODE": 28643880
+        },
+        "STADE": {
+            "ID": 700,
+            "NOM": "Allianz Arena",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 774,
+                "NOM": "Romania",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 772,
+                "NOM": "Ukraine",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145516,
+            "ARBITRE": "H. Meler",
+            "ZONE": "UTC",
+            "DATE": "2024-06-17",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28644000
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28644000,
+            "DEUXIEME PERIODE": 28644060
+        },
+        "STADE": {
+            "ID": 10491,
+            "NOM": "Deutsche Bank Park",
+            "VILLE": "Frankfurt am Main"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1,
+                "NOM": "Belgium",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 773,
+                "NOM": "Slovakia",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145515,
+            "ARBITRE": "Gil Manzano",
+            "ZONE": "UTC",
+            "DATE": "2024-06-17",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28644180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28644180,
+            "DEUXIEME PERIODE": 28644240
+        },
+        "STADE": {
+            "ID": 714,
+            "NOM": "Merkur Spiel-Arena",
+            "VILLE": "Düsseldorf"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 775,
+                "NOM": "Austria",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189848,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2024-06-18",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28645440
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28645440,
+            "DEUXIEME PERIODE": 28645500
+        },
+        "STADE": {
+            "ID": 19381,
+            "NOM": "SIGNAL IDUNA PARK",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 777,
+                "NOM": "Türkiye",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1104,
+                "NOM": "Georgia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145517,
+            "ARBITRE": "M. Guida",
+            "ZONE": "UTC",
+            "DATE": "2024-06-18",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28645620
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28645620,
+            "DEUXIEME PERIODE": 28645680
+        },
+        "STADE": {
+            "ID": 738,
+            "NOM": "Red Bull Arena",
+            "VILLE": "Leipzig"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 1",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 27,
+                "NOM": "Portugal",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 770,
+                "NOM": "Czech Republic",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145520,
+            "ARBITRE": "F. Letexier",
+            "ZONE": "UTC",
+            "DATE": "2024-06-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28646700
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28646700,
+            "DEUXIEME PERIODE": 28646760
+        },
+        "STADE": {
+            "ID": 720,
+            "NOM": "Volksparkstadion",
+            "VILLE": "Hamburg"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3,
+                "NOM": "Croatia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 778,
+                "NOM": "Albania",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145519,
+            "ARBITRE": "D. Makkelie",
+            "ZONE": "UTC",
+            "DATE": "2024-06-19",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28646880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28646880,
+            "DEUXIEME PERIODE": 28646940
+        },
+        "STADE": {
+            "ID": 20473,
+            "NOM": "MHPArena",
+            "VILLE": "Stuttgart"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 25,
+                "NOM": "Germany",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 769,
+                "NOM": "Hungary",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145518,
+            "ARBITRE": "I. Kružliak",
+            "ZONE": "UTC",
+            "DATE": "2024-06-19",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28647060
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28647060,
+            "DEUXIEME PERIODE": 28647120
+        },
+        "STADE": {
+            "ID": 731,
+            "NOM": "RheinEnergieSTADION",
+            "VILLE": "Köln"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1108,
+                "NOM": "Scotland",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 15,
+                "NOM": "Switzerland",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145523,
+            "ARBITRE": "I. Kovács",
+            "ZONE": "UTC",
+            "DATE": "2024-06-20",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28648140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28648140,
+            "DEUXIEME PERIODE": 28648200
+        },
+        "STADE": {
+            "ID": 700,
+            "NOM": "Allianz Arena",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1091,
+                "NOM": "Slovenia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 14,
+                "NOM": "Serbia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145522,
+            "ARBITRE": "Artur Soares Dias",
+            "ZONE": "UTC",
+            "DATE": "2024-06-20",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28648320
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28648320,
+            "DEUXIEME PERIODE": 28648380
+        },
+        "STADE": {
+            "ID": 10491,
+            "NOM": "Deutsche Bank Park",
+            "VILLE": "Frankfurt am Main"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 21,
+                "NOM": "Denmark",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145521,
+            "ARBITRE": "S. Vinčić",
+            "ZONE": "UTC",
+            "DATE": "2024-06-20",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28648500
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28648500,
+            "DEUXIEME PERIODE": 28648560
+        },
+        "STADE": {
+            "ID": 741,
+            "NOM": "VELTINS-Arena",
+            "VILLE": "Gelsenkirchen"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 768,
+                "NOM": "Italy",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189849,
+            "ARBITRE": "M. Oliver",
+            "ZONE": "UTC",
+            "DATE": "2024-06-21",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28649580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28649580,
+            "DEUXIEME PERIODE": 28649640
+        },
+        "STADE": {
+            "ID": 714,
+            "NOM": "Merkur Spiel-Arena",
+            "VILLE": "Düsseldorf"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 773,
+                "NOM": "Slovakia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 772,
+                "NOM": "Ukraine",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189850,
+            "ARBITRE": "H. Meler",
+            "ZONE": "UTC",
+            "DATE": "2024-06-21",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28649760
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28649760,
+            "DEUXIEME PERIODE": 28649820
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24,
+                "NOM": "Poland",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 775,
+                "NOM": "Austria",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145524,
+            "ARBITRE": "A. Taylor",
+            "ZONE": "UTC",
+            "DATE": "2024-06-21",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28649940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28649940,
+            "DEUXIEME PERIODE": 28650000
+        },
+        "STADE": {
+            "ID": 738,
+            "NOM": "Red Bull Arena",
+            "VILLE": "Leipzig"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189851,
+            "ARBITRE": "D. Siebert",
+            "ZONE": "UTC",
+            "DATE": "2024-06-22",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 28651020
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28651020,
+            "DEUXIEME PERIODE": 28651080
+        },
+        "STADE": {
+            "ID": 720,
+            "NOM": "Volksparkstadion",
+            "VILLE": "Hamburg"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1104,
+                "NOM": "Georgia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 770,
+                "NOM": "Czech Republic",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145526,
+            "ARBITRE": "F. Zwayer",
+            "ZONE": "UTC",
+            "DATE": "2024-06-22",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28651200
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28651200,
+            "DEUXIEME PERIODE": 28651260
+        },
+        "STADE": {
+            "ID": 19381,
+            "NOM": "SIGNAL IDUNA PARK",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 777,
+                "NOM": "Türkiye",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 27,
+                "NOM": "Portugal",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145525,
+            "ARBITRE": "S. Marciniak",
+            "ZONE": "UTC",
+            "DATE": "2024-06-22",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28651380
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28651380,
+            "DEUXIEME PERIODE": 28651440
+        },
+        "STADE": {
+            "ID": 731,
+            "NOM": "RheinEnergieSTADION",
+            "VILLE": "Köln"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 2",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1,
+                "NOM": "Belgium",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 774,
+                "NOM": "Romania",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145527,
+            "ARBITRE": "D. Orsato",
+            "ZONE": "UTC",
+            "DATE": "2024-06-23",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28652820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28652820,
+            "DEUXIEME PERIODE": 28652880
+        },
+        "STADE": {
+            "ID": 10491,
+            "NOM": "Deutsche Bank Park",
+            "VILLE": "Frankfurt am Main"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15,
+                "NOM": "Switzerland",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 25,
+                "NOM": "Germany",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145528,
+            "ARBITRE": "F. Tello",
+            "ZONE": "UTC",
+            "DATE": "2024-06-23",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28652820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28652820,
+            "DEUXIEME PERIODE": 28652880
+        },
+        "STADE": {
+            "ID": 20473,
+            "NOM": "MHPArena",
+            "VILLE": "Stuttgart"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group A - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1108,
+                "NOM": "Scotland",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 769,
+                "NOM": "Hungary",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145529,
+            "ARBITRE": "D. Makkelie",
+            "ZONE": "UTC",
+            "DATE": "2024-06-24",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28654260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28654260,
+            "DEUXIEME PERIODE": 28654320
+        },
+        "STADE": {
+            "ID": 738,
+            "NOM": "Red Bull Arena",
+            "VILLE": "Leipzig"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3,
+                "NOM": "Croatia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 768,
+                "NOM": "Italy",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145530,
+            "ARBITRE": "G. Nyberg",
+            "ZONE": "UTC",
+            "DATE": "2024-06-24",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28654260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28654260,
+            "DEUXIEME PERIODE": 28654320
+        },
+        "STADE": {
+            "ID": 714,
+            "NOM": "Merkur Spiel-Arena",
+            "VILLE": "Düsseldorf"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group B - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 778,
+                "NOM": "Albania",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189852,
+            "ARBITRE": "M. Guida",
+            "ZONE": "UTC",
+            "DATE": "2024-06-25",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28655520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28655520,
+            "DEUXIEME PERIODE": 28655580
+        },
+        "STADE": {
+            "ID": 19381,
+            "NOM": "SIGNAL IDUNA PARK",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 24,
+                "NOM": "Poland",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145533,
+            "ARBITRE": "I. Kružliak",
+            "ZONE": "UTC",
+            "DATE": "2024-06-25",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28655520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28655520,
+            "DEUXIEME PERIODE": 28655580
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group D - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 775,
+                "NOM": "Austria",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145531,
+            "ARBITRE": "C. Turpin",
+            "ZONE": "UTC",
+            "DATE": "2024-06-25",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28655700
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28655700,
+            "DEUXIEME PERIODE": 28655760
+        },
+        "STADE": {
+            "ID": 731,
+            "NOM": "RheinEnergieSTADION",
+            "VILLE": "Köln"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1091,
+                "NOM": "Slovenia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145532,
+            "ARBITRE": "F. Letexier",
+            "ZONE": "UTC",
+            "DATE": "2024-06-25",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28655700
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28655700,
+            "DEUXIEME PERIODE": 28655760
+        },
+        "STADE": {
+            "ID": 700,
+            "NOM": "Allianz Arena",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group C - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 21,
+                "NOM": "Denmark",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 14,
+                "NOM": "Serbia",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189853,
+            "ARBITRE": "A. Taylor",
+            "ZONE": "UTC",
+            "DATE": "2024-06-26",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28656960
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28656960,
+            "DEUXIEME PERIODE": 28657020
+        },
+        "STADE": {
+            "ID": 20473,
+            "NOM": "MHPArena",
+            "VILLE": "Stuttgart"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 772,
+                "NOM": "Ukraine",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1,
+                "NOM": "Belgium",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145534,
+            "ARBITRE": "D. Siebert",
+            "ZONE": "UTC",
+            "DATE": "2024-06-26",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28656960
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28656960,
+            "DEUXIEME PERIODE": 28657020
+        },
+        "STADE": {
+            "ID": 10491,
+            "NOM": "Deutsche Bank Park",
+            "VILLE": "Frankfurt am Main"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group E - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 773,
+                "NOM": "Slovakia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 774,
+                "NOM": "Romania",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1145535,
+            "ARBITRE": "I. Kovács",
+            "ZONE": "UTC",
+            "DATE": "2024-06-26",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28657140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28657140,
+            "DEUXIEME PERIODE": 28657200
+        },
+        "STADE": {
+            "ID": 720,
+            "NOM": "Volksparkstadion",
+            "VILLE": "Hamburg"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 770,
+                "NOM": "Czech Republic",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 777,
+                "NOM": "Türkiye",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1189854,
+            "ARBITRE": "S. Schärer",
+            "ZONE": "UTC",
+            "DATE": "2024-06-26",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28657140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28657140,
+            "DEUXIEME PERIODE": 28657200
+        },
+        "STADE": {
+            "ID": 741,
+            "NOM": "VELTINS-Arena",
+            "VILLE": "Gelsenkirchen"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Group F - 3",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1104,
+                "NOM": "Georgia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 27,
+                "NOM": "Portugal",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1212958,
+            "ARBITRE": "S. Marciniak",
+            "ZONE": "UTC",
+            "DATE": "2024-06-29",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28661280
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28661280,
+            "DEUXIEME PERIODE": 28661340
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15,
+                "NOM": "Switzerland",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 768,
+                "NOM": "Italy",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1214156,
+            "ARBITRE": "M. Oliver",
+            "ZONE": "UTC",
+            "DATE": "2024-06-29",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28661460
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28661460,
+            "DEUXIEME PERIODE": 28661520
+        },
+        "STADE": {
+            "ID": 20733,
+            "NOM": "BVB Stadion Dortmund",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 25,
+                "NOM": "Germany",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 21,
+                "NOM": "Denmark",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215074,
+            "ARBITRE": "H. Meler",
+            "ZONE": "UTC",
+            "DATE": "2024-06-30",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28662720
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28662720,
+            "DEUXIEME PERIODE": 28662780
+        },
+        "STADE": {
+            "ID": 20738,
+            "NOM": "Arena AufSchalke",
+            "VILLE": "Gelsenkirchen"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 773,
+                "NOM": "Slovakia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215075,
+            "ARBITRE": "F. Letexier",
+            "ZONE": "UTC",
+            "DATE": "2024-06-30",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28662900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28662900,
+            "DEUXIEME PERIODE": 28662960
+        },
+        "STADE": {
+            "ID": 20736,
+            "NOM": "Cologne Stadium",
+            "VILLE": "Köln"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1104,
+                "NOM": "Georgia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215073,
+            "ARBITRE": "G. Nyberg",
+            "ZONE": "UTC",
+            "DATE": "2024-07-01",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28664160
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28664160,
+            "DEUXIEME PERIODE": 28664220
+        },
+        "STADE": {
+            "ID": 20735,
+            "NOM": "Düsseldorf Arena",
+            "VILLE": "Düsseldorf"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1,
+                "NOM": "Belgium",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215076,
+            "ARBITRE": "D. Orsato",
+            "ZONE": "UTC",
+            "DATE": "2024-07-01",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28664340
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28664340,
+            "DEUXIEME PERIODE": 28664400
+        },
+        "STADE": {
+            "ID": 20734,
+            "NOM": "Frankfurt Arena",
+            "VILLE": "Frankfurt am Main"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 27,
+                "NOM": "Portugal",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1091,
+                "NOM": "Slovenia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215077,
+            "ARBITRE": "F. Zwayer",
+            "ZONE": "UTC",
+            "DATE": "2024-07-02",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28665600
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28665600,
+            "DEUXIEME PERIODE": 28665660
+        },
+        "STADE": {
+            "ID": 20732,
+            "NOM": "Fußball Arena München",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 774,
+                "NOM": "Romania",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1215078,
+            "ARBITRE": "Artur Soares Dias",
+            "ZONE": "UTC",
+            "DATE": "2024-07-02",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28665780
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28665780,
+            "DEUXIEME PERIODE": 28665840
+        },
+        "STADE": {
+            "ID": 20737,
+            "NOM": "Leipzig Stadium",
+            "VILLE": "Leipzig"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 775,
+                "NOM": "Austria",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 777,
+                "NOM": "Türkiye",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1219688,
+            "ARBITRE": "A. Taylor",
+            "ZONE": "UTC",
+            "DATE": "2024-07-05",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28669920
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28669920,
+            "DEUXIEME PERIODE": 28669980
+        },
+        "STADE": {
+            "ID": 20739,
+            "NOM": "Stuttgart Arena",
+            "VILLE": "Stuttgart"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 25,
+                "NOM": "Germany",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1219959,
+            "ARBITRE": "M. Oliver",
+            "ZONE": "UTC",
+            "DATE": "2024-07-05",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28670100
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28670100,
+            "DEUXIEME PERIODE": 28670160
+        },
+        "STADE": {
+            "ID": 720,
+            "NOM": "Volksparkstadion",
+            "VILLE": "Hamburg"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 27,
+                "NOM": "Portugal",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 3,
+                "VISITEURS": 5
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1219689,
+            "ARBITRE": "D. Orsato",
+            "ZONE": "UTC",
+            "DATE": "2024-07-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28671360
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28671360,
+            "DEUXIEME PERIODE": 28671420
+        },
+        "STADE": {
+            "ID": 20735,
+            "NOM": "Düsseldorf Arena",
+            "VILLE": "Düsseldorf"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 15,
+                "NOM": "Switzerland",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 5,
+                "VISITEURS": 3
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1220308,
+            "ARBITRE": "C. Turpin",
+            "ZONE": "UTC",
+            "DATE": "2024-07-06",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28671540
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28671540,
+            "DEUXIEME PERIODE": 28671600
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 777,
+                "NOM": "Türkiye",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1225853,
+            "ARBITRE": "S. Vinčić",
+            "ZONE": "UTC",
+            "DATE": "2024-07-09",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28675860
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28675860,
+            "DEUXIEME PERIODE": 28675920
+        },
+        "STADE": {
+            "ID": 20732,
+            "NOM": "Fußball Arena München",
+            "VILLE": "München"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2,
+                "NOM": "France",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1227539,
+            "ARBITRE": "F. Zwayer",
+            "ZONE": "UTC",
+            "DATE": "2024-07-10",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28677300
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28677300,
+            "DEUXIEME PERIODE": 28677360
+        },
+        "STADE": {
+            "ID": 19381,
+            "NOM": "SIGNAL IDUNA PARK",
+            "VILLE": "Dortmund"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1118,
+                "NOM": "Netherlands",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1232551,
+            "ARBITRE": "F. Letexier",
+            "ZONE": "UTC",
+            "DATE": "2024-07-14",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 28683060
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28683060,
+            "DEUXIEME PERIODE": 28683120
+        },
+        "STADE": {
+            "ID": 694,
+            "NOM": "Olympiastadion Berlin",
+            "VILLE": "Berlin"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 4,
+            "NOM": "Euro Championship",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9,
+                "NOM": "Spain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10,
+                "NOM": "England",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

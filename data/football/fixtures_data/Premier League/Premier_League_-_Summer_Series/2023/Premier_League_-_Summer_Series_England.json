@@ -1,0 +1,596 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066920,
+            "ARBITRE": "R. Jones",
+            "ZONE": "UTC",
+            "DATE": "2023-07-22",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 28167780
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28167780,
+            "DEUXIEME PERIODE": 28167840
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Lincoln Financial Field",
+            "VILLE": "Philadelphia, Pennsylvania"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 49,
+                "NOM": "Chelsea",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 51,
+                "NOM": "Brighton",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066921,
+            "ARBITRE": "P. Bankes",
+            "ZONE": "UTC",
+            "DATE": "2023-07-23",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 28169040
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28169040,
+            "DEUXIEME PERIODE": 28169100
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Lincoln Financial Field",
+            "VILLE": "Philadelphia, Pennsylvania"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 36,
+                "NOM": "Fulham",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 55,
+                "NOM": "Brentford",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066922,
+            "ARBITRE": "L. Szpala",
+            "ZONE": "UTC",
+            "DATE": "2023-07-23",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 28169220
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28169220,
+            "DEUXIEME PERIODE": 28169280
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Lincoln Financial Field",
+            "VILLE": "Philadelphia, Pennsylvania"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 34,
+                "NOM": "Newcastle",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 66,
+                "NOM": "Aston Villa",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066923,
+            "ARBITRE": "G. Gonzalez",
+            "ZONE": "UTC",
+            "DATE": "2023-07-26",
+            "HEURE": "21:30:00",
+            "HORODATAGE": 28173450
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28173450,
+            "DEUXIEME PERIODE": 28173510
+        },
+        "STADE": {
+            "ID": 1898,
+            "NOM": "Mercedes-Benz Stadium",
+            "VILLE": "Atlanta, Georgia"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 55,
+                "NOM": "Brentford",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 51,
+                "NOM": "Brighton",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066924,
+            "ARBITRE": "R. Jones",
+            "ZONE": "UTC",
+            "DATE": "2023-07-26",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 28173540
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28173540,
+            "DEUXIEME PERIODE": 28173600
+        },
+        "STADE": {
+            "ID": 1838,
+            "NOM": "Exploria Stadium",
+            "VILLE": "Orlando, Florida"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 36,
+                "NOM": "Fulham",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 66,
+                "NOM": "Aston Villa",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066925,
+            "ARBITRE": "P. Bankes",
+            "ZONE": "UTC",
+            "DATE": "2023-07-27",
+            "HEURE": "00:15:00",
+            "HORODATAGE": 28173615
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28173615,
+            "DEUXIEME PERIODE": 28173675
+        },
+        "STADE": {
+            "ID": 1898,
+            "NOM": "Mercedes-Benz Stadium",
+            "VILLE": "Atlanta, Georgia"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 34,
+                "NOM": "Newcastle",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 49,
+                "NOM": "Chelsea",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066926,
+            "ARBITRE": "S. Demianchuk",
+            "ZONE": "UTC",
+            "DATE": "2023-07-28",
+            "HEURE": "23:30:00",
+            "HORODATAGE": 28176450
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28176450,
+            "DEUXIEME PERIODE": 28176510
+        },
+        "STADE": {
+            "ID": 1619,
+            "NOM": "Red Bull Arena",
+            "VILLE": "Harrison, New Jersey"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 51,
+                "NOM": "Brighton",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 34,
+                "NOM": "Newcastle",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066927,
+            "ARBITRE": "P. Bankes",
+            "ZONE": "UTC",
+            "DATE": "2023-07-30",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 28178880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28178880,
+            "DEUXIEME PERIODE": 28178940
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "FedEx Field",
+            "VILLE": "Landover, Maryland"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 66,
+                "NOM": "Aston Villa",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 55,
+                "NOM": "Brentford",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1066928,
+            "ARBITRE": "R. Jones",
+            "ZONE": "UTC",
+            "DATE": "2023-07-30",
+            "HEURE": "18:45:00",
+            "HORODATAGE": 28179045
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28179045,
+            "DEUXIEME PERIODE": 28179105
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "FedEx Field",
+            "VILLE": "Landover, Maryland"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2023,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 49,
+                "NOM": "Chelsea",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 36,
+                "NOM": "Fulham",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
