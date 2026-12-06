@@ -1,55 +1,121 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1507513,
+            "ID": 1597830,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-03",
-            "HEURE": "09:30:00",
-            "HORODATAGE": 29938170
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
         },
         "STADE": {
             "ID": null,
-            "NOM": "Shevardeni Stadium",
-            "VILLE": "Tbilisi"
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 56,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 1104,
+            "ID": 865,
             "NOM": "Liga 3",
-            "PAYS": "Georgia",
+            "PAYS": "Portugal",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 30",
+            "TOUR": "Regular Season - 11",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3504,
-                "NOM": "WIT Georgia",
+                "ID": 236,
+                "NOM": "SC Covilha",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 13860,
-                "NOM": "Betlemi",
+                "ID": 4816,
+                "NOM": "Vitória de Sernache",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 5,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 5,
+                "LOCAUX": 1,
                 "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1597831,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29942790
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942790,
+            "DEUXIEME PERIODE": 29942850
+        },
+        "STADE": {
+            "ID": 3601,
+            "NOM": "Estadio do Leca Futebol Clube",
+            "VILLE": "Leca da Palmeira"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 84,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 865,
+            "NOM": "Liga 3",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4757,
+                "NOM": "Leça",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 232,
+                "NOM": "Guimaraes B",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

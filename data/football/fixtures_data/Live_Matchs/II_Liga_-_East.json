@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1561751,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadion Miejski Chojniczanka 1930",
+            "VILLE": "Chojnice"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 16,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 109,
+            "NOM": "II Liga - East",
+            "PAYS": "Poland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 19",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3482,
+                "NOM": "Chojniczanka Chojnice",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 3492,
+                "NOM": "Sandecja Nowy Sącz",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653506,
+            "ARBITRE": "M. Grotta",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1180,
+            "NOM": "Gjemselund Stadion",
+            "VILLE": "Kongsvinger"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 17,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 104,
+            "NOM": "1. Division",
+            "PAYS": "Norway",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2144,
+                "NOM": "Kongsvinger",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 323,
+                "NOM": "Stabaek",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

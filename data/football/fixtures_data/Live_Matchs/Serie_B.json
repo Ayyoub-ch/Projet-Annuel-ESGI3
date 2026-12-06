@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601642,
+            "ARBITRE": "Michael Fabbri",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:15:00",
+            "HORODATAGE": 29942895
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 890,
+            "NOM": "Marc'Antonio Bentegodi",
+            "VILLE": "Verona"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 1,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 504,
+                "NOM": "Hellas Verona",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 522,
+                "NOM": "Palermo",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

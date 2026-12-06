@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1614354,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29942790
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942790,
+            "DEUXIEME PERIODE": 29942850
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 444,
+            "NOM": "Tercera División RFEF - Group 6",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 6 - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9693,
+                "NOM": "Hércules II",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 22139,
+                "NOM": "Ontinyent 1931",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

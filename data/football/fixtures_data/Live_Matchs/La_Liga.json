@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1570474,
+            "ARBITRE": "Victor Garcia Verdura",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:15:00",
+            "HORODATAGE": 29942835
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1460,
+            "NOM": "San Mamés Stadium",
+            "VILLE": "Bilbao"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 140,
+            "NOM": "La Liga",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 531,
+                "NOM": "Athletic Club",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 541,
+                "NOM": "Real Madrid",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

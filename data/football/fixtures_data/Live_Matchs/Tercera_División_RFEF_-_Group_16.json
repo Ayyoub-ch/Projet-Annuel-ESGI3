@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1617416,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 62,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 454,
+            "NOM": "Tercera División RFEF - Group 16",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 16 - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9871,
+                "NOM": "River Ebro",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 9581,
+                "NOM": "Calahorra",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

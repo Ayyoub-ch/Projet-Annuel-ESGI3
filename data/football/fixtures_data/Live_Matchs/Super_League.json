@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1516207,
-            "ARBITRE": null,
+            "ID": 1555438,
+            "ARBITRE": "Luca Cibelli",
             "ZONE": "UTC",
-            "DATE": "2026-12-03",
-            "HEURE": "09:00:00",
-            "HORODATAGE": 29938140
+            "DATE": "2026-12-06",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 29942850
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29938140,
-            "DEUXIEME PERIODE": 29938200
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Pakhtakor Central Stadium",
-            "VILLE": "Tashkent"
+            "ID": 11917,
+            "NOM": "Stade de la Tuiliere",
+            "VILLE": "Lausanne"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 50,
-            "EXTRAT": null
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
         },
         "LIGUE": {
-            "ID": 369,
+            "ID": 207,
             "NOM": "Super League",
-            "PAYS": "Uzbekistan",
+            "PAYS": "Switzerland",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 30",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4220,
-                "NOM": "Pakhtakor",
+                "ID": 1014,
+                "NOM": "Lausanne",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 4223,
-                "NOM": "Sogdiana",
+                "ID": 630,
+                "NOM": "FC Sion",
                 "VAINQUEUR": false
             }
         },
@@ -49,6 +49,72 @@
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1555439,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 29942850
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1543,
+            "NOM": "Kybunpark",
+            "VILLE": "St.Gallen"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 207,
+            "NOM": "Super League",
+            "PAYS": "Switzerland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1011,
+                "NOM": "FC ST. Gallen",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1013,
+                "NOM": "Grasshoppers",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

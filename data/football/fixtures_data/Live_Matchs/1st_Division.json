@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1628405,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadiumi Flamurtari",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 52,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 311,
+            "NOM": "1st Division",
+            "PAYS": "Albania",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3317,
+                "NOM": "Flamurtari",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3319,
+                "NOM": "Kastrioti Krujë",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
