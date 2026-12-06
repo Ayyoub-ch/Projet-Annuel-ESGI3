@@ -2,10 +2,10 @@ import json
 
 from fastapi import APIRouter, HTTPException, Response
 
-from services.matches import get_matches_by_league
+from services.foot.matches import get_matches_by_league
 
 
-router = APIRouter(prefix="/match", tags=["match"])
+router = APIRouter(prefix="/foot/match", tags=["foot"])
 
 
 @router.get("/{league}/league")

@@ -3,10 +3,10 @@ from datetime import date
 
 from fastapi import APIRouter, HTTPException, Response
 
-from services.matches import get_matches_by_now
+from services.foot.matches import get_matches_by_now
 
 
-router = APIRouter(prefix="/match", tags=["match"])
+router = APIRouter(prefix="/foot/match", tags=["foot"])
 
 
 @router.get("/now")

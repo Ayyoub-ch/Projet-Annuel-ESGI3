@@ -3,10 +3,10 @@ from datetime import date
 
 from fastapi import APIRouter, HTTPException, Response
 
-from services.teams import get_teams_by_country
+from services.foot.teams import get_teams_by_country
 
 
-router = APIRouter(prefix="/team", tags=["team"])
+router = APIRouter(prefix="/foot/team", tags=["foot"])
 
 
 @router.get("/{nom_pays}/pays")

@@ -83,6 +83,424 @@ jeux = ["Choisir un jeu", "Call of Duty", "Counter Strike", "Dota 2", "King of G
         "Mobile Legends : Bang Bang", "Overwatch", "Rainbow 6 Siege", "Starcraft 2", "Valorant"]
 times = ["Passé", "En cours", "A venir"]
 
+
+# ========================================
+# VARIABLES POUR API FOOTBALL
+# ========================================
+
+FOOTBALL_TYPES = ["Choisir une catégorie", "Equipes", "Ligues", "Matchs" ]
+
+moments_foot_match = ["Choisir un filtre", "Maintenant", "Par Période", "Par Année", "Par Ligue"]
+moments_foot_ligue_team = ["Choisir un filtre", "Par Pays"]
+
+annees = ["Choisir une année", "2022", "2023", "2024"]
+
+ligues = ["Choisir une ligue", "Can", "Caf", "Copa America", "Euro", "Fifa", "France", "Jeux Olympiques", "Premier League", "Uefa", "Coupe du Monde"]
+
+pays_francais = [
+    'Choisir un pays',
+    # A
+    'Afrique du Sud', 'Albanie', 'Algérie', 'Allemagne', 'Andorre', 'Angleterre', 'Angola', 'Antigua-et-Barbuda', 'Arabie saoudite', 'Argentine', 'Arménie', 'Aruba', 'Australie', 'Autriche', 'Azerbaïdjan',
+    # B
+    'Bahreïn', 'Bangladesh', 'Barbade', 'Belgique', 'Belize', 'Bermudes', 'Bénin', 'Bhoutan', 'Biélorussie', 'Birmanie', 'Bolivie', 'Bosnie-Herzégovine', 'Botswana', 'Brésil', 'Bulgarie', 'Burkina Faso', 'Burundi',
+    # C
+    'Cambodge', 'Cameroun', 'Canada', 'Chili', 'Chine', 'Chypre', 'Colombie', 'Congo', 'Corée du Sud', 'Costa Rica', 'Côte d’Ivoire', 'Crimée', 'Croatie', 'Cuba', 'Curaçao',
+    # D
+    'Danemark',
+    # E
+    'Espagne', 'Estonie', 'Eswatini', 'Écosse', 'Égypte', 'Émirats arabes unis', 'Équateur', 'États-Unis', 'Éthiopie',
+    # F
+    'Fidji', 'Finlande', 'France',
+    # G
+    'Gabon', 'Gambie', 'Géorgie', 'Ghana', 'Gibraltar', 'Grenade', 'Grèce', 'Guadeloupe', 'Guatemala', 'Guinée',
+    # H
+    'Haïti', 'Honduras', 'Hong Kong', 'Hongrie',
+    # I
+    'Inde', 'Indonésie', 'Irak', 'Iran', 'Irlande', 'Irlande du Nord', 'Islande', 'Israël', 'Italie', 'Îles Féroé',
+    # J
+    'Jamaïque', 'Japon', 'Jordanie',
+    # K
+    'Kazakhstan', 'Kenya', 'Kirghizistan', 'Kosovo', 'Koweït',
+    # L
+    'Laos', 'Lesotho', 'Lettonie', 'Liban', 'Libéria', 'Libye', 'Liechtenstein', 'Lituanie', 'Luxembourg',
+    # M
+    'Macao', 'Macédoine du Nord', 'Malaisie', 'Malawi', 'Maldives', 'Mali', 'Malte', 'Maroc', 'Maurice', 'Mauritanie', 'Mexique', 'Moldavie', 'Monde', 'Mongolie', 'Monténégro',
+    # N
+    'Namibie', 'Népal', 'Nicaragua', 'Nigeria', 'Norvège', 'Nouvelle-Zélande',
+    # O
+    'Oman', 'Ouganda', 'Ouzbékistan',
+    # P
+    'Pakistan', 'Palestine', 'Panama', 'Paraguay', 'Pays de Galles', 'Pays-Bas', 'Pérou', 'Philippines', 'Pologne', 'Portugal',
+    # Q
+    'Qatar',
+    # R
+    'République démocratique du Congo', 'République dominicaine', 'République tchèque', 'Roumanie', 'Russie', 'Rwanda',
+    # S
+    'Saint-Marin', 'Salvador', 'Serbie', 'Sénégal', 'Singapour', 'Slovaquie', 'Slovénie', 'Somalie', 'Soudan', 'Suède', 'Suisse', 'Suriname', 'Syrie',
+    # T
+    'Tadjikistan', 'Taïwan chinois', 'Tanzanie', 'Thaïlande', 'Togo', 'Trinité-et-Tobago', 'Tunisie', 'Turkménistan', 'Turquie',
+    # U
+    'Ukraine', 'Uruguay',
+    # V
+    'Venezuela', 'Viêt Nam',
+    # Y
+    'Yémen',
+    # Z
+    'Zambie', 'Zimbabwe',
+]
+
+pays_teams = {
+    'Choisir un pays': 'Choose a country',
+    'Afrique du Sud': 'South-Africa',
+    'Albanie': 'Albania',
+    'Algérie': 'Algeria',
+    'Allemagne': 'Germany',
+    'Andorre': 'Andorra',
+    'Angleterre': 'England',
+    'Angola': 'Angola',
+    'Antigua-et-Barbuda': 'Antigua-and-Barbuda',
+    'Arabie saoudite': 'Saudi-Arabia',
+    'Argentine': 'Argentina',
+    'Arménie': 'Armenia',
+    'Aruba': 'Aruba',
+    'Australie': 'Australia',
+    'Autriche': 'Austria',
+    'Azerbaïdjan': 'Azerbaijan',
+    'Bahreïn': 'Bahrain',
+    'Bangladesh': 'Bangladesh',
+    'Barbade': 'Barbados',
+    'Belgique': 'Belgium',
+    'Belize': 'Belize',
+    'Bermudes': 'Bermuda',
+    'Bénin': 'Benin',
+    'Bhoutan': 'Bhutan',
+    'Biélorussie': 'Belarus',
+    'Birmanie': 'Myanmar',
+    'Bolivie': 'Bolivia',
+    'Bosnie-Herzégovine': 'Bosnia',
+    'Botswana': 'Botswana',
+    'Brésil': 'Brazil',
+    'Bulgarie': 'Bulgaria',
+    'Burkina Faso': 'Burkina-Faso',
+    'Burundi': 'Burundi',
+    'Cambodge': 'Cambodia',
+    'Cameroun': 'Cameroon',
+    'Canada': 'Canada',
+    'Chili': 'Chile',
+    'Chine': 'China',
+    'Chypre': 'Cyprus',
+    'Colombie': 'Colombia',
+    'Congo': 'Congo',
+    'Corée du Sud': 'South-Korea',
+    'Costa Rica': 'Costa-Rica',
+    'Côte d’Ivoire': 'Ivory-Coast',
+    'Crimée': 'Crimea',
+    'Croatie': 'Croatia',
+    'Cuba': 'Cuba',
+    'Curaçao': 'Curacao',
+    'Danemark': 'Denmark',
+    'Espagne': 'Spain',
+    'Estonie': 'Estonia',
+    'Eswatini': 'Eswatini',
+    'Écosse': 'Scotland',
+    'Égypte': 'Egypt',
+    'Émirats Arabes Unis': 'United-Arab-Emirates',
+    'Équateur': 'Ecuador',
+    'États-Unis': 'USA',
+    'Éthiopie': 'Ethiopia',
+    'Fidji': 'Fiji',
+    'Finlande': 'Finland',
+    'France': 'France',
+    'Gabon': 'Gabon',
+    'Gambie': 'Gambia',
+    'Géorgie': 'Georgia',
+    'Ghana': 'Ghana',
+    'Gibraltar': 'Gibraltar',
+    'Grenade': 'Grenada',
+    'Grèce': 'Greece',
+    'Guadeloupe': 'Guadeloupe',
+    'Guatemala': 'Guatemala',
+    'Guinée': 'Guinea',
+    'Haïti': 'Haiti',
+    'Honduras': 'Honduras',
+    'Hong Kong': 'Hong-Kong',
+    'Hongrie': 'Hungary',
+    'Inde': 'India',
+    'Indonésie': 'Indonesia',
+    'Irak': 'Iraq',
+    'Iran': 'Iran',
+    'Irlande': 'Ireland',
+    'Irlande du Nord': 'Northern-Ireland',
+    'Islande': 'Iceland',
+    'Israël': 'Israel',
+    'Italie': 'Italy',
+    'Îles Féroé': 'Faroe-Islands',
+    'Jamaïque': 'Jamaica',
+    'Japon': 'Japan',
+    'Jordanie': 'Jordan',
+    'Kazakhstan': 'Kazakhstan',
+    'Kenya': 'Kenya',
+    'Kirghizistan': 'Kyrgyzstan',
+    'Kosovo': 'Kosovo',
+    'Koweït': 'Kuwait',
+    'Laos': 'Laos',
+    'Lesotho': 'Lesotho',
+    'Lettonie': 'Latvia',
+    'Liban': 'Lebanon',
+    'Libéria': 'Liberia',
+    'Libye': 'Libya',
+    'Liechtenstein': 'Liechtenstein',
+    'Lituanie': 'Lithuania',
+    'Luxembourg': 'Luxembourg',
+    'Macao': 'Macau',
+    'Macédoine du Nord': 'Macedonia',
+    'Malaisie': 'Malaysia',
+    'Malawi': 'Malawi',
+    'Maldives': 'Maldives',
+    'Mali': 'Mali',
+    'Malte': 'Malta',
+    'Maroc': 'Morocco',
+    'Maurice': 'Mauritius',
+    'Mauritanie': 'Mauritania',
+    'Mexique': 'Mexico',
+    'Moldavie': 'Moldova',
+    'Monde': 'World',
+    'Mongolie': 'Mongolia',
+    'Monténégro': 'Montenegro',
+    'Namibie': 'Namibia',
+    'Népal': 'Nepal',
+    'Nicaragua': 'Nicaragua',
+    'Nigeria': 'Nigeria',
+    'Norvège': 'Norway',
+    'Nouvelle-Zélande': 'New-Zealand',
+    'Oman': 'Oman',
+    'Ouganda': 'Uganda',
+    'Ouzbékistan': 'Uzbekistan',
+    'Pakistan': 'Pakistan',
+    'Palestine': 'Palestine',
+    'Panama': 'Panama',
+    'Paraguay': 'Paraguay',
+    'Pays de Galles': 'Wales',
+    'Pays-Bas': 'Netherlands',
+    'Pérou': 'Peru',
+    'Philippines': 'Philippines',
+    'Pologne': 'Poland',
+    'Portugal': 'Portugal',
+    'Qatar': 'Qatar',
+    'République démocratique du Congo': 'Congo-DR',
+    'République dominicaine': 'Dominican-Republic',
+    'République tchèque': 'Czech-Republic',
+    'Roumanie': 'Romania',
+    'Russie': 'Russia',
+    'Rwanda': 'Rwanda',
+    'Saint-Marin': 'San-Marino',
+    'Salvador': 'El-Salvador',
+    'Serbie': 'Serbia',
+    'Sénégal': 'Senegal',
+    'Singapour': 'Singapore',
+    'Slovaquie': 'Slovakia',
+    'Slovénie': 'Slovenia',
+    'Somalie': 'Somalia',
+    'Soudan': 'Sudan',
+    'Suède': 'Sweden',
+    'Suisse': 'Switzerland',
+    'Suriname': 'Suriname',
+    'Syrie': 'Syria',
+    'Tadjikistan': 'Tajikistan',
+    'Taïwan chinois': 'Chinese-Taipei',
+    'Tanzanie': 'Tanzania',
+    'Thaïlande': 'Thailand',
+    'Togo': 'Togo',
+    'Trinité-et-Tobago': 'Trinidad-And-Tobago',
+    'Tunisie': 'Tunisia',
+    'Turkménistan': 'Turkmenistan',
+    'Turquie': 'Turkey',
+    'Ukraine': 'Ukraine',
+    'Uruguay': 'Uruguay',
+    'Venezuela': 'Venezuela',
+    'Viêt Nam': 'Vietnam',
+    'Yémen': 'Yemen',
+    'Zambie': 'Zambia',
+    'Zimbabwe': 'Zimbabwe',
+}
+
+pays_leagues = {
+    'Choisir un pays': 'Choose a country',
+    'Afrique du Sud': 'South-Africa',
+    'Albanie': 'Albania',
+    'Algérie': 'Algeria',
+    'Allemagne': 'Germany',
+    'Andorre': 'Andorra',
+    'Angleterre': 'England',
+    'Angola': 'Angola',
+    'Antigua-et-Barbuda': 'Antigua-And-Barbuda',
+    'Arabie saoudite': 'Saudi-Arabia',
+    'Argentine': 'Argentina',
+    'Arménie': 'Armenia',
+    'Aruba': 'Aruba',
+    'Australie': 'Australia',
+    'Autriche': 'Austria',
+    'Azerbaïdjan': 'Azerbaijan',
+    'Bahreïn': 'Bahrain',
+    'Bangladesh': 'Bangladesh',
+    'Barbade': 'Barbados',
+    'Belgique': 'Belgium',
+    'Belize': 'Belize',
+    'Bermudes': 'Bermuda',
+    'Bénin': 'Benin',
+    'Bhoutan': 'Bhutan',
+    'Biélorussie': 'Belarus',
+    'Birmanie': 'Myanmar',
+    'Bolivie': 'Bolivia',
+    'Bosnie-Herzégovine': 'Bosnia',
+    'Botswana': 'Botswana',
+    'Brésil': 'Brazil',
+    'Bulgarie': 'Bulgaria',
+    'Burkina Faso': 'Burkina-Faso',
+    'Burundi': 'Burundi',
+    'Cambodge': 'Cambodia',
+    'Cameroun': 'Cameroon',
+    'Canada': 'Canada',
+    'Chili': 'Chile',
+    'Chine': 'China',
+    'Chypre': 'Cyprus',
+    'Colombie': 'Colombia',
+    'Congo': 'Congo',
+    'Corée du Sud': 'South-Korea',
+    'Costa Rica': 'Costa-Rica',
+    'Côte d’Ivoire': 'Ivory-Coast',
+    'Crimée': 'Crimea',
+    'Croatie': 'Croatia',
+    'Cuba': 'Cuba',
+    'Curaçao': 'Curacao',
+    'Danemark': 'Denmark',
+    'Espagne': 'Spain',
+    'Estonie': 'Estonia',
+    'Eswatini': 'Eswatini',
+    'Écosse': 'Scotland',
+    'Égypte': 'Egypt',
+    'Émirats Arabes Unis': 'United-Arab-Emirates',
+    'Équateur': 'Ecuador',
+    'États-Unis': 'USA',
+    'Éthiopie': 'Ethiopia',
+    'Fidji': 'Fiji',
+    'Finlande': 'Finland',
+    'France': 'France',
+    'Gabon': 'Gabon',
+    'Gambie': 'Gambia',
+    'Géorgie': 'Georgia',
+    'Ghana': 'Ghana',
+    'Gibraltar': 'Gibraltar',
+    'Grenade': 'Grenada',
+    'Grèce': 'Greece',
+    'Guadeloupe': 'Guadeloupe',
+    'Guatemala': 'Guatemala',
+    'Guinée': 'Guinea',
+    'Haïti': 'Haiti',
+    'Honduras': 'Honduras',
+    'Hong Kong': 'Hong-Kong',
+    'Hongrie': 'Hungary',
+    'Inde': 'India',
+    'Indonésie': 'Indonesia',
+    'Irak': 'Iraq',
+    'Iran': 'Iran',
+    'Irlande': 'Ireland',
+    'Irlande du Nord': 'Northern-Ireland',
+    'Islande': 'Iceland',
+    'Israël': 'Israel',
+    'Italie': 'Italy',
+    'Îles Féroé': 'Faroe-Islands',
+    'Jamaïque': 'Jamaica',
+    'Japon': 'Japan',
+    'Jordanie': 'Jordan',
+    'Kazakhstan': 'Kazakhstan',
+    'Kenya': 'Kenya',
+    'Kirghizistan': 'Kyrgyzstan',
+    'Kosovo': 'Kosovo',
+    'Koweït': 'Kuwait',
+    'Laos': 'Laos',
+    'Lesotho': 'Lesotho',
+    'Lettonie': 'Latvia',
+    'Liban': 'Lebanon',
+    'Libéria': 'Liberia',
+    'Libye': 'Libya',
+    'Liechtenstein': 'Liechtenstein',
+    'Lituanie': 'Lithuania',
+    'Luxembourg': 'Luxembourg',
+    'Macao': 'Macau',
+    'Macédoine du Nord': 'Macedonia',
+    'Malaisie': 'Malaysia',
+    'Malawi': 'Malawi',
+    'Maldives': 'Maldives',
+    'Mali': 'Mali',
+    'Malte': 'Malta',
+    'Maroc': 'Morocco',
+    'Maurice': 'Mauritius',
+    'Mauritanie': 'Mauritania',
+    'Mexique': 'Mexico',
+    'Moldavie': 'Moldova',
+    'Monde': 'World',
+    'Mongolie': 'Mongolia',
+    'Monténégro': 'Montenegro',
+    'Namibie': 'Namibia',
+    'Népal': 'Nepal',
+    'Nicaragua': 'Nicaragua',
+    'Nigeria': 'Nigeria',
+    'Norvège': 'Norway',
+    'Nouvelle-Zélande': 'New-Zealand',
+    'Oman': 'Oman',
+    'Ouganda': 'Uganda',
+    'Ouzbékistan': 'Uzbekistan',
+    'Pakistan': 'Pakistan',
+    'Palestine': 'Palestine',
+    'Panama': 'Panama',
+    'Paraguay': 'Paraguay',
+    'Pays de Galles': 'Wales',
+    'Pays-Bas': 'Netherlands',
+    'Pérou': 'Peru',
+    'Philippines': 'Philippines',
+    'Pologne': 'Poland',
+    'Portugal': 'Portugal',
+    'Qatar': 'Qatar',
+    'République démocratique du Congo': 'Congo-DR',
+    'République dominicaine': 'Dominican-Republic',
+    'République tchèque': 'Czech-Republic',
+    'Roumanie': 'Romania',
+    'Russie': 'Russia',
+    'Rwanda': 'Rwanda',
+    'Saint-Marin': 'San-Marino',
+    'Salvador': 'El-Salvador',
+    'Serbie': 'Serbia',
+    'Sénégal': 'Senegal',
+    'Singapour': 'Singapore',
+    'Slovaquie': 'Slovakia',
+    'Slovénie': 'Slovenia',
+    'Somalie': 'Somalia',
+    'Soudan': 'Sudan',
+    'Suède': 'Sweden',
+    'Suisse': 'Switzerland',
+    'Suriname': 'Suriname',
+    'Syrie': 'Syria',
+    'Tadjikistan': 'Tajikistan',
+    'Taïwan chinois': 'Chinese-Taipei',
+    'Tanzanie': 'Tanzania',
+    'Thaïlande': 'Thailand',
+    'Togo': 'Togo',
+    'Trinité-et-Tobago': 'Trinidad-And-Tobago',
+    'Tunisie': 'Tunisia',
+    'Turkménistan': 'Turkmenistan',
+    'Turquie': 'Turkey',
+    'Ukraine': 'Ukraine',
+    'Uruguay': 'Uruguay',
+    'Venezuela': 'Venezuela',
+    'Viêt Nam': 'Vietnam',
+    'Yémen': 'Yemen',
+    'Zambie': 'Zambia',
+    'Zimbabwe': 'Zimbabwe',
+}
+
+
+
 st.title("SportSphere")
 
 # ========================================
@@ -105,17 +523,19 @@ st.sidebar.title("Navigation")
 
 # Vérification de la connexion de l'API
 is_connected_esport, api_response_esport = check_api_connection(BASE_URL)
+is_connected_football, api_response_football = check_api_connection(BASE_URL)
 
-if is_connected_esport:
-    st.sidebar.success("API E-Sport Connectée")
+if is_connected_esport and is_connected_football:
+    st.sidebar.success("API E-Sport et Football Connectées")
 else:
-    st.sidebar.error("API E-Sport Non disponible")
+    st.sidebar.error("API E-Sport ou Football Non disponible")
+
     
 st.sidebar.markdown("---")
 
 router_choice = st.sidebar.radio(
     "Choisir un service :",
-    ["Accueil", "E-Sport"]
+    ["Accueil", "E-Sport", "Football"]
 )
 
 # On nettoie les données si on change de page
@@ -139,6 +559,7 @@ if router_choice =="Accueil":
     | Service | Description | Limite d'appel de l'API | Temps de recharge de l'API |
     | ------- | ----------- | ----------- | ----------- |
     | **E-Sport** | Récupère les données de l'E-Sport | 1000 requêtes | 30 minutes |
+    | **Football** | Récupère les données de football | 10 requêtes | 1 minute |
     
     ### Statut des APIs 
     """)
@@ -149,10 +570,16 @@ if router_choice =="Accueil":
     else:
         st.error("L'API E-Sports n'est pas accessible. Vérifiez qu'elle est bien lancée sur " + API_ESPORT)
 
+    if is_connected_football:
+        st.success("L'API Football est en ligne et opérationnelle.")
+        st.json(api_response_esport)
+    else:
+        st.error("L'API Football n'est pas accessible. Vérifiez qu'elle est bien lancée sur " + API_ESPORT)
+        
 elif router_choice == "E-Sport":
     
     category = st.selectbox("Catégorie :", ESPORT_TYPES)
-    
+    sport = "e-sport"
     # =============
     # Ligues
     # =============
@@ -175,7 +602,7 @@ elif router_choice == "E-Sport":
             col1, col2 = st.columns(2)
             
             if videogame == "Call of Duty":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -217,7 +644,7 @@ elif router_choice == "E-Sport":
 
             
             elif videogame == "Counter Strike":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -259,7 +686,7 @@ elif router_choice == "E-Sport":
                 
 
             elif videogame == "Dota 2":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -301,7 +728,7 @@ elif router_choice == "E-Sport":
 
 
             elif videogame == "King of Glory":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -345,7 +772,7 @@ elif router_choice == "E-Sport":
 
             elif videogame == "League of Legends":
                 videogame = "LoL"
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -389,7 +816,7 @@ elif router_choice == "E-Sport":
             
             elif videogame == "Mobile Legends : Bang Bang":
                 videogame = "Mobile Legends Bang Bang"
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -430,7 +857,7 @@ elif router_choice == "E-Sport":
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
             elif videogame == "Overwatch":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -475,7 +902,7 @@ elif router_choice == "E-Sport":
                     
                     
             elif videogame == "Rainbow 6 Siege":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -519,7 +946,7 @@ elif router_choice == "E-Sport":
 
             
             elif videogame == "Starcraft 2":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -563,7 +990,7 @@ elif router_choice == "E-Sport":
 
                 
             elif videogame == "Valorant":
-                endpoint = f"/{cat}/{videogame}/now"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
                 filename = f"ligues_{videogame}_now.json"
                 
                 if col1.button("Récupérer les données"):
@@ -607,7 +1034,7 @@ elif router_choice == "E-Sport":
 
         
         if moments == "Par Période":
-            
+            sport = "e-sport"
             videogame = st.selectbox("Jeu Vidéo :", jeux)
             
             if videogame == "Call of Duty":
@@ -617,7 +1044,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -671,7 +1098,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -725,7 +1152,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -779,7 +1206,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -835,7 +1262,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -890,7 +1317,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -945,7 +1372,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -1000,7 +1427,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -1054,7 +1481,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -1109,7 +1536,7 @@ elif router_choice == "E-Sport":
                     "date1": date1,
                     "date2": date2
                 }
-                endpoint = f"/{cat}/{videogame}/period"
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
                 filename = f"ligues_{videogame}_period.json"
                 
                 col1, col2 = st.columns(2)
@@ -1165,7 +1592,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1216,7 +1643,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1267,7 +1694,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1318,7 +1745,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1370,7 +1797,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1421,7 +1848,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1474,7 +1901,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1527,7 +1954,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1577,7 +2004,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1627,7 +2054,7 @@ elif router_choice == "E-Sport":
                 params = {
                     "date1": date1
                 }
-                endpoint = f"/{cat}/{videogame}/date"
+                endpoint = f"/{sport}/{cat}/{videogame}/date"
                 filename = f"ligues_{videogame}_date.json"
                 
                 col1, col2 = st.columns(2)
@@ -1694,7 +2121,7 @@ elif router_choice == "E-Sport":
                 videogame = st.selectbox("Jeu Vidéo :", jeux)
                 
                 if videogame == "Call of Duty":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -1754,7 +2181,7 @@ elif router_choice == "E-Sport":
     
                     
                 elif videogame == "Counter Strike":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -1813,7 +2240,7 @@ elif router_choice == "E-Sport":
     
                             
                 elif videogame == "Dota 2":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -1872,7 +2299,7 @@ elif router_choice == "E-Sport":
     
                     
                 elif videogame == "King of Glory":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -1930,7 +2357,7 @@ elif router_choice == "E-Sport":
                 
                 elif videogame == "League of Legends":
                     videogame = "LoL"
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -1987,7 +2414,7 @@ elif router_choice == "E-Sport":
                 
                 elif videogame == "Mobile Legends : Bang Bang":
                     videogame = "Mobile Legends Bang Bang"
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -2043,7 +2470,7 @@ elif router_choice == "E-Sport":
     
                     
                 elif videogame == "Overwatch":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -2105,7 +2532,7 @@ elif router_choice == "E-Sport":
                 
                 
                 elif videogame == "Rainbow 6 Siege":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -2162,7 +2589,7 @@ elif router_choice == "E-Sport":
     
                 
                 elif videogame == "Starcraft 2":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -2219,7 +2646,7 @@ elif router_choice == "E-Sport":
     
                     
                 elif videogame == "Valorant":
-                    endpoint = f"/{cat}/{videogame}/now"
+                    endpoint = f"/{sport}/{cat}/{videogame}/now"
                     filename = f"series_{videogame}_now.json"
                     
                     col1, col2 = st.columns(2)
@@ -2278,7 +2705,7 @@ elif router_choice == "E-Sport":
     
                     
             if moments == "Par Période":
-                
+                sport = "e-sport"
                 videogame = st.selectbox("Jeu Vidéo :", jeux)
             
                 if videogame == "Call of Duty":
@@ -2288,7 +2715,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2355,7 +2782,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2422,7 +2849,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2489,7 +2916,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2558,7 +2985,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2620,7 +3047,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2686,7 +3113,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2755,7 +3182,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2822,7 +3249,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2889,7 +3316,7 @@ elif router_choice == "E-Sport":
                         "date1": date1,
                         "date2": date2
                     }
-                    endpoint = f"/{cat}/{videogame}/period"
+                    endpoint = f"/{sport}/{cat}/{videogame}/period"
                     filename = f"series_{videogame}_period.json"
                     
                     col1, col2 = st.columns(2)
@@ -2959,7 +3386,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3024,7 +3451,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3087,7 +3514,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3150,7 +3577,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3214,7 +3641,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3278,7 +3705,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3342,7 +3769,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3407,7 +3834,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3470,7 +3897,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3533,7 +3960,7 @@ elif router_choice == "E-Sport":
                     params = {
                         "date1": date1
                     }
-                    endpoint = f"/{cat}/{videogame}/date"
+                    endpoint = f"/{sport}/{cat}/{videogame}/date"
                     filename = f"series_{videogame}_date.json"
                     
                     col1, col2 = st.columns(2)
@@ -3649,2694 +4076,2695 @@ elif router_choice == "E-Sport":
 
                     
     if category == "Tournois" :
-                st.header("Tournois")
-                st.markdown("Récupère les données des tournois E-Sport. ")
+        st.header("Tournois")
+        st.markdown("Récupère les données des tournois E-Sport. ")
                 
-                cat = "tournament"
+        cat = "tournament"
+        sport = "e-sport"
+
+        # Variables par défaut
+        endpoint = None
+        params = None
+        filename = None
                 
-                # Variables par défaut
-                endpoint = None
-                params = None
-                filename = None
+        moments = st.selectbox("Moment :", moments_esport_classic)
                 
-                moments = st.selectbox("Moment :", moments_esport_classic)
-                
-                if moments == "Maintenant":
+        if moments == "Maintenant":
                     
-                    videogame = st.selectbox("Jeu Vidéo :", jeux)
+            videogame = st.selectbox("Jeu Vidéo :", jeux)
                     
-                    if videogame == "Call of Duty":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
+            if videogame == "Call of Duty":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                           api_response = fetch_data(endpoint,)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                   api_response = fetch_data(endpoint,)
                                                                                
-                           if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                           else :
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
+                   if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                   else :
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
                                     
-                                    cols_to_drop = [c for c in ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"] if c in df.columns]
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            cols_to_drop = [c for c in ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"] if c in df.columns]
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
                                 
-                                if "EQUIPES" in df.columns:
-                                    equipes_val = df["EQUIPES"].iloc[0]
-                                    if not isinstance(equipes_val, str):
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
+                        if "EQUIPES" in df.columns:
+                            equipes_val = df["EQUIPES"].iloc[0]
+                            if not isinstance(equipes_val, str):
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
                                         
-                                if "MEMBRES DE L'EQUIPE" in df.columns:
-                                    membres_val = df["MEMBRES DE L'EQUIPE"].iloc[0]
-                                    if not isinstance(membres_val, str):
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                        membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"])
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                        if "MEMBRES DE L'EQUIPE" in df.columns:
+                            membres_val = df["MEMBRES DE L'EQUIPE"].iloc[0]
+                            if not isinstance(membres_val, str):
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"])
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                         
-                                st.write("Données brutes :")
+                        st.write("Données brutes :")
                                 
-                                st.json(fetch_data(endpoint))
+                        st.json(fetch_data(endpoint))
                                 
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
     
                     
-                    elif videogame == "Counter Strike":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
+            elif videogame == "Counter Strike":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
                             
-                            api_response = fetch_data(endpoint)
+                    api_response = fetch_data(endpoint)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # Si ce sont des dicts, on normalise. Sinon, on transforme en DataFrame simple.
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            # Si ce sont des dicts, on normalise. Sinon, on transforme en DataFrame simple.
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
                                     
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
                                     
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])    
-                                    
-                                    
-                                    if df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict)).any():
-                                        membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"], errors='ignore')
-                                    else:
-                                        membres_equipes_details = pd.DataFrame(df_m["MEMBRES DE L'EQUIPE"])     
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])    
                                     
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write("Données récupérées pour Counter Strike avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-
-                                
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-        
-                            
-                    elif videogame == "Dota 2":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,)
-                                                    
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
-                                    
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-            
-                        
-                    elif videogame == "King of Glory":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            
-                            api_response = fetch_data(endpoint)
-                                                        
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :          
-                            
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-            
-                    
-                    elif videogame == "League of Legends":
-                        videogame = "LoL"
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            
-                            api_response = fetch_data(endpoint)
-                            
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                                
-                                df = pd.json_normalize(api_response)
-                                
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour League of Legends avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-            
-                        
-                    elif videogame == "Mobile Legends : Bang Bang":
-                        videogame = "Mobile Legends  Bang Bang"
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,)
-                                                    
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(api_response)
-                                
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour Mobile Legends : Bang Bang avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-        
-                    
-                    elif videogame == "Overwatch":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,)
-                                                    
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-                    
-                    
-                        
-                    elif videogame == "Rainbow 6 Siege":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,)
-                                                    
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(api_response)
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
-                                    
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                    
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
-                                                            
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-        
-                    
-                    elif videogame == "Starcraft 2":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
-                        
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            
-                            api_response = fetch_data(endpoint)
-                            
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
+                            if df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict)).any():
+                                membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"], errors='ignore')
                             else:
-                            
-                                df = pd.json_normalize(api_response)
+                                membres_equipes_details = pd.DataFrame(df_m["MEMBRES DE L'EQUIPE"])     
+                                    
+                                    
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write("Données récupérées pour Counter Strike avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+
                                 
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
-                                    cols_to_drop = [c for c in ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"] if c in df.columns]
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+        
+                            
+            elif videogame == "Dota 2":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,)
+                                                    
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
                                     
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                if "EQUIPES" in df.columns:
-                                    equipes_val = df["EQUIPES"].iloc[0]
-                                    if not isinstance(equipes_val, str):
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-
-                                if "MEMBRES DE L'EQUIPE" in df.columns:
-                                     membres_val = df["MEMBRES DE L'EQUIPE"].iloc[0]
-                                     if not isinstance(membres_val, str):
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
-                                        membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"])
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
-
-                                st.write("Données brutes :")
-                                st.json(api_response)
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                    
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
             
                         
-                    elif videogame == "Valorant":
-                        endpoint = f"/{cat}/{videogame}/now"
-                        filename = f"tournois_{videogame}_now.json"
+            elif videogame == "King of Glory":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,)
-                                                    
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                df = pd.json_normalize(fetch_data(endpoint))
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                            
+                    api_response = fetch_data(endpoint)
+                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :          
+                            
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+                    
+            elif videogame == "League of Legends":
+                videogame = "LoL"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                            
+                    api_response = fetch_data(endpoint)
+                            
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                                                
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning("Aucune donnée disponible pour le moment.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
                                     
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(df_e["EQUIPES"])
-                                    membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                                
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour League of Legends avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+                        
+            elif videogame == "Mobile Legends : Bang Bang":
+                videogame = "Mobile Legends  Bang Bang"
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,)
+                                                    
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(api_response)
+                                
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour Mobile Legends : Bang Bang avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+        
+                    
+            elif videogame == "Overwatch":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,)
+                                                    
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                    
+                    
+                        
+            elif videogame == "Rainbow 6 Siege":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,)
+                                                    
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(api_response)
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
+                                                            
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+        
+                    
+            elif videogame == "Starcraft 2":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                            
+                    api_response = fetch_data(endpoint)
+                            
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                            
+                        df = pd.json_normalize(api_response)
+                                
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                            cols_to_drop = [c for c in ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"] if c in df.columns]
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                    
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        if "EQUIPES" in df.columns:
+                            equipes_val = df["EQUIPES"].iloc[0]
+                            if not isinstance(equipes_val, str):
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                equipes_details = pd.json_normalize(df_e["EQUIPES"])
                                 st.write("Données des équipes :")
                                 st.dataframe(equipes_details)
+
+                        if "MEMBRES DE L'EQUIPE" in df.columns:
+                             membres_val = df["MEMBRES DE L'EQUIPE"].iloc[0]
+                             if not isinstance(membres_val, str):
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"], record_path=["JOUEURS"])
                                 st.write("Données des membres des équipes :")
                                 st.dataframe(membres_equipes_details)
+
+                        st.write("Données brutes :")
+                        st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+                        
+            elif videogame == "Valorant":
+                endpoint = f"/{sport}/{cat}/{videogame}/now"
+                filename = f"tournois_{videogame}_now.json"
+                        
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,)
+                                                    
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        df = pd.json_normalize(fetch_data(endpoint))
+                                
+                        if df.empty:
+                            st.warning("Aucune donnée disponible pour le moment.")
+                            st.stop()
+                        else:
+                                    
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                                    
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                    
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(df_e["EQUIPES"])
+                            membres_equipes_details = pd.json_normalize(df_m["MEMBRES DE L'EQUIPE"],record_path=["JOUEURS"])
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                                             
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint))
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,), indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                                 
                                 
         
-                if moments == "Par Période":
+        if moments == "Par Période":
                     
-                    videogame = st.selectbox("Jeu Vidéo :", jeux)
+            videogame = st.selectbox("Jeu Vidéo :", jeux)
                     
-                    if videogame == "Call of Duty":     
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Call of Duty":     
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/{sport}/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
 
-                    if videogame == "Counter Strike":     
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Counter Strike":     
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                             
-                    if videogame == "Dota 2":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Dota 2":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")     
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")     
                     
-                    if videogame == "King of Glory":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "King of Glory":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                             
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else :                    
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else :                    
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
                             
                                    
-                    if videogame == "League of Legends":
-                        videogame = "Lol"
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "League of Legends":
+                videogame = "Lol"
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                         
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else :
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else :
                             
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write("Données récupérées pour League of Legends avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write("Données récupérées pour League of Legends avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
                             
                             
-                    if videogame == "Mobile Legends : Bang Bang":
-                        videogame = "Mobile Legends Bang Bang"
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Mobile Legends : Bang Bang":
+                videogame = "Mobile Legends Bang Bang"
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                 
-                            if api_response is None:
-                                st.warning(f"Aucune série trouvée pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucune série trouvée pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write("Données récupérées pour Mobile Legends : Bang Bang avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write("Données récupérées pour Mobile Legends : Bang Bang avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")          
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")          
                                 
                             
                     
-                    if videogame == "Overwatch":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Overwatch":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
                             
-                            api_response = fetch_data(endpoint,params)
+                    api_response = fetch_data(endpoint,params)
                                                         
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else :
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else :
                             
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")   
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")   
                     
                     
                            
-                    if videogame == "Rainbow 6 Siege":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Rainbow 6 Siege":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")   
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")   
                             
                             
-                    if videogame == "Starcraft 2":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Starcraft 2":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
                     
-                    if videogame == "Valorant":
-                        date1 = st.date_input("Date de début :", value=datetime.date.today())
-                        date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
-                        params = {
-                            "date1": date1,
-                            "date2": date2
-                        }
-                        endpoint = f"/{cat}/{videogame}/period"
-                        filename = f"tournois_{videogame}_period.json"
+            if videogame == "Valorant":
+                date1 = st.date_input("Date de début :", value=datetime.date.today())
+                date2 = st.date_input("Date de fin :", value=datetime.date(2026, 12, 31))
+                params = {
+                    "date1": date1,
+                    "date2": date2
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/period"
+                filename = f"tournois_{videogame}_period.json"
                         
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                date2_str = date2.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}&date2={date2_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        date2_str = date2.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}&date2={date2_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
-                                    st.stop()
-                                else:
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour entre le {date1} et le {date2} pour {videogame}.")
+                            st.stop()
+                        else:
                                                                 
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                     
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                st.write(f"Données récupérées pour {videogame} avec succès !")
-                                st.dataframe(df_l)
-                                st.write("Données des matchs :")
-                                st.dataframe(matchs_details)
-                                st.write("Données des équipes :")
-                                st.dataframe(equipes_details)
-                                st.write("Données des membres des équipes :")
-                                st.dataframe(membres_equipes_details)
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                        st.write(f"Données récupérées pour {videogame} avec succès !")
+                        st.dataframe(df_l)
+                        st.write("Données des matchs :")
+                        st.dataframe(matchs_details)
+                        st.write("Données des équipes :")
+                        st.dataframe(equipes_details)
+                        st.write("Données des membres des équipes :")
+                        st.dataframe(membres_equipes_details)
                                 
-                                st.write("Données brutes :")
-                                st.json(fetch_data(endpoint, params))
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint, params))
                                 
-                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
                             
-                if moments == "Par Date":
+        if moments == "Par Date":
                             
-                    videogame = st.selectbox("Jeu Vidéo :", jeux)
+            videogame = st.selectbox("Jeu Vidéo :", jeux)
                     
-                    if videogame == "Call of Duty":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            if videogame == "Call of Duty":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                 
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    # Suppression de la colonne Tournois pour l'affichage
-                                    df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            # Suppression de la colonne Tournois pour l'affichage
+                            df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                     
                                     
-                                    # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                    df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                    df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                    df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                            # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                            df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                            df_e = df.explode("EQUIPES").reset_index(drop=True)
+                            df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                     
-                                    # transition
-                                    equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                    membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                            # transition
+                            equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                            membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                     
-                                    # Applatissement des colonnes imbriquées pour l'affichage
-                                    matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                    equipes_details = pd.json_normalize(equipes_propres)
-                                    membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                            # Applatissement des colonnes imbriquées pour l'affichage
+                            matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                            equipes_details = pd.json_normalize(equipes_propres)
+                            membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
-                                    # st.write(df.columns.tolist())
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
+                            # st.write(df.columns.tolist())
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    st.write("Données des matchs :")
-                                    st.dataframe(matchs_details)
-                                    st.write("Données des équipes :")
-                                    st.dataframe(equipes_details)
-                                    st.write("Données des membres des équipes :")
-                                    st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            st.write("Données des matchs :")
+                            st.dataframe(matchs_details)
+                            st.write("Données des équipes :")
+                            st.dataframe(equipes_details)
+                            st.write("Données des membres des équipes :")
+                            st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                                 
-                    elif videogame == "Counter Strike":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Counter Strike":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                                             
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                                     
-                    elif videogame == "Dota 2":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Dota 2":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                         
-                    elif videogame == "King of Glory":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
+            elif videogame == "King of Glory":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
                             
-                            api_response = fetch_data(endpoint, params=params)
+                    api_response = fetch_data(endpoint, params=params)
                             
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
                             
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(api_response)
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
 
-                    elif videogame == "League of Legends":
-                        videogame = "LoL"
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
+            elif videogame == "League of Legends":
+                videogame = "LoL"
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
                             
-                            api_response = fetch_data(endpoint, params=params)
+                    api_response = fetch_data(endpoint, params=params)
                                                         
-                            if api_response is None:
-                                st.warning(f"Aucun tournois trouvé pour {videogame}.")
-                                st.stop()
-                            else :
+                    if api_response is None:
+                        st.warning(f"Aucun tournois trouvé pour {videogame}.")
+                        st.stop()
+                    else :
                             
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                         
                         
-                    elif videogame == "Mobile Legends : Bang Bang":
-                        videogame = "Mobile Legends  Bang Bang"
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Mobile Legends : Bang Bang":
+                videogame = "Mobile Legends  Bang Bang"
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                         
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(api_response)
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(api_response)
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                         
                     
                     
-                    elif videogame == "Overwatch":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
+            elif videogame == "Overwatch":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
                             
-                            api_response = fetch_data(endpoint,params)
+                    api_response = fetch_data(endpoint,params)
                             
-                            if api_response is None:
-                                st.warning(f"Aucun match en cours trouvé pour {videogame}.")
-                                st.stop()
-                            else :
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour {videogame}.")
+                        st.stop()
+                    else :
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                         
                     
                     
                     
-                    elif videogame == "Rainbow 6 Siege":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Rainbow 6 Siege":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                     
                     
                     
                     
                     
-                    elif videogame == "Starcraft 2":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Starcraft 2":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
                         
-                    elif videogame == "Valorant":
-                        date1 = st.date_input("Date :", value=datetime.date.today())
-                        params = {
-                            "date1": date1,
-                        }
-                        endpoint = f"/{cat}/{videogame}/date"
-                        filename = f"tournois_{videogame}_date.json"
-                        col1, col2 = st.columns(2)
-                        if col1.button("Récupérer les données"):
-                            api_response = fetch_data(endpoint,params)
+            elif videogame == "Valorant":
+                date1 = st.date_input("Date :", value=datetime.date.today())
+                params = {
+                    "date1": date1,
+                }
+                endpoint = f"/e-sport/{cat}/{videogame}/date"
+                filename = f"tournois_{videogame}_date.json"
+                col1, col2 = st.columns(2)
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
                                                                                     
-                            if api_response is None:
-                                st.warning(f"Aucun tournoi trouvé pour {videogame}.")
-                                st.stop()
-                            else:
-                                date1_str = date1.strftime("%Y-%m-%d")
-                                params = f"date1={date1_str}"
-                                df = pd.json_normalize(fetch_data(endpoint, params=params))
+                    if api_response is None:
+                        st.warning(f"Aucun tournoi trouvé pour {videogame}.")
+                        st.stop()
+                    else:
+                        date1_str = date1.strftime("%Y-%m-%d")
+                        params = f"date1={date1_str}"
+                        df = pd.json_normalize(fetch_data(endpoint, params=params))
                                 
-                                if df.empty:
-                                    st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
-                                    st.stop()
-                                else:
-                                    colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
-                                    # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
-                                    if all(col in df.columns for col in colonnes_supplementaires):
-                                        # Suppression de la colonne Tournois pour l'affichage
-                                        df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
+                        if df.empty:
+                            st.warning(f"Aucune donnée disponible pour {videogame} pour cette date.")
+                            st.stop()
+                        else:
+                            colonnes_supplementaires = ["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"]
+                            # On n'exécute le drop que si TOUTES les colonnes sont bien présentes
+                            if all(col in df.columns for col in colonnes_supplementaires):
+                                # Suppression de la colonne Tournois pour l'affichage
+                                df_l = df.drop(columns=["MATCHES", "EQUIPES", "MEMBRES DE L'EQUIPE"])
                                         
                                         
-                                        # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
-                                        df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
-                                        df_e = df.explode("EQUIPES").reset_index(drop=True)
-                                        df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
+                                # Séparation entre les dictionnaires et les listes de dictionnaires pour l'affichage des données tabulaires
+                                df_mt_exploded = df.explode("MATCHES").reset_index(drop=True)
+                                df_e = df.explode("EQUIPES").reset_index(drop=True)
+                                df_m = df.explode("MEMBRES DE L'EQUIPE").reset_index(drop=True)
                                         
-                                        # transition
-                                        equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
-                                        membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
+                                # transition
+                                equipes_propres = df_e["EQUIPES"][df_e["EQUIPES"].apply(lambda x: isinstance(x, dict))]
+                                membres_propres = df_m["MEMBRES DE L'EQUIPE"][df_m["MEMBRES DE L'EQUIPE"].apply(lambda x: isinstance(x, dict))]
                                         
-                                        # Applatissement des colonnes imbriquées pour l'affichage
-                                        matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
-                                        equipes_details = pd.json_normalize(equipes_propres)
-                                        membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
+                                # Applatissement des colonnes imbriquées pour l'affichage
+                                matchs_details = pd.json_normalize(df_mt_exploded["MATCHES"])
+                                equipes_details = pd.json_normalize(equipes_propres)
+                                membres_equipes_details = pd.json_normalize(membres_propres, record_path=["JOUEURS"])
                                         
-                                    # Renommage des colonnes pour une meilleure lisibilité
-                                    df_l = df_l.rename(
-                                    columns={
-                                        # Données générales du tournoi
-                                        "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
-                                        "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
-                                        "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
-                                        "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
-                                        "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
-                                        "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
-                                        # Données de la ligue 
-                                        "LIGUE.NOM": "Nom de la ligue",
-                                        "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
-                                        "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
-                                        # Données de la série
-                                        "SERIE.NOM": "Nom de la série",
-                                        "SERIE.ANNEE": "Année de la série",
-                                        "SERIE.SAISON": "Saison de la série",
-                                        "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
-                                        "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
-                                        "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
-                                    }
-                            )
+                            # Renommage des colonnes pour une meilleure lisibilité
+                            df_l = df_l.rename(
+                            columns={
+                                # Données générales du tournoi
+                                "DONNEES GENERALES DU TOURNOIS.ID": "ID Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.NOM": "Nom du Tournoi",
+                                "DONNEES GENERALES DU TOURNOIS.JEU VIDEO": "Jeu Vidéo",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE DEBUT": "Date de début",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE DEBUT": "Heure de début",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE FIN": "Date de fin",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE FIN": "Heure de fin",
+                                "DONNEES GENERALES DU TOURNOIS.DATE DE LA DERNIERE MODIFICATION": "Dernière modification",
+                                "DONNEES GENERALES DU TOURNOIS.HEURE DE LA DERNIERE MODIFICATION": "Heure modification",
+                                "DONNEES GENERALES DU TOURNOIS.ANNEE": "Année",
+                                "DONNEES GENERALES DU TOURNOIS.SAISON": "Saison",
+                                # Données de la ligue 
+                                "LIGUE.NOM": "Nom de la ligue",
+                                "LIGUE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la ligue",
+                                "LIGUE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la ligue",
+                                # Données de la série
+                                "SERIE.NOM": "Nom de la série",
+                                "SERIE.ANNEE": "Année de la série",
+                                "SERIE.SAISON": "Saison de la série",
+                                "SERIE.DATE DE LA DERNIERE MODIFICATION": "Date de modification de la série",
+                                "SERIE.HEURE DE LA DERNIERE MODIFICATION": "Heure de modification de la série",
+                                "SERIE.ID DU VAINQUEUR": "ID du vainqueur de la série",
+                            }
+                    )
 
-                                    st.write(f"Données récupérées pour {videogame} avec succès !")
-                                    st.dataframe(df_l)
-                                    if "MATCHES" in df.columns:
-                                        st.write("Données des matchs :")
-                                        st.dataframe(matchs_details)
-                                    if "EQUIPES" in df.columns:
-                                        st.write("Données des équipes :")
-                                        st.dataframe(equipes_details)
-                                    if "MEMBRES DE L'EQUIPE" in df.columns:
-                                        st.write("Données des membres des équipes :")
-                                        st.dataframe(membres_equipes_details)
+                            st.write(f"Données récupérées pour {videogame} avec succès !")
+                            st.dataframe(df_l)
+                            if "MATCHES" in df.columns:
+                                st.write("Données des matchs :")
+                                st.dataframe(matchs_details)
+                            if "EQUIPES" in df.columns:
+                                st.write("Données des équipes :")
+                                st.dataframe(equipes_details)
+                            if "MEMBRES DE L'EQUIPE" in df.columns:
+                                st.write("Données des membres des équipes :")
+                                st.dataframe(membres_equipes_details)
                                     
                                     
-                                    st.write("Données brutes :")
-                                    st.json(fetch_data(endpoint, params))
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint, params))
                                     
-                                if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
-                                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")            
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(fetch_data(endpoint,params), indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")            
                                                    
                 
-                # Explications
-                st.write("Explication sur les données des Tournois :")  
-                st.write("PRIZEPOOL : Récompense du Tournoi")     
-                st.write("SLUG : Diminutif du nom du Tournoi")  
+        # Explications
+        st.write("Explication sur les données des Tournois :")  
+        st.write("PRIZEPOOL : Récompense du Tournoi")     
+        st.write("SLUG : Diminutif du nom du Tournoi")  
                 
-                st.write("Pays et Régions")
-                st.write("- CZ : République tchèque")
-                st.write("- FI : Finlande")
-                st.write("- AU : Australie")
-                st.write("- CN : Chine")
-                st.write("- RU : Russie")
-                st.write("- RS : Serbie")
-                st.write("- LV : Lettonie")
-                st.write("- RO : Roumanie")
-                st.write("- HK : Hong Kong")
-                st.write("- GB : Grande Bretagne")
-                st.write("- AR : Argentine")
-                st.write("- KZ : Kazakhstan")
-                st.write("- SG : Singapour")
-                st.write("- BR : Brésil")
-                st.write("- CN : Chine")
-                st.write("- SE : Suède")
-                st.write("- ES : Espagne")
-                st.write("- VN : Vietnam")
-                st.write("- PT : Portugal")
-                st.write("- KR : Corée du Sud")
-                st.write("- JP : Japon")
-                st.write("- DE : Allemagne")
-                st.write("- ID : Indonésie")
-                st.write("- FR : France")
-                st.write("- BE : Belgique")
-                st.write("- US : Etats Unis")
-                st.write("- MX : Mexique")
-                st.write("- TH : Thaïlande")
-                st.write("- DK : Danemark")
-                st.write("- PL : Pologne")
-                st.write("- TR : Turquie")
-                st.write("- SE : Suède")
-                st.write("- LT : Lituanie")
-                st.write("- SK : Slovaquie")
-                st.write("- BY : Biélorussie")
-                st.write("- UA : Ukraine")
-                st.write("- NO : Norvège")
-                st.write("- PE : Pérou")
-                st.write("- PH : Philippines")
-                st.write("- NL : Pays-Bas")
-                st.write("- HU : Hongrie")
+        st.write("Pays et Régions")
+        st.write("- CZ : République tchèque")
+        st.write("- FI : Finlande")
+        st.write("- AU : Australie")
+        st.write("- CN : Chine")
+        st.write("- RU : Russie")
+        st.write("- RS : Serbie")
+        st.write("- LV : Lettonie")
+        st.write("- RO : Roumanie")
+        st.write("- HK : Hong Kong")
+        st.write("- GB : Grande Bretagne")
+        st.write("- AR : Argentine")
+        st.write("- KZ : Kazakhstan")
+        st.write("- SG : Singapour")
+        st.write("- BR : Brésil")
+        st.write("- CN : Chine")
+        st.write("- SE : Suède")
+        st.write("- ES : Espagne")
+        st.write("- VN : Vietnam")
+        st.write("- PT : Portugal")
+        st.write("- KR : Corée du Sud")
+        st.write("- JP : Japon")
+        st.write("- DE : Allemagne")
+        st.write("- ID : Indonésie")
+        st.write("- FR : France")
+        st.write("- BE : Belgique")
+        st.write("- US : Etats Unis")
+        st.write("- MX : Mexique")
+        st.write("- TH : Thaïlande")
+        st.write("- DK : Danemark")
+        st.write("- PL : Pologne")
+        st.write("- TR : Turquie")
+        st.write("- SE : Suède")
+        st.write("- LT : Lituanie")
+        st.write("- SK : Slovaquie")
+        st.write("- BY : Biélorussie")
+        st.write("- UA : Ukraine")
+        st.write("- NO : Norvège")
+        st.write("- PE : Pérou")
+        st.write("- PH : Philippines")
+        st.write("- NL : Pays-Bas")
+        st.write("- HU : Hongrie")
 
 
-                st.write("- ASIA : Asie")
-                st.write("- WES : Europe de l'Ouest")
-                st.write("- EEU : Europe de l'Est")
-                st.write("- OCE : Océanie")
-                st.write("- SA : Amérique du Sud")
-                st.write("- WEU : Europe de l'Ouest")          
+        st.write("- ASIA : Asie")
+        st.write("- WES : Europe de l'Ouest")
+        st.write("- EEU : Europe de l'Est")
+        st.write("- OCE : Océanie")
+        st.write("- SA : Amérique du Sud")
+        st.write("- WEU : Europe de l'Ouest")          
     
     if category == "Matchs" :
                 st.header("Matchs")
@@ -6356,7 +6784,7 @@ elif router_choice == "E-Sport":
                     videogame = st.selectbox("Jeu Vidéo :", jeux)
                     
                     if videogame == "Call of Duty":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -6465,7 +6893,7 @@ elif router_choice == "E-Sport":
                             
                             
                     if videogame == "Counter Strike":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -6573,7 +7001,7 @@ elif router_choice == "E-Sport":
                             
                             
                     if videogame == "Dota 2":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -6680,7 +7108,7 @@ elif router_choice == "E-Sport":
                             
                             
                     if videogame == "King of Glory":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -6789,7 +7217,7 @@ elif router_choice == "E-Sport":
                      
                     if videogame == "League of Legends":
                         videogame = "LoL"
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -6898,7 +7326,7 @@ elif router_choice == "E-Sport":
 
                     if videogame == "Mobile Legends : Bang Bang":
                         videogame = "Mobile Legends  Bang Bang"
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -7006,7 +7434,7 @@ elif router_choice == "E-Sport":
 
                     
                     if videogame == "Overwatch":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -7115,7 +7543,7 @@ elif router_choice == "E-Sport":
                     
                     
                     if videogame == "Rainbow 6 Siege":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -7224,7 +7652,7 @@ elif router_choice == "E-Sport":
                                 
                                 
                     if videogame == "Starcraft 2":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -7332,7 +7760,7 @@ elif router_choice == "E-Sport":
                                 
                                 
                     if videogame == "Valorant":
-                        endpoint = f"/{cat}/{videogame}/now"
+                        endpoint = f"/e-sport/{cat}/{videogame}/now"
                         filename = f"matchs_{videogame}_now.json"
                         
                         col1, col2 = st.columns(2)
@@ -7452,7 +7880,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -7567,7 +7995,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -7681,7 +8109,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -7794,7 +8222,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -7910,7 +8338,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8025,7 +8453,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8139,7 +8567,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8254,7 +8682,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8369,7 +8797,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8483,7 +8911,7 @@ elif router_choice == "E-Sport":
                             "date1": date1,
                             "date2": date2
                         }
-                        endpoint = f"/{cat}/{videogame}/period"
+                        endpoint = f"/e-sport/{cat}/{videogame}/period"
                         filename = f"matchs_{videogame}_period.json"
                         
                         col1, col2 = st.columns(2)
@@ -8603,7 +9031,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -8728,7 +9156,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -8852,7 +9280,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -8976,7 +9404,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9102,7 +9530,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9215,7 +9643,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9340,7 +9768,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9465,7 +9893,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9590,7 +10018,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9714,7 +10142,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "date1": date1,
                         }
-                        endpoint = f"/{cat}/{videogame}/date"
+                        endpoint = f"/e-sport/{cat}/{videogame}/date"
                         filename = f"matchs_{videogame}_date.json"
                         
                         col1, col2 = st.columns(2)
@@ -9849,7 +10277,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -9977,7 +10405,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10106,7 +10534,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10234,7 +10662,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10364,7 +10792,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10483,7 +10911,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10612,7 +11040,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10741,7 +11169,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10870,7 +11298,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -10998,7 +11426,7 @@ elif router_choice == "E-Sport":
                         params = {
                             "time": time,
                         }
-                        endpoint = f"/{cat}/{videogame}/time"
+                        endpoint = f"/e-sport/{cat}/{videogame}/time"
                         filename = f"matchs_{videogame}_time.json"
                         
                         col1, col2 = st.columns(2)
@@ -11117,7 +11545,7 @@ elif router_choice == "E-Sport":
                     
                 if moments == "Annulé":
                     
-                    endpoint = f"/{cat}/cancel"
+                    endpoint = f"/e-sport/{cat}/cancel"
                     filename = f"matchs_cancel.json"
                     
                     col1, col2 = st.columns(2)
@@ -11279,3 +11707,5913 @@ elif router_choice == "E-Sport":
                 st.write("- OCE : Océanie")
                 st.write("- SA : Amérique du Sud")
                 st.write("- WEU : Europe de l'Ouest") 
+
+
+
+elif router_choice == "Football":
+    
+    category = st.selectbox("Catégorie :", FOOTBALL_TYPES)
+    
+    
+    # =============
+    # EQUIPES
+    # =============
+    
+    if category == "Equipes" :
+        st.header("Equipes")
+        st.markdown("Récupère les données des équipes de football de chaque pays. ")
+        
+        cat = "team"
+        
+        # Variables par défaut
+        endpoint = None
+        params = None
+        filename = None
+        
+        moments = st.selectbox("Moment :", moments_foot_ligue_team)
+        
+        if moments == "Par Pays":
+            pays_selectionne = st.selectbox("Pays :", pays_francais)
+            
+            for (pays_fr, pays_en) in pays_teams.items():
+                
+                if pays_selectionne == pays_fr:
+                    pays_selectionne = pays_en
+                    endpoint = f"/foot/{cat}/{pays_selectionne}/pays"
+                    filename = f"teams_{pays_selectionne}_now.json"
+                    
+                    col1, col2 = st.columns(2)
+                    
+                    if col1.button("Récupérer les données"):
+                        api_response = fetch_data(endpoint)
+                                                                
+                        if api_response is None:
+                            st.warning(f"Aucun ligue en cours trouvé pour {pays_selectionne}.")
+                            st.stop()
+                        else:
+                            df = pd.json_normalize(fetch_data(endpoint))
+                            
+                            # On vérifie si le DataFrame est vide avant de continuer
+                            if df.empty:
+                                st.warning(f"Aucune donnée disponible pour {pays_selectionne} à ce moment.")
+                                st.stop()
+                                
+                            
+                            df = df.rename(
+                                columns = {
+                                    "DONNEES GENERALES DE L'EQUIPE'.ID": "ID Equipe",
+                                    "DONNEES GENERALES DE L'EQUIPE'.NOM": "Nom de l'équipe",
+                                    "DONNEES GENERALES DE L'EQUIPE'.CODE": "Code de l'équipe",
+                                    "DONNEES GENERALES DE L'EQUIPE'.PAYS": "Pays de l'équipe",
+                                    "DONNEES GENERALES DE L'EQUIPE'.ANNEE FONDATION": "Année de Fondation de l'équipe",
+                                    "DONNEES GENERALES DE L'EQUIPE'.NATIONALE": "Equipe Nationale",
+                                    
+                                    "STADE.ID": "ID Stade",
+                                    "STADE.NOM": "Nom du Stade",
+                                    "STADE.ADRESSE": "Adresse du Stade",
+                                    "STADE.VILLE": "Ville du Stade",
+                                    "STADE.CAPACITE": "Capacité du Stade",
+                                    "STADE.SURFACE": "Surface du Stade",
+                                    
+                                }
+                            )
+                            st.write(f"Données récupérées pour {pays_selectionne} avec succès !")
+                            st.dataframe(df)
+                            # st.dataframe(tournois_details)
+                            
+                        
+                        st.write("Données brutes :")
+                        st.json(fetch_data(endpoint))
+                        if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                            st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+                
+    
+    # =============
+    # Ligues
+    # =============
+    if category == "Ligues" :
+        st.header("Ligues")
+        st.markdown("Récupère les données des ligues de football de chaque pays. ")
+        
+        cat = "league"
+        
+        # Variables par défaut
+        endpoint = None
+        params = None
+        filename = None
+        
+        moments = st.selectbox("Moment :", moments_foot_ligue_team)
+       
+        if moments == "Par Pays":
+            pays_selectionne = st.selectbox("Pays :", pays_francais)
+        
+            for (pays_fr, pays_en) in pays_leagues.items():
+                    
+                    if pays_selectionne == pays_fr:
+                        pays_selectionne = pays_en
+                        endpoint = f"/foot/{cat}/{pays_selectionne}/pays"
+                        filename = f"leagues_{pays_selectionne}_now.json"
+                        
+                        col1, col2 = st.columns(2)
+                        
+                        if col1.button("Récupérer les données"):
+                            api_response = fetch_data(endpoint)
+                                                                    
+                            if api_response is None:
+                                st.warning(f"Aucun ligue en cours trouvé pour {pays_selectionne}.")
+                                st.stop()
+                            else:
+                                df = pd.json_normalize(fetch_data(endpoint))
+                                
+                                # On vérifie si le DataFrame est vide avant de continuer
+                                if df.empty:
+                                    st.warning(f"Aucune donnée disponible pour {pays_selectionne} à ce moment.")
+                                    st.stop()
+                                    
+                                df = df.drop(columns=["SAISONS"])
+                                df = df.rename(
+                                    columns = {
+                                        "DONNEES GENERALES DE LA LIGUE.ID": "ID Ligue",
+                                        "DONNEES GENERALES DE LA LIGUE.NOM": "Nom de la ligue",
+                                        "DONNEES GENERALES DE LA LIGUE.TYPE": "Type de la ligue",
+                                    }
+                                )
+                                st.write(f"Données récupérées pour {pays_selectionne} avec succès !")
+                                st.dataframe(df)
+                            
+                            st.write("Données brutes :")
+                            st.json(fetch_data(endpoint))
+                            if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+
+
+    # =============
+    # Matchs
+    # =============
+    if category == "Matchs" :
+        st.header("Matchs")
+        st.markdown("Récupère les données des matchs de football de chaque pays. ")
+        
+        cat = "match"
+        
+        # Variables par défaut
+        endpoint = None
+        params = None
+        filename = None
+        
+        moments = st.selectbox("Moment :", moments_foot_match)
+        
+        if moments == "Maintenant":
+            endpoint = f"/foot/{cat}/now"
+            filename = f"matches_now.json"
+            
+            col1, col2 = st.columns(2)
+            
+            if col1.button("Récupérer les données"):
+                api_response = fetch_data(endpoint)
+                                                                    
+                if api_response is None:
+                    st.warning(f"Aucun match en cours trouvé pour maintenant.")
+                    st.stop()
+                else:
+                    matchs = [match for groupe in api_response for match in groupe]
+                    df_brut = pd.DataFrame(matchs)
+
+                    colonnes_details = [
+                        "PERIODES", "STADE", "STATUT", "LIGUE",
+                        "EQUIPES", "BUTS", "SCORES",
+                    ]
+
+                    df_match = pd.json_normalize(
+                        df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                    )
+                    
+                    # On vérifie si le DataFrame est vide avant de continuer
+                    if df_match.empty:
+                        st.warning(f"Aucun match en direct trouvé.")
+                        st.stop()
+                       
+                    period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                    stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                    statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                    ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                    
+                    equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                    
+                    buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                    scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                    df_mc = df_match.rename(
+                        columns = {
+                            "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                            "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                            "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                            "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                            "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                            "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                        }
+                    )
+                    period_details = pd.json_normalize(
+                        df_brut["PERIODES"].tolist()
+                    ).rename(columns={
+                        "PREMIERE PERIODE": "Première période",
+                        "DEUXIEME PERIODE": "Deuxième période",
+                    })
+                    
+                    stade_details = pd.json_normalize(
+                        df_brut["STADE"].tolist()
+                    ).rename(columns={
+                        "ID": "ID Stade",
+                        "NOM": "Nom du Stade",
+                        "VILLE": "Ville du Stade",
+                    })
+                    
+                    statut_details = pd.json_normalize(
+                        df_brut["STATUT"].tolist()
+                    ).rename(columns={
+                        "RESULTAT": "Résultat",
+                        "TEMPS ECOULE": "Temps écoulé",
+                        "EXTRA": "Extra",
+                    })
+                    
+                    ligue_details = pd.json_normalize(
+                        df_brut["LIGUE"].tolist()
+                    ).rename(columns={
+                        "ID": "ID Ligue",
+                        "NOM": "Nom ",
+                        "PAYS": "Pays ",
+                        "SAISON": "Saison",
+                        "TOUR": "Nom du tour ",
+                        "CLASSEMENT EXISTANT": "Classement existant",
+                    })
+                    
+                    equipes_locales = equipes_details[
+                        ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                    ].rename(columns={
+                        "LOCAUX.ID": "ID équipe",
+                        "LOCAUX.NOM": "Équipe locale",
+                        "LOCAUX.VAINQUEUR": "Vainqueur",
+                    })
+
+                    equipes_visiteuses = equipes_details[
+                        ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                    ].rename(columns={
+                        "VISITEURS.ID": "ID équipe",
+                        "VISITEURS.NOM": "Équipe visiteuse",
+                        "VISITEURS.VAINQUEUR": "Vainqueur",
+                    })
+                    
+                    
+                    buts_details = pd.json_normalize(
+                        df_brut["BUTS"].tolist()
+                    ).rename(columns={
+                        "LOCAUX": "Buts locaux",
+                        "VISITEURS": "Buts visiteurs",
+                    })
+                    
+                    scores_mitemps = scores_details[
+                        ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                    ].rename(columns={
+                        "MI-TEMPS.LOCAUX": "Scores locaux",
+                        "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                    })
+                    
+                    scores_fulltime = scores_details[
+                        ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                    ].rename(columns={
+                        "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                        "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                    })
+                    
+                    scores_extra = scores_details[
+                        ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                    ].rename(columns={
+                        "EXTRA.LOCAUX": "Scores locaux",
+                        "EXTRA.VISITEURS": "Scores visiteurs",
+                    })
+                    
+                    scores_penalty = scores_details[
+                        ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                    ].rename(columns={
+                        "PENALTY.LOCAUX": "Scores locaux",
+                        "PENALTY.VISITEURS": "Scores visiteurs",
+                    })
+
+                    st.write("Données des matchs récupérées avec succès !")
+                    st.dataframe(df_mc)
+                    
+                    st.write("Données des périodes :")
+                    st.dataframe(period_details)
+                    
+                    st.write("Données des stades :")
+                    st.dataframe(stade_details)
+                    
+                    st.write("Données des statuts :")
+                    st.dataframe(statut_details)
+                    
+                    st.write("Données des ligues :")
+                    st.dataframe(ligue_details)
+                    
+                    st.write("Données des équipes :")
+                    
+                    st.write("Équipes locales :")
+                    st.dataframe(equipes_locales)
+                    
+                    st.write("Équipes visiteuses :")
+                    st.dataframe(equipes_visiteuses)
+                    
+                    st.write("Données des buts :")
+                    st.dataframe(buts_details)
+                    
+                    st.write("Données des scores :")
+                    
+                    st.write("Données des scores à la mi-temps :")
+                    st.dataframe(scores_mitemps)
+                    
+                    st.write("Données des scores en temps régulier :")
+                    st.dataframe(scores_fulltime)
+                    
+                    st.write("Données des scores supplémentaires :")
+                    st.dataframe(scores_extra)
+                    
+                    st.write("Données des scores aux pénalités :")
+                    st.dataframe(scores_penalty)
+
+                st.write("Données brutes :")
+                st.json(api_response)
+                if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                    st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+
+
+        if moments == "Par Ligue":
+                            
+            league_selectionne = st.selectbox("Ligue :", ligues)
+            
+            if league_selectionne == "Can":
+            
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+
+                        equipes_details = pd.json_normalize(
+                            df_brut["EQUIPES"].tolist(),
+                            sep=".",
+                        )
+                        scores_details = pd.json_normalize(
+                            df_brut["SCORES"].tolist(),
+                            sep=".",
+                        )
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Caf":
+            
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Copa America":
+            
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Euro":
+            
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Fifa":
+                        
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "France":
+                        
+
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Jeux Olympiques":
+                        
+                league_selectionne = "Olympic Games"
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None or len(api_response) == 0:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Premier League":
+                        
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Uefa":
+                        
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour maintenant.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match en direct trouvé.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if league_selectionne == "Coupe du Monde":
+            
+                league_selectionne = "World"
+                endpoint = f"/foot/{cat}/{league_selectionne}/league"
+                filename = f"matches_{league_selectionne}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+        
+        
+        if moments == "Par Année":
+                    
+            league_selectionne = st.selectbox("Ligue :", ligues)
+            
+            if league_selectionne == "Can":
+            
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year,
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+
+                        equipes_details = pd.json_normalize(
+                            df_brut["EQUIPES"].tolist(),
+                            sep=".",
+                        )
+                        scores_details = pd.json_normalize(
+                            df_brut["SCORES"].tolist(),
+                            sep=".",
+                        )
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Caf":
+            
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year,
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Copa America":
+            
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Euro":
+            
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Fifa":
+                        
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "France":
+                        
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Jeux Olympiques":
+                        
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                league_selectionne = "Olympic Games"
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None or len(api_response) == 0:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Premier League":
+                        
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Uefa":
+                        
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour maintenant.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match en direct trouvé.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if league_selectionne == "Coupe du Monde":
+            
+                year = st.selectbox("Annee de début :", annees)
+                params = {
+                    "year": year
+                }
+                league_selectionne = "World"
+                endpoint = f"/foot/{cat}/{league_selectionne}/year"
+                filename = f"matches_{league_selectionne}_{year}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+        
+        
+        
+        if moments == "Par Période":
+            
+            league_selectionne = st.selectbox("Ligue :", ligues)
+            
+            if league_selectionne == "Can":
+            
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+
+                        equipes_details = pd.json_normalize(
+                            df_brut["EQUIPES"].tolist(),
+                            sep=".",
+                        )
+                        scores_details = pd.json_normalize(
+                            df_brut["SCORES"].tolist(),
+                            sep=".",
+                        )
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Caf":
+            
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Copa America":
+            
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Euro":
+            
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Fifa":
+                        
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "France":
+                        
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Jeux Olympiques":
+                        
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                league_selectionne = "Olympic Games"
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None or len(api_response) == 0:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Premier League":
+                        
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            
+            if league_selectionne == "Uefa":
+                        
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match en cours trouvé pour maintenant.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match en direct trouvé.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+            
+            if league_selectionne == "Coupe du Monde":
+            
+                year1 = st.selectbox("Annee de début :", annees)
+                year2 = st.selectbox("Annee de fin :", annees)
+                params = {
+                    "year1": year1,
+                    "year2": year2
+                }
+                league_selectionne = "World"
+                endpoint = f"/foot/{cat}/{league_selectionne}/period"
+                filename = f"matches_{league_selectionne}_{year1}_{year2}.json"
+
+                col1, col2 = st.columns(2)
+                            
+                if col1.button("Récupérer les données"):
+                    api_response = fetch_data(endpoint,params)
+                                                                        
+                    if api_response is None:
+                        st.warning(f"Aucun match trouvé pour cette période.")
+                        st.stop()
+                    else:
+                        df_brut = pd.DataFrame(api_response)
+
+                        colonnes_details = [
+                            "PERIODES", "STADE", "STATUT", "LIGUE",
+                            "EQUIPES", "BUTS", "SCORES",
+                        ]
+
+                        df_match = pd.json_normalize(
+                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        )
+                        
+                        # On vérifie si le DataFrame est vide avant de continuer
+                        if df_match.empty:
+                            st.warning(f"Aucun match trouvé pour cette période.")
+                            st.stop()
+                            
+                        period_details = pd.json_normalize(df_brut["PERIODES"].tolist())
+                        stade_details = pd.json_normalize(df_brut["STADE"].tolist())
+                        statut_details = pd.json_normalize(df_brut["STATUT"].tolist())
+                        ligue_details = pd.json_normalize(df_brut["LIGUE"].tolist())
+                        
+                        equipes_details = pd.json_normalize(df_brut["EQUIPES"].tolist(),sep=".")
+                        
+                        buts_details = pd.json_normalize(df_brut["BUTS"].tolist())
+                        scores_details = pd.json_normalize(df_brut["SCORES"].tolist(),sep=".")
+
+                        df_mc = df_match.rename(
+                            columns = {
+                                "DONNEES GENERALES DU MATCH.ID": "ID Match",
+                                "DONNEES GENERALES DU MATCH.ARBITRE": "Nom de l'arbitre",
+                                "DONNEES GENERALES DU MATCH.ZONE": "Zone du match",
+                                "DONNEES GENERALES DU MATCH.DATE": "Date du match",
+                                "DONNEES GENERALES DU MATCH.HEURE": "Heure du match",
+                                "DONNEES GENERALES DU MATCH.HORODATAGE": "Horodatage du match",
+                            }
+                        )
+                        period_details = pd.json_normalize(
+                            df_brut["PERIODES"].tolist()
+                        ).rename(columns={
+                            "PREMIERE PERIODE": "Première période",
+                            "DEUXIEME PERIODE": "Deuxième période",
+                        })
+                        
+                        stade_details = pd.json_normalize(
+                            df_brut["STADE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Stade",
+                            "NOM": "Nom du Stade",
+                            "VILLE": "Ville du Stade",
+                        })
+                        
+                        statut_details = pd.json_normalize(
+                            df_brut["STATUT"].tolist()
+                        ).rename(columns={
+                            "RESULTAT": "Résultat",
+                            "TEMPS ECOULE": "Temps écoulé",
+                            "EXTRA": "Extra",
+                        })
+                        
+                        ligue_details = pd.json_normalize(
+                            df_brut["LIGUE"].tolist()
+                        ).rename(columns={
+                            "ID": "ID Ligue",
+                            "NOM": "Nom ",
+                            "PAYS": "Pays ",
+                            "SAISON": "Saison",
+                            "TOUR": "Nom du tour ",
+                            "CLASSEMENT EXISTANT": "Classement existant",
+                        })
+                        
+                        equipes_locales = equipes_details[
+                            ["LOCAUX.ID", "LOCAUX.NOM", "LOCAUX.VAINQUEUR"]
+                        ].rename(columns={
+                            "LOCAUX.ID": "ID équipe",
+                            "LOCAUX.NOM": "Équipe locale",
+                            "LOCAUX.VAINQUEUR": "Vainqueur",
+                        })
+
+                        equipes_visiteuses = equipes_details[
+                            ["VISITEURS.ID", "VISITEURS.NOM", "VISITEURS.VAINQUEUR"]
+                        ].rename(columns={
+                            "VISITEURS.ID": "ID équipe",
+                            "VISITEURS.NOM": "Équipe visiteuse",
+                            "VISITEURS.VAINQUEUR": "Vainqueur",
+                        })
+                        
+                        
+                        buts_details = pd.json_normalize(
+                            df_brut["BUTS"].tolist()
+                        ).rename(columns={
+                            "LOCAUX": "Buts locaux",
+                            "VISITEURS": "Buts visiteurs",
+                        })
+                        
+                        scores_mitemps = scores_details[
+                            ["MI-TEMPS.LOCAUX", "MI-TEMPS.VISITEURS"]
+                        ].rename(columns={
+                            "MI-TEMPS.LOCAUX": "Scores locaux",
+                            "MI-TEMPS.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_fulltime = scores_details[
+                            ["TEMPS PLEIN.LOCAUX", "TEMPS PLEIN.VISITEURS"]
+                        ].rename(columns={
+                            "TEMPS PLEIN.LOCAUX": "Scores locaux",
+                            "TEMPS PLEIN.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_extra = scores_details[
+                            ["EXTRA.LOCAUX", "EXTRA.VISITEURS"]
+                        ].rename(columns={
+                            "EXTRA.LOCAUX": "Scores locaux",
+                            "EXTRA.VISITEURS": "Scores visiteurs",
+                        })
+                        
+                        scores_penalty = scores_details[
+                            ["PENALTY.LOCAUX", "PENALTY.VISITEURS"]
+                        ].rename(columns={
+                            "PENALTY.LOCAUX": "Scores locaux",
+                            "PENALTY.VISITEURS": "Scores visiteurs",
+                        })
+
+                        st.write("Données des matchs récupérées avec succès !")
+                        st.dataframe(df_mc)
+                        
+                        st.write("Données des périodes :")
+                        st.dataframe(period_details)
+                        
+                        st.write("Données des stades :")
+                        st.dataframe(stade_details)
+                        
+                        st.write("Données des statuts :")
+                        st.dataframe(statut_details)
+                        
+                        st.write("Données des ligues :")
+                        st.dataframe(ligue_details)
+                        
+                        st.write("Données des équipes :")
+                        
+                        st.write("Équipes locales :")
+                        st.dataframe(equipes_locales)
+                        
+                        st.write("Équipes visiteuses :")
+                        st.dataframe(equipes_visiteuses)
+                        
+                        st.write("Données des buts :")
+                        st.dataframe(buts_details)
+                        
+                        st.write("Données des scores :")
+                        
+                        st.write("Données des scores à la mi-temps :")
+                        st.dataframe(scores_mitemps)
+                        
+                        st.write("Données des scores en temps régulier :")
+                        st.dataframe(scores_fulltime)
+                        
+                        st.write("Données des scores supplémentaires :")
+                        st.dataframe(scores_extra)
+                        
+                        st.write("Données des scores aux pénalités :")
+                        st.dataframe(scores_penalty)
+
+                    st.write("Données brutes :")
+                    st.json(api_response)
+                    if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
+                        st.success(f"Les données ont été téléchargées sous le nom {filename}.")
