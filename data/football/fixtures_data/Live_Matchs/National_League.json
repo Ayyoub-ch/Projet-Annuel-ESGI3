@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1634852,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-03",
+            "HEURE": "09:00:00",
+            "HORODATAGE": 29938140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29938140,
+            "DEUXIEME PERIODE": 29938200
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 60,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 588,
+            "NOM": "National League",
+            "PAYS": "Myanmar",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 5",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 12526,
+                "NOM": "I.S.P.E",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 8015,
+                "NOM": "Shan United",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 6
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 5
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 865834,
+            "ARBITRE": "S. Vinčić",
+            "ZONE": "UTC",
+            "DATE": "2022-06-13",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 27585720
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27585720,
+            "DEUXIEME PERIODE": 27585780
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Ahmad bin Ali Stadium",
+            "VILLE": "Al-Rayyan"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 37,
+            "NOM": "World Cup - Qualification Intercontinental Play-offs",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 20,
+                "NOM": "Australia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 30,
+                "NOM": "Peru",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 5,
+                "VISITEURS": 4
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 855729,
+            "ARBITRE": "Mohammed Abdulla Alali",
+            "ZONE": "UTC",
+            "DATE": "2022-06-14",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 27587160
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27587160,
+            "DEUXIEME PERIODE": 27587220
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Ahmad bin Ali Stadium",
+            "VILLE": "Al-Rayyan"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 37,
+            "NOM": "World Cup - Qualification Intercontinental Play-offs",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 29,
+                "NOM": "Costa Rica",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 4673,
+                "NOM": "New Zealand",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

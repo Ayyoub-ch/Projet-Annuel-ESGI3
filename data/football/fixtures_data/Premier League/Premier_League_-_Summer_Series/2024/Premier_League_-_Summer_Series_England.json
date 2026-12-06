@@ -1,0 +1,398 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360808,
+            "ARBITRE": "Guido Gonzalez",
+            "ZONE": "UTC",
+            "DATE": "2025-07-26",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 29226000
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29226000,
+            "DEUXIEME PERIODE": 29226060
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "MetLife Stadium",
+            "VILLE": "East Rutherford, New Jersey"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 45,
+                "NOM": "Everton",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 35,
+                "NOM": "Bournemouth",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360809,
+            "ARBITRE": "Thomas Bramall",
+            "ZONE": "UTC",
+            "DATE": "2025-07-26",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 29226180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29226180,
+            "DEUXIEME PERIODE": 29226240
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "MetLife Stadium",
+            "VILLE": "East Rutherford, New Jersey"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 6
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 1",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 33,
+                "NOM": "Manchester United",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 48,
+                "NOM": "West Ham",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360810,
+            "ARBITRE": "Rosendo Mendoza",
+            "ZONE": "UTC",
+            "DATE": "2025-07-30",
+            "HEURE": "22:30:00",
+            "HORODATAGE": 29231910
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29231910,
+            "DEUXIEME PERIODE": 29231970
+        },
+        "STADE": {
+            "ID": 1609,
+            "NOM": "Soldier Field",
+            "VILLE": "Chicago, Illinois"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 5
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 48,
+                "NOM": "West Ham",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 45,
+                "NOM": "Everton",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360811,
+            "ARBITRE": "Lewis Smith",
+            "ZONE": "UTC",
+            "DATE": "2025-07-31",
+            "HEURE": "01:30:00",
+            "HORODATAGE": 29232090
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29232090,
+            "DEUXIEME PERIODE": 29232150
+        },
+        "STADE": {
+            "ID": 1609,
+            "NOM": "Soldier Field",
+            "VILLE": "Chicago, Illinois"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 1
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 2",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 33,
+                "NOM": "Manchester United",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 35,
+                "NOM": "Bournemouth",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360812,
+            "ARBITRE": "Víctor Manuel Rivas",
+            "ZONE": "UTC",
+            "DATE": "2025-08-03",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29237400
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29237400,
+            "DEUXIEME PERIODE": 29237460
+        },
+        "STADE": {
+            "ID": 1898,
+            "NOM": "Mercedes-Benz Stadium",
+            "VILLE": "Atlanta, Georgia"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 35,
+                "NOM": "Bournemouth",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 48,
+                "NOM": "West Ham",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1360813,
+            "ARBITRE": "Thomas Bramall",
+            "ZONE": "UTC",
+            "DATE": "2025-08-03",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29237580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29237580,
+            "DEUXIEME PERIODE": 29237640
+        },
+        "STADE": {
+            "ID": 1898,
+            "NOM": "Mercedes-Benz Stadium",
+            "VILLE": "Atlanta, Georgia"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 1022,
+            "NOM": "Premier League - Summer Series",
+            "PAYS": "England",
+            "SAISON": 2024,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 33,
+                "NOM": "Manchester United",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 45,
+                "NOM": "Everton",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

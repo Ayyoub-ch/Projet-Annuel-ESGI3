@@ -1,0 +1,464 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 983907,
+            "ARBITRE": "Ma Ning",
+            "ZONE": "UTC",
+            "DATE": "2023-02-01",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 27921300
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27921300,
+            "DEUXIEME PERIODE": 27921360
+        },
+        "STADE": {
+            "ID": 1106,
+            "NOM": "Grand Stade de Tanger",
+            "VILLE": "Tanger"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "1st Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2537,
+                "NOM": "Auckland City",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 990574,
+            "ARBITRE": "Ivan Cisneros",
+            "ZONE": "UTC",
+            "DATE": "2023-02-04",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 27925350
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27925350,
+            "DEUXIEME PERIODE": 27925410
+        },
+        "STADE": {
+            "ID": 1103,
+            "NOM": "Stade Prince Moulay Abdallah",
+            "VILLE": "Rabat"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "2nd Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 968,
+                "NOM": "Wydad AC",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2932,
+                "NOM": "Al-Hilal Saudi FC",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 3,
+                "VISITEURS": 5
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 998256,
+            "ARBITRE": "A. Taylor",
+            "ZONE": "UTC",
+            "DATE": "2023-02-04",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 27925500
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27925500,
+            "DEUXIEME PERIODE": 27925560
+        },
+        "STADE": {
+            "ID": 1106,
+            "NOM": "Grand Stade de Tanger",
+            "VILLE": "Tanger"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "2nd Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1595,
+                "NOM": "Seattle Sounders",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1000361,
+            "ARBITRE": "I. Kovacs",
+            "ZONE": "UTC",
+            "DATE": "2023-02-07",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 27929940
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27929940,
+            "DEUXIEME PERIODE": 27930000
+        },
+        "STADE": {
+            "ID": 1106,
+            "NOM": "Grand Stade de Tanger",
+            "VILLE": "Tanger"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 127,
+                "NOM": "Flamengo",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2932,
+                "NOM": "Al-Hilal Saudi FC",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1000362,
+            "ARBITRE": "A. Matonte",
+            "ZONE": "UTC",
+            "DATE": "2023-02-08",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 27931380
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27931380,
+            "DEUXIEME PERIODE": 27931440
+        },
+        "STADE": {
+            "ID": 1103,
+            "NOM": "Stade Prince Moulay Abdallah",
+            "VILLE": "Rabat"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 541,
+                "NOM": "Real Madrid",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1004015,
+            "ARBITRE": "M. Ghorbal",
+            "ZONE": "UTC",
+            "DATE": "2023-02-11",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 27935490
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27935490,
+            "DEUXIEME PERIODE": 27935550
+        },
+        "STADE": {
+            "ID": 1106,
+            "NOM": "Grand Stade de Tanger",
+            "VILLE": "Tanger"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "3rd Place Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 127,
+                "NOM": "Flamengo",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1004014,
+            "ARBITRE": "A. Taylor",
+            "ZONE": "UTC",
+            "DATE": "2023-02-11",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 27935700
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27935700,
+            "DEUXIEME PERIODE": 27935760
+        },
+        "STADE": {
+            "ID": 1103,
+            "NOM": "Stade Prince Moulay Abdallah",
+            "VILLE": "Rabat"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2022,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 541,
+                "NOM": "Real Madrid",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2932,
+                "NOM": "Al-Hilal Saudi FC",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 5,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
