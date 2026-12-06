@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1852547,
+        "NOM": "Upper_Bracket_Semifinal_1__STA_vs_EAC",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-06",
+        "HEURE DE DEBUT": "09:14:35",
+        "DATE DE FIN": "2026-12-06",
+        "HEURE DE FIN": "10:53:45",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:37:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241811,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1755,
+            "DATE DE DEBUT DE PARTIE": "2026-12-06",
+            "HEURE DE DEBUT DE PARTIE": "09:14:35",
+            "DATE DE FIN DE PARTIE": "2026-12-06",
+            "HEURE DE FIN DE PARTIE": "09:43:50",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137861,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241812,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2890,
+            "DATE DE DEBUT DE PARTIE": "2026-12-06",
+            "HEURE DE DEBUT DE PARTIE": "10:05:35",
+            "DATE DE FIN DE PARTIE": "2026-12-06",
+            "HEURE DE FIN DE PARTIE": "10:53:46",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137861,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137861,
+            "NOM": "STATE",
+            "LOCALISATION": "DK",
+            "ACRONYME": "STA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:54"
+        },
+        {
+            "ID": 138685,
+            "NOM": "Esport Academy Copenhagen",
+            "LOCALISATION": "DK",
+            "ACRONYME": "EAC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:50:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137861
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 138685
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22571,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "10000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:37:59",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11233,
+        "NOM": "Season 59 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-23",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:37:59"
+    }
+}

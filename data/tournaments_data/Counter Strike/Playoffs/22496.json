@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "01:00:00",
         "DATE DE FIN": "2026-12-14",
         "HEURE DE FIN": "04:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
-        "HEURE DE LA DERNIERE MODIFICATION": "06:46:38",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+        "HEURE DE LA DERNIERE MODIFICATION": "03:44:38",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -802,7 +802,7 @@
             "DATE DE FIN": "2026-12-05",
             "HEURE DE FIN": "2026-12-05",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
-            "HEURE DE LA DERNIERE MODIFICATION": "01:18:49",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:04:30",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-crossfire-7-2026-playoffs",
             "TIER": "d",
@@ -816,7 +816,7 @@
         {
             "NOM": "Lower Bracket Quarterfinal 1: SP vs ELU",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -827,7 +827,7 @@
             "DATE DE FIN": "2026-12-06",
             "HEURE DE FIN": "2026-12-06",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
-            "HEURE DE LA DERNIERE MODIFICATION": "02:16:35",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:08:46",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-crossfire-7-2026-playoffs",
             "TIER": "d",
@@ -864,7 +864,7 @@
             }
         },
         {
-            "NOM": "Lower Bracket Semifinals: DTN vs TBD",
+            "NOM": "Lower Bracket Semifinals: SP vs DTN",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -877,7 +877,7 @@
             "DATE DE FIN": "2026-12-08",
             "HEURE DE FIN": "2026-12-08",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
-            "HEURE DE LA DERNIERE MODIFICATION": "01:18:49",
+            "HEURE DE LA DERNIERE MODIFICATION": "05:41:25",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-crossfire-7-2026-playoffs",
             "TIER": "d",
@@ -994,8 +994,8 @@
             "ID": 3431,
             "NOM": "Swole Patrol",
             "LOCALISATION": "US",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-24",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:53:58",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+            "HEURE DE LA DERNIERE MODIFICATION": "03:44:38",
             "ACRONYME": "SP"
         },
         {
@@ -1090,8 +1090,8 @@
             "ID": 138716,
             "NOM": "Iowa Stormboar",
             "LOCALISATION": "US",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:32:03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:58:26",
             "ACRONYME": "IOWA"
         },
         {
@@ -1114,8 +1114,8 @@
             "ID": 139012,
             "NOM": "Elusive",
             "LOCALISATION": "US",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-11-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:27:12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+            "HEURE DE LA DERNIERE MODIFICATION": "03:44:38",
             "ACRONYME": "ELU"
         },
         {
@@ -1190,8 +1190,8 @@
                 "NOM": "Swole Patrol",
                 "LOCALISATION": "US",
                 "ACRONYME": "SP",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-24",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:53:58"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                "HEURE DE LA DERNIERE MODIFICATION": "03:44:38"
             },
             "JOUEURS": [
                 {
@@ -1247,6 +1247,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "13:53:40"
                 },
                 {
+                    "ID": 27462,
+                    "PSEUDO": "ayjin",
+                    "ROLE": null,
+                    "PRENOM": "Gene ",
+                    "NOM": "Krivachek",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": false,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                    "HEURE DE LA DERNIERE MODIFICATION": "03:44:38"
+                },
+                {
                     "ID": 32074,
                     "PSEUDO": "hyza",
                     "ROLE": null,
@@ -1271,6 +1284,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-24",
                     "HEURE DE LA DERNIERE MODIFICATION": "13:53:44"
+                },
+                {
+                    "ID": 54468,
+                    "PSEUDO": "Fruitcupx",
+                    "ROLE": null,
+                    "PRENOM": "Gavin",
+                    "NOM": "Norman",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-03-20",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                    "HEURE DE LA DERNIERE MODIFICATION": "03:44:37"
                 }
             ]
         },
@@ -1513,8 +1539,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "US",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
-                    "HEURE DE LA DERNIERE MODIFICATION": "14:05:23"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                    "HEURE DE LA DERNIERE MODIFICATION": "03:44:38"
                 },
                 {
                     "ID": 54469,
@@ -2231,8 +2257,8 @@
                 "NOM": "Iowa Stormboar",
                 "LOCALISATION": "US",
                 "ACRONYME": "IOWA",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-01",
-                "HEURE DE LA DERNIERE MODIFICATION": "18:32:03"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:58:26"
             },
             "JOUEURS": [
                 {
@@ -2501,8 +2527,8 @@
                 "NOM": "Elusive",
                 "LOCALISATION": "US",
                 "ACRONYME": "ELU",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-11-20",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:27:12"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                "HEURE DE LA DERNIERE MODIFICATION": "03:44:38"
             },
             "JOUEURS": [
                 {
@@ -2543,6 +2569,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-11-20",
                     "HEURE DE LA DERNIERE MODIFICATION": "21:27:12"
+                },
+                {
+                    "ID": 53880,
+                    "PSEUDO": "Maxuel",
+                    "ROLE": null,
+                    "PRENOM": "Max",
+                    "NOM": "Barutt",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+                    "HEURE DE LA DERNIERE MODIFICATION": "03:44:38"
                 },
                 {
                     "ID": 55205,
