@@ -15,6 +15,11 @@ import os
 API_ESPORT = f"https://api-esport-sportsphere.onrender.com"
 API_FOOTBALL = f"https://api-football-sportsphere.onrender.com"
 
+APIS = {
+    "e-sport": API_ESPORT,
+    "football": API_FOOTBALL,
+}
+
 # ========================================
 # VERIFICATION DE LA CONNECTION À L'API E-SPORT
 # ========================================
@@ -27,24 +32,40 @@ def check_api_connection(api_url):
         return False, str(e)  # Retourne False et le message d'erreur
 
 # ========================================
-# APPEL DE L'API E-SPORT
+# APPEL DES APIs
 # ========================================
 import traceback
-def fetch_data(endpoint, params=None):
+
+def fetch_data(endpoint, params=None, api=None):
     if endpoint is None:
         st.error("Appel avec None détecté ici :")
         st.code("".join(traceback.format_stack()))
         return None
-    url = f"{API_ESPORT}{endpoint}"
+
+    if isinstance(api, str) and api in APIS:
+        api_url = APIS[api]
+    elif api:
+        api_url = api
+    else:
+        try:
+            api_url = API_FOOTBALL if router_choice == "Football" else API_ESPORT
+        except NameError:
+            api_url = API_ESPORT
+
+    if endpoint.startswith(("http://", "https://")):
+        url = endpoint
+    else:
+        url = f"{api_url.rstrip('/')}/{endpoint.lstrip('/')}"
+
     try:
-        response = requests.get(url, params=params)
-        
+        response = requests.get(url, params=params, timeout=30)
+
         if response.status_code == 404:
             return None  # On renvoie gentiment None, sans rien afficher à l'écran
-        
+
         response.raise_for_status()  # Vérifie si la requête a réussi (code 200)
         return response.json()  # Retourne les données JSON
-    
+
     except requests.exceptions.RequestException as e:
         st.error(f"Erreur lors de l'appel à l'API : {e}")
         return None
