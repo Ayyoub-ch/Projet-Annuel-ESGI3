@@ -18,7 +18,7 @@
             "VILLE": "Amadora"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
+            "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
@@ -84,8 +84,8 @@
             "VILLE": "Vila do Conde"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 43,
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -100,21 +100,21 @@
             "LOCAUX": {
                 "ID": 226,
                 "NOM": "Rio Ave",
-                "VAINQUEUR": null
+                "VAINQUEUR": true
             },
             "VISITEURS": {
                 "ID": 4716,
                 "NOM": "Casa Pia",
-                "VAINQUEUR": null
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 2,
             "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 2,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {

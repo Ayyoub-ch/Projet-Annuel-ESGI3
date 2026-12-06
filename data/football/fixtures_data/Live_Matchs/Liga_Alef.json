@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
+            "TEMPS ECOULE": 23,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -39,6 +39,72 @@
             "VISITEURS": {
                 "ID": 20110,
                 "NOM": "Tzeirey Tamra",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1621684,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:15:00",
+            "HORODATAGE": 29942895
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 6,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 496,
+            "NOM": "Liga Alef",
+            "PAYS": "Israel",
+            "SAISON": 2026,
+            "TOUR": "South - 12",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6146,
+                "NOM": "Hapoel Azor",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 6171,
+                "NOM": "Holon Yermiyahu",
                 "VAINQUEUR": false
             }
         },

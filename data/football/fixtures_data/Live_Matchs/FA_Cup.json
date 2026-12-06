@@ -19,8 +19,8 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 86,
-            "EXTRAT": null
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 3
         },
         "LIGUE": {
             "ID": 45,
@@ -84,8 +84,8 @@
             "VILLE": "Crewe"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 52,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -100,17 +100,17 @@
             "LOCAUX": {
                 "ID": 1363,
                 "NOM": "Crewe",
-                "VAINQUEUR": true
+                "VAINQUEUR": null
             },
             "VISITEURS": {
                 "ID": 1357,
                 "NOM": "Plymouth",
-                "VAINQUEUR": false
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {

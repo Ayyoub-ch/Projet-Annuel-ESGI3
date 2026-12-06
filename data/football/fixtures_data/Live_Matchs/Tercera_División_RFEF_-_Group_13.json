@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 19,
+            "TEMPS ECOULE": 25,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -67,72 +67,6 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1616494,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 2
-        },
-        "LIGUE": {
-            "ID": 451,
-            "NOM": "Tercera División RFEF - Group 13",
-            "PAYS": "Spain",
-            "SAISON": 2026,
-            "TOUR": "Group 13 - 14",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 22180,
-                "NOM": "Balsicas Atlético",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 28418,
-                "NOM": "Cotillas CD",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
             "ID": 1616497,
             "ARBITRE": null,
             "ZONE": "UTC",
@@ -151,7 +85,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 18,
+            "TEMPS ECOULE": 24,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -217,7 +151,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 53,
+            "TEMPS ECOULE": 59,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -237,6 +171,72 @@
             "VISITEURS": {
                 "ID": 9808,
                 "NOM": "Atlético Pulpileño",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1616494,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 29942850
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 451,
+            "NOM": "Tercera División RFEF - Group 13",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 13 - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 22180,
+                "NOM": "Balsicas Atlético",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 28418,
+                "NOM": "Cotillas CD",
                 "VAINQUEUR": false
             }
         },

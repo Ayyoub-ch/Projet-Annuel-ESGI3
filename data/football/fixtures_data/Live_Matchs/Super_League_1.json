@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 18,
+            "TEMPS ECOULE": 24,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -34,21 +34,21 @@
             "LOCAUX": {
                 "ID": 1124,
                 "NOM": "OFI",
-                "VAINQUEUR": null
+                "VAINQUEUR": true
             },
             "VISITEURS": {
                 "ID": 17991,
                 "NOM": "Iraklis 1908",
-                "VAINQUEUR": null
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -84,7 +84,7 @@
             "VILLE": "Athens"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
+            "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
