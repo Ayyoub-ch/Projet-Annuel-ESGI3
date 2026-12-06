@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1611804,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-03",
+            "HEURE": "09:00:00",
+            "HORODATAGE": 29938140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 38,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1065,
+            "NOM": "U19 League",
+            "PAYS": "Ukraine",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 23077,
+                "NOM": "LNZ Cherkasy U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7929,
+                "NOM": "Shakhtar Donetsk U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

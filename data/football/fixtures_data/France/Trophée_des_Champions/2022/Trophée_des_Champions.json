@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 861714,
+            "ARBITRE": "O. Grinfeeld",
+            "ZONE": "UTC",
+            "DATE": "2022-07-31",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 27654840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 27654840,
+            "DEUXIEME PERIODE": 27654900
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Bloomfield Stadium",
+            "VILLE": "Tel-Aviv"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 526,
+            "NOM": "Trophée des Champions",
+            "PAYS": "France",
+            "SAISON": 2022,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 85,
+                "NOM": "Paris Saint Germain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 83,
+                "NOM": "Nantes",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,464 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1141651,
+            "ARBITRE": "T. Penso",
+            "ZONE": "UTC",
+            "DATE": "2023-12-12",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28373400
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28373400,
+            "DEUXIEME PERIODE": 28373460
+        },
+        "STADE": {
+            "ID": 1364,
+            "NOM": "King Abdullah Sports City",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "1st Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2938,
+                "NOM": "Al-Ittihad FC",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2537,
+                "NOM": "Auckland City",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1141650,
+            "ARBITRE": "J. Ndala",
+            "ZONE": "UTC",
+            "DATE": "2023-12-15",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 28377510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28377510,
+            "DEUXIEME PERIODE": 28377570
+        },
+        "STADE": {
+            "ID": 19932,
+            "NOM": "Prince Abdullah al-Faisal Stadium",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "2nd Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2289,
+                "NOM": "Leon",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 287,
+                "NOM": "Urawa",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1147335,
+            "ARBITRE": "J. Valenzuela",
+            "ZONE": "UTC",
+            "DATE": "2023-12-15",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28377720
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28377720,
+            "DEUXIEME PERIODE": 28377780
+        },
+        "STADE": {
+            "ID": 1364,
+            "NOM": "King Abdullah Sports City",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "2nd Round",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2938,
+                "NOM": "Al-Ittihad FC",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1148351,
+            "ARBITRE": "S. Marciniak",
+            "ZONE": "UTC",
+            "DATE": "2023-12-18",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28382040
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28382040,
+            "DEUXIEME PERIODE": 28382100
+        },
+        "STADE": {
+            "ID": 1364,
+            "NOM": "King Abdullah Sports City",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 124,
+                "NOM": "Fluminense",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1148352,
+            "ARBITRE": "Mohammed Al Hoish",
+            "ZONE": "UTC",
+            "DATE": "2023-12-19",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28383480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28383480,
+            "DEUXIEME PERIODE": 28383540
+        },
+        "STADE": {
+            "ID": 1364,
+            "NOM": "King Abdullah Sports City",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 287,
+                "NOM": "Urawa",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 50,
+                "NOM": "Manchester City",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1150202,
+            "ARBITRE": "T. Penso",
+            "ZONE": "UTC",
+            "DATE": "2023-12-22",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 28387590
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28387590,
+            "DEUXIEME PERIODE": 28387650
+        },
+        "STADE": {
+            "ID": 19932,
+            "NOM": "Prince Abdullah al-Faisal Stadium",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "3rd Place Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 287,
+                "NOM": "Urawa",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 2,
+                "VISITEURS": 4
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1150201,
+            "ARBITRE": "S. Marciniak",
+            "ZONE": "UTC",
+            "DATE": "2023-12-22",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28387800
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28387800,
+            "DEUXIEME PERIODE": 28387860
+        },
+        "STADE": {
+            "ID": 1364,
+            "NOM": "King Abdullah Sports City",
+            "VILLE": "Jeddah"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 15,
+            "NOM": "FIFA Club World Cup",
+            "PAYS": "World",
+            "SAISON": 2023,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 50,
+                "NOM": "Manchester City",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 124,
+                "NOM": "Fluminense",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 4,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 4,
+                "VISITEURS": 0
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

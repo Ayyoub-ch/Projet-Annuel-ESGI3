@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1507513,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-03",
+            "HEURE": "09:30:00",
+            "HORODATAGE": 29938170
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Shevardeni Stadium",
+            "VILLE": "Tbilisi"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1104,
+            "NOM": "Liga 3",
+            "PAYS": "Georgia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 30",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3504,
+                "NOM": "WIT Georgia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 13860,
+                "NOM": "Betlemi",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 5,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 5,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

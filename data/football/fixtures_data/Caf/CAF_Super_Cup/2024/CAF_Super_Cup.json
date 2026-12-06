@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1246501,
+            "ARBITRE": "Ibrahim Mutaz",
+            "ZONE": "UTC",
+            "DATE": "2024-09-27",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 28791000
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 28791000,
+            "DEUXIEME PERIODE": 28791060
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Kingdom Arena",
+            "VILLE": "Riyadh"
+        },
+        "STATUT": {
+            "RESULTAT": "Match Finished",
+            "TEMPS ECOULE": 120,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 533,
+            "NOM": "CAF Super Cup",
+            "PAYS": "World",
+            "SAISON": 2024,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1577,
+                "NOM": "Al Ahly",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1040,
+                "NOM": "Zamalek SC",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 3,
+                "VISITEURS": 4
+            }
+        }
+    }
+]

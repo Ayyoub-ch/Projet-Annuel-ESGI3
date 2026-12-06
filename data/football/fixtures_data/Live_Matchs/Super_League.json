@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1516207,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-03",
+            "HEURE": "09:00:00",
+            "HORODATAGE": 29938140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29938140,
+            "DEUXIEME PERIODE": 29938200
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Pakhtakor Central Stadium",
+            "VILLE": "Tashkent"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 50,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 369,
+            "NOM": "Super League",
+            "PAYS": "Uzbekistan",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 30",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4220,
+                "NOM": "Pakhtakor",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 4223,
+                "NOM": "Sogdiana",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
