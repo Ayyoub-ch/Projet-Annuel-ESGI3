@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653368,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29943240
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": "Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 16,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 129,
+            "NOM": "Primera Nacional",
+            "PAYS": "Argentina",
+            "SAISON": 2026,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1948,
+                "NOM": "Atlanta",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1929,
+                "NOM": "Deportivo Madryn",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

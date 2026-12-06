@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1639813,
+            "ARBITRE": "Augusto Bergelio Aragon Bautista",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "21:30:00",
+            "HORODATAGE": 29943210
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 466,
+            "NOM": "Estadio Monumental Isidro Romero Carbo",
+            "VILLE": "Guayaquil"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 242,
+            "NOM": "Liga Pro",
+            "PAYS": "Ecuador",
+            "SAISON": 2026,
+            "TOUR": "Championship Group - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1152,
+                "NOM": "Barcelona SC",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1155,
+                "NOM": "Macara",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1651124,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29943240
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadio Tigo La Huerta",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 501,
+            "NOM": "Copa Paraguay",
+            "PAYS": "Paraguay",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1177,
+                "NOM": "SOL DE America",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10476,
+                "NOM": "Deportivo Recoleta",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

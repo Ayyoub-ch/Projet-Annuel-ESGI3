@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653975,
+            "ARBITRE": "Drew Fischer",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "20:45:00",
+            "HORODATAGE": 29943165
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1612,
+            "NOM": "Toyota Stadium(Texas)",
+            "VILLE": "Frisco"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 67,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 253,
+            "NOM": "Major League Soccer",
+            "PAYS": "USA",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1597,
+                "NOM": "FC Dallas",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 20787,
+                "NOM": "St. Louis City",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

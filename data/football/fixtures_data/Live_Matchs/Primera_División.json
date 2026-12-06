@@ -1,21 +1,153 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1505586,
-            "ARBITRE": "Dione Rissios",
+            "ID": 1653401,
+            "ARBITRE": "Esteban Ostojich",
             "ZONE": "UTC",
             "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29943240
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 346,
-            "NOM": "Estadio Municipal Ester Roa Concepcion",
-            "VILLE": "Concepcion"
+            "ID": 1640,
+            "NOM": "Campeón del Siglo",
+            "VILLE": "Montevideo"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 268,
+            "NOM": "Primera División",
+            "PAYS": "Uruguay",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2348,
+                "NOM": "Penarol",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2358,
+                "NOM": "Liverpool Montevideo",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1505579,
+            "ARBITRE": "Diego Flores Seguel",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29943180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 323,
+            "NOM": "Estadio El Cobre",
+            "VILLE": "El Salvador"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 61,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 265,
+            "NOM": "Primera División",
+            "PAYS": "Chile",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 30",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2331,
+                "NOM": "Cobresal",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2315,
+                "NOM": "Colo Colo",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1505583,
+            "ARBITRE": "Cristian Garay",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29943180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 337,
+            "NOM": "Estadio El Teniente",
+            "VILLE": "Rancagua"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
@@ -32,24 +164,90 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2324,
-                "NOM": "Universidad de Concepcion",
-                "VAINQUEUR": false
+                "ID": 2320,
+                "NOM": "O'Higgins",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2994,
-                "NOM": "U. Catolica",
-                "VAINQUEUR": true
+                "ID": 2330,
+                "NOM": "Coquimbo Unido",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1505585,
+            "ARBITRE": "Hector Jona",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29943180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 316,
+            "NOM": "Estadio Nacional Julio Martínez Prádanos",
+            "VILLE": "Santiago"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 57,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 265,
+            "NOM": "Primera División",
+            "PAYS": "Chile",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 30",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2323,
+                "NOM": "Universidad de Chile",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2326,
+                "NOM": "Union La Calera",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 2
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

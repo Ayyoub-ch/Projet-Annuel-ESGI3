@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1575557,
-            "ARBITRE": "Bruno Pires Costa",
+            "ID": 1575558,
+            "ARBITRE": "Sergio Jose Dos Santos Guelho",
             "ZONE": "UTC",
             "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "HEURE": "20:30:00",
+            "HORODATAGE": 29943150
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Estadio Jose Gomes",
-            "VILLE": "Amadora"
+            "ID": 1276,
+            "NOM": "Estadio Municipal 22 de Junho",
+            "VILLE": "Vila Nova de Famalicao"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 2
         },
         "LIGUE": {
             "ID": 94,
@@ -32,79 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 15130,
-                "NOM": "Estrela",
+                "ID": 242,
+                "NOM": "Famalicao",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 762,
-                "NOM": "GIL Vicente",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1575560,
-            "ARBITRE": "Vitor Jorge Fernandes Ferreira",
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 1288,
-            "NOM": "Estádio dos Arcos",
-            "VILLE": "Vila do Conde"
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 94,
-            "NOM": "Primeira Liga",
-            "PAYS": "Portugal",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 226,
-                "NOM": "Rio Ave",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 4716,
-                "NOM": "Casa Pia",
+                "ID": 238,
+                "NOM": "Academico Viseu",
                 "VAINQUEUR": false
             }
         },
@@ -114,8 +48,8 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
