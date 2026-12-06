@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1592084,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 68,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1041,
+            "NOM": "Júniores U19",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 26300,
+                "NOM": "Moreirense U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 22375,
+                "NOM": "Sporting Braga U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1592138,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 62,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1041,
+            "NOM": "Júniores U19",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28000,
+                "NOM": "Oriental U19",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 26302,
+                "NOM": "União Leiria U19",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

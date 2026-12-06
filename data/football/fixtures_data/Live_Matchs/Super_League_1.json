@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1593375,
+            "ARBITRE": "Athanasios Tzilos",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Theodoros Vardinogiannis Stadium",
+            "VILLE": "Heraklion"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 24,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 197,
+            "NOM": "Super League 1",
+            "PAYS": "Greece",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1124,
+                "NOM": "OFI",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 17991,
+                "NOM": "Iraklis 1908",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1593377,
+            "ARBITRE": "Christos Vergetis",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:30:00",
+            "HORODATAGE": 29942850
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19929,
+            "NOM": "Apostolos Nikolaidis Stadium",
+            "VILLE": "Athens"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 197,
+            "NOM": "Super League 1",
+            "PAYS": "Greece",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 617,
+                "NOM": "Panathinaikos",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1123,
+                "NOM": "Aris Thessalonikis",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

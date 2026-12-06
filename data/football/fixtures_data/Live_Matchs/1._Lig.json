@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1585850,
+            "ARBITRE": "Resat Onur Coskunses",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 20424,
+            "NOM": "Bursa Büyükşehir Stadyumu",
+            "VILLE": "Bursa"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 24,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 204,
+            "NOM": "1. Lig",
+            "PAYS": "Turkey",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1003,
+                "NOM": "Bursaspor",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 3569,
+                "NOM": "Boluspor",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

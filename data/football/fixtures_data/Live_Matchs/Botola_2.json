@@ -1,0 +1,200 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1641237,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": 11546,
+            "NOM": "Stade El Bachir",
+            "VILLE": "Mohammedia"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 65,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 201,
+            "NOM": "Botola 2",
+            "PAYS": "Morocco",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6387,
+                "NOM": "Chabab Mohammédia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3459,
+                "NOM": "Wydad Fès",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1641241,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Complexe OCP",
+            "VILLE": "Khouribga"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 62,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 201,
+            "NOM": "Botola 2",
+            "PAYS": "Morocco",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 972,
+                "NOM": "Olympique Khouribga",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3451,
+                "NOM": "El Massira",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1641242,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29942820
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29942820,
+            "DEUXIEME PERIODE": 29942880
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 64,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 201,
+            "NOM": "Botola 2",
+            "PAYS": "Morocco",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15549,
+                "NOM": "Stade Marocain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 979,
+                "NOM": "KAC Kenitra",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

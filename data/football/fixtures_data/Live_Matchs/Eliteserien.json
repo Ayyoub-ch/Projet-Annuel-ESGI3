@@ -1,0 +1,200 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1494822,
+            "ARBITRE": "Jorgen Haugen",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1179,
+            "NOM": "KFUM Arena",
+            "VILLE": "Oslo"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 24,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 103,
+            "NOM": "Eliteserien",
+            "PAYS": "Norway",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 29",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2143,
+                "NOM": "KFUM Oslo",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2149,
+                "NOM": "Fredrikstad",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1494823,
+            "ARBITRE": "Tore Hansen",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19680,
+            "NOM": "Kristiansund Stadion",
+            "VILLE": "Kristiansand"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 24,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 103,
+            "NOM": "Eliteserien",
+            "PAYS": "Norway",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 29",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 320,
+                "NOM": "Kristiansund BK",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 321,
+                "NOM": "Lillestrom",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1494826,
+            "ARBITRE": "Stian Rovig Sletner",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29942880
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19681,
+            "NOM": "Alfheim",
+            "VILLE": "Tromso"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 24,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 103,
+            "NOM": "Eliteserien",
+            "PAYS": "Norway",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 29",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 325,
+                "NOM": "Tromso",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 334,
+                "NOM": "Start",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
