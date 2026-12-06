@@ -11909,7 +11909,7 @@ elif router_choice == "Football":
                     ]
 
                     df_match = pd.json_normalize(
-                        df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                        df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                     )
                     
                     # On vérifie si le DataFrame est vide avant de continuer
@@ -12095,7 +12095,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -12276,7 +12276,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -12458,7 +12458,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -12640,7 +12640,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -12822,7 +12822,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13005,7 +13005,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13188,7 +13188,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13370,7 +13370,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13552,7 +13552,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13734,7 +13734,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -13924,7 +13924,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -14109,7 +14109,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -14295,7 +14295,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -14481,7 +14481,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -14667,7 +14667,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -14853,7 +14853,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15040,7 +15040,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15226,7 +15226,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15412,7 +15412,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15598,7 +15598,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15791,7 +15791,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -15978,7 +15978,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -16166,7 +16166,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -16354,7 +16354,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -16542,7 +16542,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -16730,7 +16730,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -16919,7 +16919,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -17107,7 +17107,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -17295,7 +17295,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
@@ -17483,7 +17483,7 @@ elif router_choice == "Football":
                         ]
 
                         df_match = pd.json_normalize(
-                            df_brut.drop(columns=colonnes_details).to_dict(orient="records")
+                            df_brut.drop(columns=colonnes_details, errors="ignore").to_dict(orient="records")
                         )
                         
                         # On vérifie si le DataFrame est vide avant de continuer
