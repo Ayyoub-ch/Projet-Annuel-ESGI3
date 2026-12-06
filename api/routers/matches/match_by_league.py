@@ -8,7 +8,7 @@ from services.matches import get_matches_by_league
 router = APIRouter(prefix="/match", tags=["match"])
 
 
-@router.get("/{league}")
+@router.get("/{league}/league")
 def download_matches_by_league(
     league: str,
 ):
