@@ -30,7 +30,7 @@ app.include_router(match_league_router)
 
 @app.get("/")
 async def read_root():
-    return {"message": "Football API !!!  Tapez /docs après l'URL pour accéder au Swagger !"}
+    return {"message": "API Football - SportSphere opérationnel"}
 
 @app.on_event("startup")
 async def startup_event():
