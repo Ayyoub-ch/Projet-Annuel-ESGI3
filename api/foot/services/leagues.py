@@ -1,11 +1,10 @@
 import json
-from datetime import date
 from pathlib import Path
 from typing import Any
 
 # Le chemin est calculé depuis ce fichier, pas depuis le dossier de lancement d'Uvicorn.
 LEAGUES_FOLDER = (
-    Path(__file__).resolve().parents[2]
+    Path(__file__).resolve().parents[3]
     / "data"
     / "football"
     / "leagues_data"

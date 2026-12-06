@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+import logging
 import time
 import os
 
@@ -14,6 +15,7 @@ from routers.matches.match_by_period import router as match_period_router
 from routers.matches.match_by_year import router as match_year_router
 
 start = time.time()
+logger = logging.getLogger(__name__)
 
 app = FastAPI()
 
@@ -30,12 +32,12 @@ app.include_router(match_league_router)
 async def read_root():
     return {"message": "Football API !!!  Tapez /docs après l'URL pour accéder au Swagger !"}
 
-app.on_event("startup")
+@app.on_event("startup")
 async def startup_event():
     logger.info("Starting Football API...")
     logger.info(f"Startup time: {time.time() - start} seconds")
     
-app.on_event("shutdown")
+@app.on_event("shutdown")
 async def shutdown_event():
     logger.info("Shutting down Football API...")
     

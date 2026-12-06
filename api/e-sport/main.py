@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+import logging
 import time
 import os
 
@@ -26,6 +27,7 @@ from routers.matches.match_by_time import router as match_time_router
 from routers.matches.match_canceled import router as match_canceled_router
 
 start = time.time()
+logger = logging.getLogger(__name__)
 
 app = FastAPI()
 
@@ -51,12 +53,12 @@ app.include_router(match_canceled_router)
 async def read_root():
     return {"message": "API E-Sport - SportSphere opérationnel"} 
 
-app.on_event("startup")
+@app.on_event("startup")
 async def startup_event():
     logger.info("Starting E-Sport API...")
     logger.info(f"Startup time: {time.time() - start} seconds")
     
-app.on_event("shutdown")
+@app.on_event("shutdown")
 async def shutdown_event():
     logger.info("Shutting down E-Sport API...")
     

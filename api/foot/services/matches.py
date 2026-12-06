@@ -1,11 +1,10 @@
 import json
-from datetime import date
 from pathlib import Path
 from typing import Any
 
 # Le chemin est calculé depuis ce fichier, pas depuis le dossier de lancement d'Uvicorn.
 MATCHES_FOLDER = (
-    Path(__file__).resolve().parents[2]
+    Path(__file__).resolve().parents[3]
     / "data"
     / "football"
     / "fixtures_data"
@@ -126,7 +125,14 @@ def get_matches_by_now(
     for match_path in sorted(league_folder.glob("*.json")):
         with match_path.open(encoding="utf-8") as file:
             match_data = json.load(file)
-            
+
+        if isinstance(match_data, list):
+            if not all(isinstance(match, dict) for match in match_data):
+                raise ValueError(f"Le fichier {match_path} contient un match invalide.")
+            matching_matches.extend(match_data)
+        elif isinstance(match_data, dict):
             matching_matches.append(match_data)
+        else:
+            raise ValueError(f"Le fichier {match_path} ne contient pas de matchs valides.")
 
     return matching_matches
