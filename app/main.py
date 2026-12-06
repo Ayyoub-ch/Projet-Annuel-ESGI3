@@ -11805,7 +11805,13 @@ elif router_choice == "Football":
                         st.json(fetch_data(endpoint))
                         if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
                             st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-                
+    # Explications
+    st.write("Explication sur les données des Equipes :")   
+    st.write("- La colonne Nationale vérifie si l'équipe en question est l'équipe nationale du pays")    
+    st.write("- La Surface désigne la matière utilisée pour le terrain")
+    st.write("  - grass : Gazon")
+    st.write("  - artificial turf : Gazon Synthétique")
+
     
     # =============
     # Ligues
@@ -11863,8 +11869,7 @@ elif router_choice == "Football":
                             st.write("Données brutes :")
                             st.json(fetch_data(endpoint))
                             if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
-                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")
-
+                                st.success(f"Les données ont été téléchargées sous le nom {filename}.")  
 
     # =============
     # Matchs
@@ -12052,7 +12057,7 @@ elif router_choice == "Football":
                     st.write("Données des scores en temps régulier :")
                     st.dataframe(scores_fulltime)
                     
-                    st.write("Données des scores supplémentaires :")
+                    st.write("Données des scores en temps supplémentaire :")
                     st.dataframe(scores_extra)
                     
                     st.write("Données des scores aux pénalités :")
@@ -12237,7 +12242,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -12419,7 +12424,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -12601,7 +12606,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -12783,7 +12788,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -12965,7 +12970,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -13148,7 +13153,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -13331,7 +13336,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -13513,7 +13518,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -13695,7 +13700,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -13877,7 +13882,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14066,7 +14071,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14252,7 +14257,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14438,7 +14443,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14624,7 +14629,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14810,7 +14815,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -14996,7 +15001,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -15183,7 +15188,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -15369,7 +15374,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -15555,7 +15560,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -15741,7 +15746,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -15933,7 +15938,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -16121,7 +16126,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -16309,7 +16314,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -16497,7 +16502,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -16685,7 +16690,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -16873,7 +16878,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -17062,7 +17067,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -17250,7 +17255,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -17438,7 +17443,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -17626,7 +17631,7 @@ elif router_choice == "Football":
                         st.write("Données des scores en temps régulier :")
                         st.dataframe(scores_fulltime)
                         
-                        st.write("Données des scores supplémentaires :")
+                        st.write("Données des scores en temps supplémentaire :")
                         st.dataframe(scores_extra)
                         
                         st.write("Données des scores aux pénalités :")
@@ -17636,3 +17641,12 @@ elif router_choice == "Football":
                     st.json(api_response)
                     if col2.download_button(label="Télécharger les données",data=json.dumps(api_response, indent=4),file_name=filename,mime="application/json"):
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
+
+    st.write("Explication sur les données des Matchs :")   
+    st.write("Horodatage : exprimée en secondes")
+
+    st.write("Pour les périodes : exprimée en secondes")
+
+    st.write("Pour les statuts, le temps écoulé est exprimé en minutes")
+
+    st.write("Extra : Temps supplémentaire")
