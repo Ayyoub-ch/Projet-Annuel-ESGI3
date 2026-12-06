@@ -7,10 +7,7 @@ def main():
     dossier_scripts = Path(__file__).resolve().parent
     dossier_projet = dossier_scripts.parent
     scripts = (
-        "league.py",
-        "matchs.py",
-        "serie.py",
-        "tournament.py",
+        "fixture_all_direct.py",
     )
 
     for nom_script in scripts:
