@@ -82,6 +82,6 @@ L'arborescence de cette branche est organisée en trois composants principaux :
 
 L'interface de visualisation et les tableaux de bord interactifs sont accessibles en ligne à l'adresse suivante :
 
-**[Accéder à l'application Streamlit E-Sport](https://sportsphere--e-sport--su5tg7bewzslvsuaku85vv.streamlit.app/)**
+**[Accéder à l'application Streamlit](https://sportsphere--e-sport--su5tg7bewzslvsuaku85vv.streamlit.app/)**
 
 
