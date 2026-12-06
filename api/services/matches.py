@@ -29,7 +29,7 @@ def get_matches_by_league(
     matching_matches = []
 
     # Chaque match est stocké dans son propre dossier avec un fichier JSON.
-    for match_path in sorted(league_folder.glob("*/*.json")):
+    for match_path in sorted(league_folder.glob("**/*.json")):
         with match_path.open(encoding="utf-8") as file:
             match_data = json.load(file)
 
