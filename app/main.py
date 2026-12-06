@@ -17679,7 +17679,7 @@ elif router_choice == "Football":
                         st.success(f"Les données ont été téléchargées sous le nom {filename}.")
 
         st.write("Explication sur les données des Matchs :")   
-        st.write("1 ligne :1 match")
+        st.write("1 ligne = 1 match")
         
         st.write("Horodatage : exprimée en secondes")
     
