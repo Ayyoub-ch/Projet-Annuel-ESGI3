@@ -28,7 +28,7 @@ app.include_router(match_league_router)
 
 @app.get("/")
 async def read_root():
-    return {"message": "Api Football - SportSphere opérationnel"}
+    return {"message": "API Football - SportSphere opérationnel"}
 
 app.on_event("startup")
 async def startup_event():
