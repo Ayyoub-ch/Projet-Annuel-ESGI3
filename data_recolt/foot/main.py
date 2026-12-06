@@ -4,19 +4,15 @@ import sys
 
 
 def main():
-    dossier_scripts = Path(__file__).resolve().parent
-    dossier_projet = dossier_scripts.parent
-    scripts = (
-        "fixture_all_direct.py",
-    )
+    dossier_scripts = Path(__file__).resolve().parent        # .../data_recolt/foot
+    racine_depot = dossier_scripts.parent.parent           # .../Projet-Annuel-ESGI3
+    script = dossier_scripts / "fixture_all_direct.py"
 
-    for nom_script in scripts:
-        script = dossier_scripts / nom_script
-        subprocess.run(
-            [sys.executable, str(script)],
-            cwd=dossier_projet,
-            check=True,
-        )
+    subprocess.run(
+        [sys.executable, str(script)],
+        cwd=racine_depot,
+        check=True,
+    )
 
 
 if __name__ == "__main__":
