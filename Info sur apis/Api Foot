@@ -1,0 +1,46 @@
+Première api:
+URL: https://v3.football.api-sports.io
+
+headers : 
+key: x-apisports-key
+value: dc56c5bba70f6f222790a01874888304
+
+Limite d'Utilisation :
+
+
+Endpoints intéressants :
+- Leagues  -> leagues/nom_ligue/id      /leagues
+
+
+- Teams -> teams/pays/nom_equipe.json      /teams + ?country
+précision il faut un paramètre pour country -> https://v3.football.api-sports.io/teams?country=france
+
+171
+
+
+Plan Gratuit (Free) :Limite : 10 requêtes par minute maximum.  
+Quota journalier : Limité à 100 requêtes par jour. 
+
+
+fixture : https://v3.football.api-sports.io/fixtures?live=all
+(tous les matchs du jour)
+
+fixture par ligue de pays et saison : https://v3.football.api-sports.io/fixtures?season=2024&league=39
+
+
+
+
+
+Deuxième api:
+
+URL: https://api.sportmonks.com
+
+params:
+api_token = rCuuP19gXOX6pUxCG99OD1NVBvpwVyShuC4JvJacbu6aO1hjLiIOnC6ysdDA
+
+Leagues : https://api.sportmonks.com/v3/football/leagues
+Seasons : https://api.sportmonks.com/v3/football/seasons
+
+
+
+Le choix se portera sur la première, la deuxième a trop peu de ligne intéressante.
