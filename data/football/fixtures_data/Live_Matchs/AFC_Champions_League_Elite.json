@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1629999,
+            "ARBITRE": "Kassem Matar Al Hatmi",
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "13:45:00",
+            "HORODATAGE": 29944185
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3219,
+            "NOM": "Pakhtakor Markaziy Stadium",
+            "VILLE": "Tashkent"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 29,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 17,
+            "NOM": "AFC Champions League Elite",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "League Phase - 6",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4220,
+                "NOM": "Pakhtakor",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2737,
+                "NOM": "Tractor Sazi",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

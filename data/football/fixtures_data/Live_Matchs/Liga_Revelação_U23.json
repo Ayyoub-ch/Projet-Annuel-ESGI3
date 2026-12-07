@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1598763,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29944200
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 14,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 701,
+            "NOM": "Liga Revelação U23",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15469,
+                "NOM": "Sporting Braga U23",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 21718,
+                "NOM": "Academico Viseu U23",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

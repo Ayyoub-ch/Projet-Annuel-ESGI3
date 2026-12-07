@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1569457,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29944200
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Centro Sportivo Romagna Centro",
+            "VILLE": "Cesena"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 13,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 705,
+            "NOM": "Campionato Primavera - 1",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24728,
+                "NOM": "Cesena U20",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 24744,
+                "NOM": "Juventus U20",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

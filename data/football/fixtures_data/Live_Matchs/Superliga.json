@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1549071,
-            "ARBITRE": "Jonas Hansen",
+            "ID": 1590114,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-07",
+            "HEURE": "12:30:00",
+            "HORODATAGE": 29944110
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29944110,
+            "DEUXIEME PERIODE": 29944170
         },
         "STADE": {
-            "ID": 443,
-            "NOM": "Brøndby Stadion",
-            "VILLE": "Copenhagen"
+            "ID": null,
+            "NOM": "Vora Stadium",
+            "VILLE": "Vora"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 67,
+            "TEMPS ECOULE": 88,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 119,
+            "ID": 310,
             "NOM": "Superliga",
-            "PAYS": "Denmark",
+            "PAYS": "Albania",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 407,
-                "NOM": "Brondby",
+                "ID": 3340,
+                "NOM": "Vora",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 405,
-                "NOM": "Odense",
+                "ID": 20406,
+                "NOM": "AF Elbasani",
                 "VAINQUEUR": true
             }
         },
@@ -48,139 +48,7 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1590111,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Demrozi Stadium",
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 65,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 310,
-            "NOM": "Superliga",
-            "PAYS": "Albania",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 3327,
-                "NOM": "Egnatia Rrogozhinë",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 2256,
-                "NOM": "Laci",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1590112,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Arena Kombetare",
-            "VILLE": "Tirana"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 64,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 310,
-            "NOM": "Superliga",
-            "PAYS": "Albania",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 694,
-                "NOM": "Tirana",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 708,
-                "NOM": "Partizani",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {
