@@ -42,7 +42,7 @@ jobs:
       # 4. Exécuter le script principal de récolte
       - name: Lancement de la récolte
         run: |
-          python data_recolt/main.py
+          python data_recolt/e-sport/main.py
 
       # 5. Configurer l'identité Git et pousser proprement
       - name: Valider et pousser les modifications sur le dépôt
