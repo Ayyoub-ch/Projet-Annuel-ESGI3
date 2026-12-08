@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654421,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Kobuleti Football Center",
+            "VILLE": "Kobuleti"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
+        },
+        "LIGUE": {
+            "ID": 326,
+            "NOM": "Erovnuli Liga 2",
+            "PAYS": "Georgia",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 18973,
+                "NOM": "Gonio",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 13856,
+                "NOM": "Odishi 1919",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

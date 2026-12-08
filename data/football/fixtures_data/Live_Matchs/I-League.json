@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1646643,
+            "ID": 1646645,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
-            "HEURE": "12:30:00",
-            "HORODATAGE": 29944110
+            "DATE": "2026-12-08",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29945580
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29944110,
-            "DEUXIEME PERIODE": 29944170
+            "PREMIERE PERIODE": 29945580,
+            "DEUXIEME PERIODE": 29945640
         },
         "STADE": {
-            "ID": 2265,
-            "NOM": "Chumoukedima Football Stadium",
-            "VILLE": "Chumoukedima"
+            "ID": null,
+            "NOM": "EMS Stadium",
+            "VILLE": "Kozhikode"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 54,
-            "EXTRAT": null
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 6
         },
         "LIGUE": {
             "ID": 324,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 28559,
-                "NOM": "Nagaland United",
+                "ID": 3464,
+                "NOM": "Gokulam",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 25923,
-                "NOM": "Chanmari",
+                "ID": 3469,
+                "NOM": "Real Kashmir",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 2
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 2
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

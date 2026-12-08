@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1622863,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29945520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29945520,
+            "DEUXIEME PERIODE": 29945580
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadion Sriwedari",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 69,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 274,
+            "NOM": "Liga 1",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24993,
+                "NOM": "Isenmulang Kalteng",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10134,
+                "NOM": "Persija",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

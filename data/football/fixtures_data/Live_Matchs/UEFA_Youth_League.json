@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1637399,
+            "ARBITRE": "I. Christodoulou",
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Aston Villa FC Training Ground",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 14,
+            "NOM": "UEFA Youth League",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "League Phase - 6",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24970,
+                "NOM": "Aston Villa U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7921,
+                "NOM": "PSG U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1637402,
+            "ARBITRE": "A. Talic",
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Leigh Sports Village",
+            "VILLE": "Leigh"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 14,
+            "NOM": "UEFA Youth League",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "League Phase - 6",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7960,
+                "NOM": "Manchester United U19",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7924,
+                "NOM": "RB Leipzig U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

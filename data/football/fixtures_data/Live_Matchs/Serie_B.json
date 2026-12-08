@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1601642,
-            "ARBITRE": "Michael Fabbri",
+            "ID": 1601646,
+            "ARBITRE": "Claudio Giuseppe Allegretta",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:15:00",
-            "HORODATAGE": 29942895
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 890,
-            "NOM": "Marc'Antonio Bentegodi",
-            "VILLE": "Verona"
+            "ID": 885,
+            "NOM": "Stadio dei Marmi",
+            "VILLE": "Carrara"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 8,
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Serie B",
             "PAYS": "Italy",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 504,
-                "NOM": "Hellas Verona",
+                "ID": 1581,
+                "NOM": "Carrarese",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 522,
-                "NOM": "Palermo",
+                "ID": 801,
+                "NOM": "Pisa",
                 "VAINQUEUR": null
             }
         },
@@ -50,6 +50,72 @@
             "MI-TEMPS": {
                 "LOCAUX": 0,
                 "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601649,
+            "ARBITRE": "Giovanni Ayroldi",
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 2767,
+            "NOM": "Stadio Romeo Menti",
+            "VILLE": "Vicenza"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1584,
+                "NOM": "Vicenza Virtus",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1693,
+                "NOM": "Mantova",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 4
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

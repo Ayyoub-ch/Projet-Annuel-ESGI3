@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1647627,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1832,
+            "NOM": "Stadio Comunale Alfredo Viviani",
+            "VILLE": "Potenza"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
+        },
+        "LIGUE": {
+            "ID": 891,
+            "NOM": "Coppa Italia Serie C",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1710,
+                "NOM": "Potenza",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 9564,
+                "NOM": "Savoia",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1647763,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 884,
+            "NOM": "Stadio Sandro Cabassi",
+            "VILLE": "Carpi"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 891,
+            "NOM": "Coppa Italia Serie C",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 17825,
+                "NOM": "Athletic Carpi",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 510,
+                "NOM": "Cittadella",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

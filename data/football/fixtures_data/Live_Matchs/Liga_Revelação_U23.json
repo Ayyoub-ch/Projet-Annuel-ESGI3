@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1598763,
+            "ID": 1598765,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
+            "DATE": "2026-12-08",
             "HEURE": "14:00:00",
-            "HORODATAGE": 29944200
+            "HORODATAGE": 29945640
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -18,9 +18,9 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 14,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
         },
         "LIGUE": {
             "ID": 701,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 15469,
-                "NOM": "Sporting Braga U23",
-                "VAINQUEUR": null
+                "ID": 15464,
+                "NOM": "Famalicão U23",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 21718,
-                "NOM": "Academico Viseu U23",
-                "VAINQUEUR": null
+                "ID": 17475,
+                "NOM": "Vizela U23",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 0
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
