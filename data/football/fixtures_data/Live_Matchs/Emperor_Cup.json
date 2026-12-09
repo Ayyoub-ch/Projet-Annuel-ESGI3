@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1646414,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "10:00:00",
+            "HORODATAGE": 29946840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946840,
+            "DEUXIEME PERIODE": 29946900
+        },
+        "STADE": {
+            "ID": 984,
+            "NOM": "Noevir Stadium Kobe",
+            "VILLE": "Kobe"
+        },
+        "STATUT": {
+            "RESULTAT": "Penalty in progress",
+            "TEMPS ECOULE": null,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 102,
+            "NOM": "Emperor Cup",
+            "PAYS": "Japan",
+            "SAISON": 2026,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 289,
+                "NOM": "Vissel Kobe",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 283,
+                "NOM": "Shimizu S-pulse",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1646415,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "10:00:00",
+            "HORODATAGE": 29946840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946840,
+            "DEUXIEME PERIODE": 29946900
+        },
+        "STADE": {
+            "ID": 11579,
+            "NOM": "NHK Spring Mitsuzawa Football Stadium",
+            "VILLE": "Yokohama"
+        },
+        "STATUT": {
+            "RESULTAT": "Penalty in progress",
+            "TEMPS ECOULE": null,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 102,
+            "NOM": "Emperor Cup",
+            "PAYS": "Japan",
+            "SAISON": 2026,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 307,
+                "NOM": "Yokohama FC",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 292,
+                "NOM": "FC Tokyo",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "EXTRA": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "PENALTY": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            }
+        }
+    }
+]

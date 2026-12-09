@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1598765,
+            "ID": 1598764,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29945640
+            "DATE": "2026-12-09",
+            "HEURE": "11:00:00",
+            "HORODATAGE": 29946900
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29946900,
+            "DEUXIEME PERIODE": 29946960
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 1274,
+            "NOM": "Estádio António Coimbra da Mota",
+            "VILLE": "Cascais"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 3
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 79,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 701,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 15464,
-                "NOM": "Famalicão U23",
-                "VAINQUEUR": false
+                "ID": 15463,
+                "NOM": "Estoril U23",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 17475,
-                "NOM": "Vizela U23",
-                "VAINQUEUR": true
+                "ID": 19824,
+                "NOM": "Estrela U23",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 3,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

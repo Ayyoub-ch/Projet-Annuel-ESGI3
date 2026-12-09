@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1551165,
-            "ARBITRE": "Vasil Minev",
+            "ID": 1558579,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:45:00",
-            "HORODATAGE": 29942865
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 3512,
-            "NOM": "Stadion Spartak",
-            "VILLE": "Varna"
+            "ID": 18680,
+            "NOM": "Stadion Pod Malim Brdom",
+            "VILLE": "Petrovac"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 38,
+            "TEMPS ECOULE": 44,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 172,
+            "ID": 355,
             "NOM": "First League",
-            "PAYS": "Bulgaria",
+            "PAYS": "Montenegro",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 19",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4660,
-                "NOM": "Spartak Varna",
-                "VAINQUEUR": false
+                "ID": 3741,
+                "NOM": "Petrovac",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 634,
-                "NOM": "Botev Plovdiv",
-                "VAINQUEUR": true
+                "ID": 3744,
+                "NOM": "Bokelj",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

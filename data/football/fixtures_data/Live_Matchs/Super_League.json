@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1555438,
-            "ARBITRE": "Luca Cibelli",
+            "ID": 1654454,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 11917,
-            "NOM": "Stade de la Tuiliere",
-            "VILLE": "Lausanne"
+            "ID": null,
+            "NOM": "Nairobi City Stadium",
+            "VILLE": "Nairobi"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 37,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 207,
+            "ID": 277,
             "NOM": "Super League",
-            "PAYS": "Switzerland",
+            "PAYS": "Kenya",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 4",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1014,
-                "NOM": "Lausanne",
+                "ID": 2468,
+                "NOM": "Kariobangi Sharks",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 630,
-                "NOM": "FC Sion",
+                "ID": 28565,
+                "NOM": "BB FC",
                 "VAINQUEUR": false
             }
         },
@@ -67,55 +67,55 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1555439,
+            "ID": 1654455,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1543,
-            "NOM": "Kybunpark",
-            "VILLE": "St.Gallen"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 43,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 207,
+            "ID": 277,
             "NOM": "Super League",
-            "PAYS": "Switzerland",
+            "PAYS": "Kenya",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 4",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1011,
-                "NOM": "FC ST. Gallen",
-                "VAINQUEUR": true
+                "ID": 28564,
+                "NOM": "Kiminini Combined",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 1013,
-                "NOM": "Grasshoppers",
-                "VAINQUEUR": false
+                "ID": 23407,
+                "NOM": "MOFA",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 3,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 3,
-                "VISITEURS": 0
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

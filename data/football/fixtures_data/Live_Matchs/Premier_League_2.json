@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1651442,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:30:00",
+            "HORODATAGE": 29946930
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946930,
+            "DEUXIEME PERIODE": 29946990
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 54,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1254,
+            "NOM": "Premier League 2",
+            "PAYS": "Singapore",
+            "SAISON": 2026,
+            "TOUR": "Regular season",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28726,
+                "NOM": "Hougang II",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 28730,
+                "NOM": "Young Lions II",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

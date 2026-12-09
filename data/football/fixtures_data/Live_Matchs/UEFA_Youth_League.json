@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637399,
-            "ARBITRE": "I. Christodoulou",
+            "ID": 1637407,
+            "ARBITRE": "D. Stary",
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29945640
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,13 +14,13 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Aston Villa FC Training Ground",
-            "VILLE": null
+            "NOM": "Ciudad Deportiva Luis de Sol",
+            "VILLE": "Sevilla"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 2
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 42,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 14,
@@ -32,23 +32,89 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 24970,
-                "NOM": "Aston Villa U19",
+                "ID": 25195,
+                "NOM": "Real Betis U19",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 7921,
-                "NOM": "PSG U19",
+                "ID": 17728,
+                "NOM": "Como U19",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 2,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 2,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1637409,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "12:30:00",
+            "HORODATAGE": 29946990
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "voestalpine Stadion",
+            "VILLE": "Pasching"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 13,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 14,
+            "NOM": "UEFA Youth League",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "League Phase - 6",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28370,
+                "NOM": "LASK U19",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28245,
+                "NOM": "Fenerbahce U19",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -67,12 +133,12 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637402,
-            "ARBITRE": "A. Talic",
+            "ID": 1637413,
+            "ARBITRE": "A. Pesu",
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29945640
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -80,13 +146,13 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Leigh Sports Village",
-            "VILLE": "Leigh"
+            "NOM": "Stadion Rapid Ruzinov",
+            "VILLE": "Bratislava"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 4
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 43,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 14,
@@ -98,23 +164,89 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 7960,
-                "NOM": "Manchester United U19",
-                "VAINQUEUR": true
+                "ID": 7934,
+                "NOM": "Slovan Bratislava U19",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 7924,
-                "NOM": "RB Leipzig U19",
-                "VAINQUEUR": false
+                "ID": 7929,
+                "NOM": "Shakhtar Donetsk U19",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 2,
-            "VISITEURS": 0
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1649075,
+            "ARBITRE": "K. Ratnieks",
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadion Rajko Mit",
+            "VILLE": "Belgrade"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 40,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 14,
+            "NOM": "UEFA Youth League",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 23030,
+                "NOM": "Crvena Zvezda U18",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 7928,
+                "NOM": "Salzburg U19",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

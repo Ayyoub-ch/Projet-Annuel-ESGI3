@@ -1,0 +1,200 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1639360,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "12:00:00",
+            "HORODATAGE": 29946960
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Dragon Solar Park",
+            "VILLE": "Ratchaburi"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 43,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1129,
+            "NOM": "ASEAN Club Championship",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Group Stage",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2776,
+                "NOM": "Ratchaburi",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 21576,
+                "NOM": "Manila Digger",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1551237,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:30:00",
+            "HORODATAGE": 29946930
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946930,
+            "DEUXIEME PERIODE": 29946990
+        },
+        "STADE": {
+            "ID": 18520,
+            "NOM": "Sarawak State Stadium",
+            "VILLE": "Sarawak"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 55,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1129,
+            "NOM": "ASEAN Club Championship",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Group Stage",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 10108,
+                "NOM": "Kuching FA",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2442,
+                "NOM": "Pusamania Borneo",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1554066,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:30:00",
+            "HORODATAGE": 29946930
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946930,
+            "DEUXIEME PERIODE": 29946990
+        },
+        "STADE": {
+            "ID": 20752,
+            "NOM": "Our Tampines Hub",
+            "VILLE": "Singapore City"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 56,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1129,
+            "NOM": "ASEAN Club Championship",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Group Stage",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4206,
+                "NOM": "Tampines Rovers",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 3672,
+                "NOM": "Ho Chi Minh",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
