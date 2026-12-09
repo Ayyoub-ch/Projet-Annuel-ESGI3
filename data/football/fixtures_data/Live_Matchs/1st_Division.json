@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1628405,
+            "ID": 1628404,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-07",
+            "HEURE": "12:30:00",
+            "HORODATAGE": 29944110
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": 29944110,
+            "DEUXIEME PERIODE": 29944170
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stadiumi Flamurtari",
+            "NOM": null,
             "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 58,
+            "TEMPS ECOULE": 88,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3317,
-                "NOM": "Flamurtari",
-                "VAINQUEUR": true
+                "ID": 3323,
+                "NOM": "Besëlidhja Lezhë",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3319,
-                "NOM": "Kastrioti Krujë",
-                "VAINQUEUR": false
+                "ID": 3325,
+                "NOM": "Bylis",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 3,
+            "LOCAUX": 0,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

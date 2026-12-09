@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654347,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29945640
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 692,
+            "NOM": "Erosi Manjgaladze Stadium",
+            "VILLE": "Samtredia"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 327,
+            "NOM": "Erovnuli Liga",
+            "PAYS": "Georgia",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 581,
+                "NOM": "Samtredia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 14864,
+                "NOM": "Spaeri",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

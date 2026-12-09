@@ -1,110 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1602212,
+            "ID": 1642090,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-09",
+            "HEURE": "12:15:00",
+            "HORODATAGE": 29946975
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 5735,
-            "NOM": "Len Clay Stadium",
-            "VILLE": "Obuasi"
+            "ID": null,
+            "NOM": "Sour Stadium",
+            "VILLE": "Tyre"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 64,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 28,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 570,
+            "ID": 390,
             "NOM": "Premier League",
-            "PAYS": "Ghana",
+            "PAYS": "Lebanon",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 10",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 8056,
-                "NOM": "Ashanti Gold",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 12244,
-                "NOM": "Berekum Chelsea",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1602214,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": 8595,
-            "NOM": "Kpandu stadium",
-            "VILLE": "Kpandu"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 61,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 570,
-            "NOM": "Premier League",
-            "PAYS": "Ghana",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 13882,
-                "NOM": "Heart of Lions",
+                "ID": 4577,
+                "NOM": "Tadamon Sour",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 22782,
-                "NOM": "Vision",
+                "ID": 11879,
+                "NOM": "Al Hikma",
                 "VAINQUEUR": null
             }
         },
@@ -133,54 +67,54 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1602215,
+            "ID": 1642091,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-09",
+            "HEURE": "12:15:00",
+            "HORODATAGE": 29946975
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 20198,
-            "NOM": "TNA Park",
-            "VILLE": "Tarkwa"
+            "ID": null,
+            "NOM": "Tripoli Municipal Stadium",
+            "VILLE": "Tripoli"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 65,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 27,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 570,
+            "ID": 390,
             "NOM": "Premier League",
-            "PAYS": "Ghana",
+            "PAYS": "Lebanon",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 10",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 12255,
-                "NOM": "Medeama",
+                "ID": 4578,
+                "NOM": "Tripoli SC",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 12251,
-                "NOM": "Karela",
+                "ID": 26399,
+                "NOM": "Jwaaya FC",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 2
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {
@@ -199,55 +133,121 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1641371,
-            "ARBITRE": null,
+            "ID": 1565515,
+            "ARBITRE": "Oleksandr Afanasev",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-09",
+            "HEURE": "11:00:00",
+            "HORODATAGE": 29946900
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 20120,
+            "NOM": "Kolos Stadium",
+            "VILLE": "Kovalivka"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 64,
+            "TEMPS ECOULE": 84,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 363,
+            "ID": 333,
             "NOM": "Premier League",
-            "PAYS": "Ethiopia",
+            "PAYS": "Ukraine",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 8",
+            "TOUR": "Regular Season - 11",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 26881,
-                "NOM": "Negelle Arsi",
-                "VAINQUEUR": null
+                "ID": 3627,
+                "NOM": "Kolos Kovalivka",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 4111,
-                "NOM": "Awassa Kenema",
-                "VAINQUEUR": null
+                "ID": 6496,
+                "NOM": "Polessya",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 1
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 1
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1565523,
+            "ARBITRE": "Oleksiy Derevinskiy",
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:00:00",
+            "HORODATAGE": 29946900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 11948,
+            "NOM": "Tsentralnyi Stadion",
+            "VILLE": "Zhytomyr"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 59
+        },
+        "LIGUE": {
+            "ID": 333,
+            "NOM": "Premier League",
+            "PAYS": "Ukraine",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3628,
+                "NOM": "FC Kharkiv",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 3617,
+                "NOM": "Karpaty",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

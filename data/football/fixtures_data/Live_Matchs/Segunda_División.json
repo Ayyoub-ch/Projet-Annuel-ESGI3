@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651535,
+            "ID": 1651634,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-06",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29943240
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,97 +14,31 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Villa Deportiva USMP",
-            "VILLE": "Lima"
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 22,
+            "TEMPS ECOULE": 21,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 282,
+            "ID": 300,
             "NOM": "Segunda División",
-            "PAYS": "Peru",
+            "PAYS": "Venezuela",
             "SAISON": 2026,
             "TOUR": "Final",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2549,
-                "NOM": "U. San Martin",
+                "ID": 10091,
+                "NOM": "Fundación Lara Deportiva",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 22469,
-                "NOM": "Deportiva Agropecuaria",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1570049,
-            "ARBITRE": "Rafael Sanchez Lopez",
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:15:00",
-            "HORODATAGE": 29942835
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 3968,
-            "NOM": "Estadio Municipal Castalia",
-            "VILLE": "Castellon"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 51,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 141,
-            "NOM": "Segunda División",
-            "PAYS": "Spain",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5254,
-                "NOM": "Castellón",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 723,
-                "NOM": "Almeria",
+                "ID": 2812,
+                "NOM": "Deportivo Lara",
                 "VAINQUEUR": null
             }
         },

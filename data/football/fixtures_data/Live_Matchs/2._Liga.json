@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1567975,
+            "ARBITRE": "Emil Ristoskov, Austria",
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "13:30:00",
+            "HORODATAGE": 29945610
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29945610,
+            "DEUXIEME PERIODE": 29945670
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "FAC-Platz",
+            "VILLE": "Vienna"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 68,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 219,
+            "NOM": "2. Liga",
+            "PAYS": "Austria",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1395,
+                "NOM": "Floridsdorfer AC",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 8332,
+                "NOM": "Voitsberg",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

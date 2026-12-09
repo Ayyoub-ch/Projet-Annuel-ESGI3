@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653456,
+            "ARBITRE": "Fernando Hernandez Gomez",
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "02:07:00",
+            "HORODATAGE": 29943487
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1076,
+            "NOM": "Estadio Akron",
+            "VILLE": "Guadalajara"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 65,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 262,
+            "NOM": "Liga MX",
+            "PAYS": "Mexico",
+            "SAISON": 2026,
+            "TOUR": "Apertura - Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2278,
+                "NOM": "Guadalajara Chivas",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2282,
+                "NOM": "Monterrey",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

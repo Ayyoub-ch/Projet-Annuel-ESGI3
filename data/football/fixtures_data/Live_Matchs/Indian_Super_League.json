@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1642212,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:30:00",
+            "HORODATAGE": 29946930
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946930,
+            "DEUXIEME PERIODE": 29946990
+        },
+        "STADE": {
+            "ID": 5199,
+            "NOM": "Kalinga Stadium",
+            "VILLE": "Bhubaneswar"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 53,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 323,
+            "NOM": "Indian Super League",
+            "PAYS": "India",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7177,
+                "NOM": "Odisha",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 3475,
+                "NOM": "Goa",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

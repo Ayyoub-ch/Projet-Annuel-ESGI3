@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1648206,
+            "ARBITRE": "P. Gryckiewicz",
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:00:00",
+            "HORODATAGE": 29946900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946900,
+            "DEUXIEME PERIODE": 29946960
+        },
+        "STADE": {
+            "ID": 5073,
+            "NOM": "Hala OSiR",
+            "VILLE": "Tarnobrzeg"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 82,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 108,
+            "NOM": "Cup",
+            "PAYS": "Poland",
+            "SAISON": 2026,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6955,
+                "NOM": "Siarka Tarnobrzeg",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 6957,
+                "NOM": "Stal Rzeszów",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

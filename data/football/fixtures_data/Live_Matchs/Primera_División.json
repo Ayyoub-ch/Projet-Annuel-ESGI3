@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1505586,
-            "ARBITRE": "Dione Rissios",
+            "ID": 1654321,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-08",
+            "HEURE": "23:00:00",
+            "HORODATAGE": 29946180
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 346,
-            "NOM": "Estadio Municipal Ester Roa Concepcion",
-            "VILLE": "Concepcion"
+            "ID": 1242,
+            "NOM": "Estadio Monumental U Marathon",
+            "VILLE": "Lima"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 63,
-            "EXTRAT": null
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 8
         },
         "LIGUE": {
-            "ID": 265,
+            "ID": 281,
             "NOM": "Primera División",
-            "PAYS": "Chile",
+            "PAYS": "Peru",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 30",
+            "TOUR": "Final",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2324,
-                "NOM": "Universidad de Concepcion",
+                "ID": 2540,
+                "NOM": "Universitario",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 2994,
-                "NOM": "U. Catolica",
+                "ID": 2553,
+                "NOM": "Alianza Lima",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 2
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

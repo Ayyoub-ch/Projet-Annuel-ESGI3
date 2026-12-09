@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1603053,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "13:40:00",
+            "HORODATAGE": 29944180
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 10516,
+            "NOM": "Prince Sultan bin Abdulaziz Sports City Stadium",
+            "VILLE": "Khamis Mushait"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 35,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 307,
+            "NOM": "Pro League",
+            "PAYS": "Saudi-Arabia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2951,
+                "NOM": "Abha",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 10509,
+                "NOM": "Al Kholood",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

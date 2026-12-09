@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1604085,
+            "ID": 1604089,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:20:00",
-            "HORODATAGE": 29942840
+            "DATE": "2026-12-08",
+            "HEURE": "14:50:00",
+            "HORODATAGE": 29945690
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1364,
-            "NOM": "King Abdullah Sports City",
-            "VILLE": "Jeddah"
+            "ID": null,
+            "NOM": "King Abdullah Sports City Stadium",
+            "VILLE": "Buraidah"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 25,
+            "TEMPS ECOULE": 5,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2947,
-                "NOM": "Jeddah Club",
-                "VAINQUEUR": null
+                "ID": 2992,
+                "NOM": "Al Najma",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 2977,
-                "NOM": "Al Okhdood",
-                "VAINQUEUR": null
+                "ID": 2950,
+                "NOM": "Al-Adalah",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

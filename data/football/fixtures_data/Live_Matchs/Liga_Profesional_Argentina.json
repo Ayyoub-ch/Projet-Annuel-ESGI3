@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653410,
+            "ARBITRE": "Hernan Mastrangelo",
+            "ZONE": "UTC",
+            "DATE": "2026-12-06",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29943240
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19570,
+            "NOM": "El Monumental",
+            "VILLE": "Buenos Aires"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 20,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 128,
+            "NOM": "Liga Profesional Argentina",
+            "PAYS": "Argentina",
+            "SAISON": 2026,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 435,
+                "NOM": "River Plate",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 453,
+                "NOM": "Independiente",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

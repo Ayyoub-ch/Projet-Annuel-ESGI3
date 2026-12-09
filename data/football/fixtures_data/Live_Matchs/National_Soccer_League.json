@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1632565,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-08",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29945580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29945580,
+            "DEUXIEME PERIODE": 29945640
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 6
+        },
+        "LIGUE": {
+            "ID": 405,
+            "NOM": "National Soccer League",
+            "PAYS": "Rwanda",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 12",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5317,
+                "NOM": "Kiyovu Sports",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 5311,
+                "NOM": "Amagaju",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

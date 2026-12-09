@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654255,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29944200
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Aspire Zone - Pitch 7",
+            "VILLE": "Doha"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 14,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 587,
+            "NOM": "World Cup - U17",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 12510,
+                "NOM": "Italy U17",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 12502,
+                "NOM": "Brazil U17",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654351,
+            "ARBITRE": "Mathias De Armas",
+            "ZONE": "UTC",
+            "DATE": "2026-12-07",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29944140
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Aspire Zone - Pitch 5",
+            "VILLE": "Doha"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 57,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 587,
+            "NOM": "World Cup - U17",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 12511,
+                "NOM": "Japan U17",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 12507,
+                "NOM": "France U17",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

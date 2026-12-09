@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650659,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "12:30:00",
+            "HORODATAGE": 29946990
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Tseung Kwan O Sports Ground",
+            "VILLE": "Hongkong"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 10,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1252,
+            "NOM": "Premier League U22",
+            "PAYS": "Hong-Kong",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 8",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28697,
+                "NOM": "Eastern AA U22",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28707,
+                "NOM": "Tai Po U22",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1598764,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-09",
+            "HEURE": "11:00:00",
+            "HORODATAGE": 29946900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29946900,
+            "DEUXIEME PERIODE": 29946960
+        },
+        "STADE": {
+            "ID": 1274,
+            "NOM": "Estádio António Coimbra da Mota",
+            "VILLE": "Cascais"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 79,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 701,
+            "NOM": "Liga Revelação U23",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15463,
+                "NOM": "Estoril U23",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 19824,
+                "NOM": "Estrela U23",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
