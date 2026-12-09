@@ -521,14 +521,19 @@ pays_leagues = {
 
 
 
-st.title("SportSphere")
+current_dir = os.path.dirname(os.path.abspath(__file__))
+logo_path = os.path.join(current_dir, "assets", "sportsphere_logo.png")
+
+logo_col, title_col = st.columns([1, 8], vertical_alignment="center")
+with logo_col:
+    st.image(logo_path, width=72)
+with title_col:
+    st.title("SportSphere")
 
 # ========================================
 # Css
 # ========================================
 
-# Récupère dynamiquement le dossier exact où se trouve main.py (le dossier "app")
-current_dir = os.path.dirname(os.path.abspath(__file__))
 css_path = os.path.join(current_dir, "style.css")
 
 # Charge le CSS proprement
