@@ -1,50 +1,50 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1654321,
-            "ARBITRE": null,
+            "ID": 1653509,
+            "ARBITRE": "David Gomez",
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "23:00:00",
-            "HORODATAGE": 29946180
+            "DATE": "2026-12-10",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 29947800
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1242,
-            "NOM": "Estadio Monumental U Marathon",
-            "VILLE": "Lima"
+            "ID": 393,
+            "NOM": "Estadio Alejandro Morera Soto",
+            "VILLE": "Alajuela"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
-            "EXTRAT": 8
+            "TEMPS ECOULE": 83,
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 281,
+            "ID": 162,
             "NOM": "Primera División",
-            "PAYS": "Peru",
+            "PAYS": "Costa-Rica",
             "SAISON": 2026,
-            "TOUR": "Final",
+            "TOUR": "Apertura - Semi-finals",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2540,
-                "NOM": "Universitario",
-                "VAINQUEUR": false
+                "ID": 822,
+                "NOM": "LD Alajuelense",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 2553,
-                "NOM": "Alianza Lima",
-                "VAINQUEUR": true
+                "ID": 816,
+                "NOM": "Deportivo Saprissa",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650224,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-10",
+            "HEURE": "02:07:00",
+            "HORODATAGE": 29947807
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1076,
+            "NOM": "Estadio Akron",
+            "VILLE": "Guadalajara"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 74,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 673,
+            "NOM": "Liga MX Femenil",
+            "PAYS": "Mexico",
+            "SAISON": 2026,
+            "TOUR": "Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 14876,
+                "NOM": "Guadalajara W",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 14879,
+                "NOM": "Monterrey W",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
