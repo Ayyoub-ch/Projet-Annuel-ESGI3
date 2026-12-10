@@ -1,0 +1,121 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1844463,
+        "NOM": "Upper_Bracket_Final__CGN_vs_Enisorail",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "18:07:20",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "19:30:09",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 53949,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2925,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "18:07:20",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "18:56:05",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130398,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 53950,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1243,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "19:09:26",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "19:30:09",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130398,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 130398,
+            "NOM": "CGN Esports",
+            "LOCALISATION": "DE",
+            "ACRONYME": "CGN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+        },
+        {
+            "ID": 139521,
+            "NOM": "Enisorail",
+            "LOCALISATION": "DE",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:41:32"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 130398
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139521
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22552,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": "1500 Euro",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "17:41:33",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5583,
+        "NOM": "Spike Series",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32"
+    },
+    "SERIE": {
+        "ID": 11183,
+        "NOM": "Convergence EMEA - DACH 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-10-19",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32"
+    }
+}

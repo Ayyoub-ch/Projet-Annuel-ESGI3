@@ -1,0 +1,449 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22550,
+        "NOM": "Group_A",
+        "JEU VIDEO": "Valorant",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-05",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:04:47",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Semifinal 1: SGE vs MDR",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "16:00:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:37:15",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-emea-kickoff-europe-qualifier-2027-group-a",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.youtube.com/watch?v=G0dJ9Kn5Xhw"
+            }
+        },
+        {
+            "NOM": "Semifinal 2: MIR vs CGN",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-03",
+            "HEURE PRÉVUE": "19:15:00",
+            "DATE DE DEBUT": "2026-12-03",
+            "HEURE DE DEBUT": "2026-12-03",
+            "DATE DE FIN": "2026-12-03",
+            "HEURE DE FIN": "2026-12-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-03",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:21:29",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-emea-kickoff-europe-qualifier-2027-group-a",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "de",
+                "LIEN BRUTE": "https://www.twitch.tv/attix"
+            }
+        },
+        {
+            "NOM": "Grand final: MDR vs CGN",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-05",
+            "HEURE PRÉVUE": "16:00:00",
+            "DATE DE DEBUT": "2026-12-05",
+            "HEURE DE DEBUT": "2026-12-05",
+            "DATE DE FIN": "2026-12-05",
+            "HEURE DE FIN": "2026-12-05",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:28:39",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-emea-kickoff-europe-qualifier-2027-group-a",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "es",
+                "LIEN BRUTE": "https://kick.com/eljuankiki15"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 130398,
+            "NOM": "CGN Esports",
+            "LOCALISATION": "DE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:08:37",
+            "ACRONYME": "CGN"
+        },
+        {
+            "ID": 130451,
+            "NOM": "Mandatory",
+            "LOCALISATION": "FR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:01:34",
+            "ACRONYME": "MDR"
+        },
+        {
+            "ID": 134406,
+            "NOM": "Eintracht Frankfurt",
+            "LOCALISATION": "DE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:08:38",
+            "ACRONYME": "SGE"
+        },
+        {
+            "ID": 136677,
+            "NOM": "MIR",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:55:01",
+            "ACRONYME": "MIR"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 130398,
+                "NOM": "CGN Esports",
+                "LOCALISATION": "DE",
+                "ACRONYME": "CGN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 35111,
+                    "PSEUDO": "Wolfen",
+                    "ROLE": null,
+                    "PRENOM": "Berkant",
+                    "NOM": "Joshkun",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-02-09",
+                    "NATIONALITE": "BG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 48952,
+                    "PSEUDO": "Vince",
+                    "ROLE": null,
+                    "PRENOM": "Vincent",
+                    "NOM": "Kranz",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-02",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 50992,
+                    "PSEUDO": "Serial",
+                    "ROLE": null,
+                    "PRENOM": "Maikls",
+                    "NOM": "Zdanovs",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-23",
+                    "NATIONALITE": "LV",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:36"
+                },
+                {
+                    "ID": 51016,
+                    "PSEUDO": "Samed",
+                    "ROLE": null,
+                    "PRENOM": "Samed",
+                    "NOM": "Topbas",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-05-21",
+                    "NATIONALITE": "AT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:36"
+                },
+                {
+                    "ID": 54041,
+                    "PSEUDO": "shinnok",
+                    "ROLE": null,
+                    "PRENOM": "Viktor Zsombor",
+                    "NOM": "Maglóczki",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-10-09",
+                    "NATIONALITE": "HU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 130451,
+                "NOM": "Mandatory",
+                "LOCALISATION": "FR",
+                "ACRONYME": "MDR",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                "HEURE DE LA DERNIERE MODIFICATION": "23:01:34"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 33233,
+                    "PSEUDO": "starxo",
+                    "ROLE": null,
+                    "PRENOM": "Patryk",
+                    "NOM": "Kopczyński",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-28",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+                },
+                {
+                    "ID": 38117,
+                    "PSEUDO": "MiniBoo",
+                    "ROLE": null,
+                    "PRENOM": "Dominykas",
+                    "NOM": "Lukaševičius",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-07-11",
+                    "NATIONALITE": "LT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:54:59"
+                },
+                {
+                    "ID": 40102,
+                    "PSEUDO": "Kicks",
+                    "ROLE": null,
+                    "PRENOM": "Kimmie",
+                    "NOM": "Laasner",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-09-18",
+                    "NATIONALITE": "EE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:01:34"
+                },
+                {
+                    "ID": 44224,
+                    "PSEUDO": "Veqaj",
+                    "ROLE": null,
+                    "PRENOM": "Sylvain",
+                    "NOM": "Pattyn",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-18",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+                },
+                {
+                    "ID": 45782,
+                    "PSEUDO": "runneR",
+                    "ROLE": null,
+                    "PRENOM": "Emil",
+                    "NOM": "Trajkovski",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-08",
+                    "NATIONALITE": "MK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:54:59"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 134406,
+                "NOM": "Eintracht Frankfurt",
+                "LOCALISATION": "DE",
+                "ACRONYME": "SGE",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                "HEURE DE LA DERNIERE MODIFICATION": "22:08:38"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 33988,
+                    "PSEUDO": "musashi",
+                    "ROLE": null,
+                    "PRENOM": "Alessio",
+                    "NOM": "Xhaferi",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-04-02",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 36026,
+                    "PSEUDO": "Fizzy",
+                    "ROLE": null,
+                    "PRENOM": "David",
+                    "NOM": "Figueiredo",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-09-29",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 37869,
+                    "PSEUDO": "bipo",
+                    "ROLE": null,
+                    "PRENOM": "Taranvir",
+                    "NOM": "Singh",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-08-07",
+                    "NATIONALITE": "IT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 43173,
+                    "PSEUDO": "azury",
+                    "ROLE": null,
+                    "PRENOM": "Luca ",
+                    "NOM": "Sammer",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-07-23",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:37"
+                },
+                {
+                    "ID": 63819,
+                    "PSEUDO": "foe",
+                    "ROLE": null,
+                    "PRENOM": "Valerii",
+                    "NOM": "Pohorielov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:08:38"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 136677,
+                "NOM": "MIR",
+                "LOCALISATION": "RU",
+                "ACRONYME": "MIR",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:55:01"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 32849,
+                    "PSEUDO": "1ndra",
+                    "ROLE": null,
+                    "PRENOM": "Daniil",
+                    "NOM": "Sergeev",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+                },
+                {
+                    "ID": 63171,
+                    "PSEUDO": "Bishepss",
+                    "ROLE": null,
+                    "PRENOM": "Roman",
+                    "NOM": "Manakhov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-06-30",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+                },
+                {
+                    "ID": 63172,
+                    "PSEUDO": "kospa1n",
+                    "ROLE": null,
+                    "PRENOM": "Karim",
+                    "NOM": "Suleymanov",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": "2009-08-06",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:01"
+                },
+                {
+                    "ID": 63173,
+                    "PSEUDO": "reblyik",
+                    "ROLE": null,
+                    "PRENOM": "Danylo",
+                    "NOM": "Reblian",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-02-08",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:00"
+                },
+                {
+                    "ID": 65282,
+                    "PSEUDO": "innersavage",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-11-29",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:55:01"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "VCT",
+        "DATE DE LA DERNIERE MODIFICATION": "2023-02-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "NOM": "EMEA Kickoff: Europe - Qualifier 2027",
+        "ANNEE": 2027,
+        "SAISON": null,
+        "DATE DE LA DERNIERE MODIFICATION": "2026-11-23",
+        "HEURE DE LA DERNIERE MODIFICATION": "16:51:11",
+        "ID DU VAINQUEUR": null
+    }
+}

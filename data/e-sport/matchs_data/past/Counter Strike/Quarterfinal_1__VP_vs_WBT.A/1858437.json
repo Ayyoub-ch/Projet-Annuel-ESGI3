@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1858437,
+        "NOM": "Quarterfinal_1__VP_vs_WBT.A",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "18:08:19",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "20:12:48",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242043,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3267,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "18:08:20",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "19:02:47",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138976,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242044,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3386,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "19:16:22",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "20:12:49",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138976,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 3288,
+            "NOM": "Virtus.pro",
+            "LOCALISATION": "RU",
+            "ACRONYME": "VP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:26:04"
+        },
+        {
+            "ID": 138976,
+            "NOM": "WBT Academy",
+            "LOCALISATION": "UA",
+            "ACRONYME": "WBT.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:59:48"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 3288
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138976
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22587,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "7,000 United States Dollar",
+        "VAINQUEUR": 137739,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "20:14:53",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11265,
+        "NOM": "Europe Cup #14 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45"
+    }
+}

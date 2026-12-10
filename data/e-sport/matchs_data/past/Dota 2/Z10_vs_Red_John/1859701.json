@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1859701,
+        "NOM": "Z10_vs_Red_John",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "19:09:29",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "21:10:17",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:02:13",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742507,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2646,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "19:09:32",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "20:07:10",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742508,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1663,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "20:31:00",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "21:10:18",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135854,
+            "NOM": "Zero Tenacity",
+            "LOCALISATION": "RS",
+            "ACRONYME": "Z10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:17:59"
+        },
+        {
+            "ID": 139600,
+            "NOM": "Red John",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:38:03"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135854
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139600
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22591,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "07:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "12:52:07",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5544,
+        "NOM": "EPL Masters",
+        "DATE DE MODIFICATION": "2026-07-16",
+        "HEURE DE MODIFICATION": "14:21:14"
+    },
+    "SERIE": {
+        "ID": 11267,
+        "NOM": "Play-In season 4 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "07:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:02:13"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1855703,
+        "NOM": "Upper_Bracket_Round_2_Match_3__GENG_vs_TV",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "20:01:20",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "20:32:27",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39453,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 488,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "20:01:20",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "20:09:29",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39454,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 529,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "20:11:19",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "20:20:09",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39455,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 565,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "20:23:02",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "20:32:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133385,
+            "NOM": "Gen.G Mobil1 Racing",
+            "LOCALISATION": "US",
+            "ACRONYME": "GENG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:05"
+        },
+        {
+            "ID": 138673,
+            "NOM": "Team Vision",
+            "LOCALISATION": "SA",
+            "ACRONYME": "TV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:02:40"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 133385
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 138673
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "14:29:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53"
+    }
+}

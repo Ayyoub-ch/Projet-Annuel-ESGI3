@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1855701,
+        "NOM": "Upper_Bracket_Round_2_Match_1__FLCN_vs_KCP",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "19:20:50",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "19:41:51",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39443,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 306,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "19:20:50",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "19:25:56",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131231,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39444,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 345,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "19:28:23",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "19:34:08",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131231,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39445,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 354,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "19:35:57",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "19:41:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131231,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 131231,
+            "NOM": "Team Falcons",
+            "LOCALISATION": "SA",
+            "ACRONYME": "FLCN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:03"
+        },
+        {
+            "ID": 127798,
+            "NOM": "Pioneers",
+            "LOCALISATION": "US",
+            "ACRONYME": "KCP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:30:22"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 131231
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 127798
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "14:29:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53"
+    }
+}

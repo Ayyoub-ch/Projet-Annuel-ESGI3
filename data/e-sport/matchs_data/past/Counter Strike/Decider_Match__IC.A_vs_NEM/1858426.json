@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1858426,
+        "NOM": "Decider_Match__IC.A_vs_NEM",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "14:01:28",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "16:59:43",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242010,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2473,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "14:01:29",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "14:42:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137289,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242011,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3689,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "14:56:47",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "15:58:17",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138101,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242012,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2714,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "16:14:29",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "16:59:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137289,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138101,
+            "NOM": "Inner Circle Academy",
+            "LOCALISATION": "UA",
+            "ACRONYME": "IC.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:15:03"
+        },
+        {
+            "ID": 137289,
+            "NOM": "Team Nemesis",
+            "LOCALISATION": "",
+            "ACRONYME": "NEM",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:21:13"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138101
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137289
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22584,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 125785,
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "16:59:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "20:05:42",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11265,
+        "NOM": "Europe Cup #14 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45"
+    }
+}

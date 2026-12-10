@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1859175,
+        "NOM": "Quarterfinal_3__BORRA_vs_ULO",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "19:05:08",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "20:56:36",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "15:22:10",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242079,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2590,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "19:05:10",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "19:48:21",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139696,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242080,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3321,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "20:01:15",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "20:56:37",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139696,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138886,
+            "NOM": "BORRACHEIROS",
+            "LOCALISATION": "BR",
+            "ACRONYME": "BORRA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:18:14"
+        },
+        {
+            "ID": 139696,
+            "NOM": "ulotota",
+            "LOCALISATION": "BR",
+            "ACRONYME": "ULO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:18:14"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 138886
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139696
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22588,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "SA",
+        "TIER": "d",
+        "CASH PRIZE": "10000 Brazilian Real",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "01:00:00",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "07:18:14",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4554,
+        "NOM": "Gamers Club Liga Série A",
+        "DATE DE MODIFICATION": "2022-08-12",
+        "HEURE DE MODIFICATION": "14:23:59"
+    },
+    "SERIE": {
+        "ID": 11252,
+        "NOM": "December 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-30",
+        "HEURE DE DEBUT": "03:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "01:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "15:22:10"
+    }
+}

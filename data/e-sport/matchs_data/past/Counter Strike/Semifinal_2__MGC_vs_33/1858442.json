@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1858442,
+        "NOM": "Semifinal_2__MGC_vs_33",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "14:04:05",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "17:12:07",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242058,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2344,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "14:04:08",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "14:43:12",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139575,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242059,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3967,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "14:59:20",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "16:05:27",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137739,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242060,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3062,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "16:21:05",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "17:12:08",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137739,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137739,
+            "NOM": "magic",
+            "LOCALISATION": "RU",
+            "ACRONYME": "MGC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:26:07"
+        },
+        {
+            "ID": 139575,
+            "NOM": "33",
+            "LOCALISATION": "RU",
+            "ACRONYME": "33",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:59:47"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137739
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139575
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22587,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "7,000 United States Dollar",
+        "VAINQUEUR": 137739,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "20:14:53",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11265,
+        "NOM": "Europe Cup #14 season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-06",
+        "HEURE DE MODIFICATION": "18:36:45"
+    }
+}

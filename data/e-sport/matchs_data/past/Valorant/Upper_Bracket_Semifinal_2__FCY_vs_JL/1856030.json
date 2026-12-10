@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1856030,
+        "NOM": "Upper_Bracket_Semifinal_2__FCY_vs_JL",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "06:08:37",
+        "DATE DE FIN": "2026-12-09",
+        "HEURE DE FIN": "09:07:37",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "14:11:02",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54095,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3601,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "06:08:37",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "07:08:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138708,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54096,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3685,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "07:18:27",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "08:19:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130482,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54097,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2232,
+            "DATE DE DEBUT DE PARTIE": "2026-12-09",
+            "HEURE DE DEBUT DE PARTIE": "08:30:25",
+            "DATE DE FIN DE PARTIE": "2026-12-09",
+            "HEURE DE FIN DE PARTIE": "09:07:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130482,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 130482,
+            "NOM": "Fancy United",
+            "LOCALISATION": "VN",
+            "ACRONYME": "FCY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:24:38"
+        },
+        {
+            "ID": 138708,
+            "NOM": "Jade Lions",
+            "LOCALISATION": "PH",
+            "ACRONYME": "JL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:24:40"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 130482
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138708
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22580,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "11:09:35",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11263,
+        "NOM": "Pacific Kickoff: Southeast Asia - Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "14:11:02"
+    }
+}

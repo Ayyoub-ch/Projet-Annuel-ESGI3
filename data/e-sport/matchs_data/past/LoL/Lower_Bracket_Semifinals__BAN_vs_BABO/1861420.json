@@ -1,0 +1,166 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1861420,
+        "NOM": "Lower_Bracket_Semifinals__BAN_vs_BABO",
+        "JEU VIDEO": "LoL",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "16.23.1",
+            "current": false
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "17:08:07",
+        "DATE DE FIN": "2026-12-08",
+        "HEURE DE FIN": "21:14:28",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 285035,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1714,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "17:08:07",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "17:47:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139729,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285036,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1362,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "17:59:26",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "18:31:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285037,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1891,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "18:45:12",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "19:28:26",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139729,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285038,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1979,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "19:36:47",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "20:22:19",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285039,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1852,
+            "DATE DE DEBUT DE PARTIE": "2026-12-08",
+            "HEURE DE DEBUT DE PARTIE": "20:36:05",
+            "DATE DE FIN DE PARTIE": "2026-12-08",
+            "HEURE DE FIN DE PARTIE": "21:14:29",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139730,
+            "NOM": " The Bandits Prime",
+            "LOCALISATION": "DE",
+            "ACRONYME": "BAN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:59:06"
+        },
+        {
+            "ID": 139729,
+            "NOM": "Babos Gaming",
+            "LOCALISATION": "DE",
+            "ACRONYME": "BABO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:59:32"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139730
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139729
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22605,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-27",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "13:59:32",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5033,
+        "NOM": "Prime League 2nd Division",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02"
+    },
+    "SERIE": {
+        "ID": 11271,
+        "NOM": "Fall 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-27",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02"
+    }
+}

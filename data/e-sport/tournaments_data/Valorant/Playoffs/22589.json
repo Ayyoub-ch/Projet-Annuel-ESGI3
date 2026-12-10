@@ -1,0 +1,229 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22589,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Valorant",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "20:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+        "HEURE DE LA DERNIERE MODIFICATION": "07:48:43",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Grand final: 9z vs Leones",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-16",
+            "HEURE PRÉVUE": "20:00:00",
+            "DATE DE DEBUT": "2026-12-16",
+            "HEURE DE DEBUT": "2026-12-16",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "2026-12-16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:50:10",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-latam-final-2027-playoffs",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 128968,
+            "NOM": "9z Team",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:48:15",
+            "ACRONYME": "9z"
+        },
+        {
+            "ID": 139641,
+            "NOM": "Leones",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:48:14",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 128968,
+                "NOM": "9z Team",
+                "LOCALISATION": "AR",
+                "ACRONYME": "9z",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                "HEURE DE LA DERNIERE MODIFICATION": "07:48:15"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34426,
+                    "PSEUDO": "Tacolilla",
+                    "ROLE": null,
+                    "PRENOM": "Vicente",
+                    "NOM": "Ignacio Compagnon Quintar",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-10-03",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:15"
+                },
+                {
+                    "ID": 34427,
+                    "PSEUDO": "Melser",
+                    "ROLE": null,
+                    "PRENOM": "Marco",
+                    "NOM": "Eliot Machuca Amaro",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-05-12",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:14"
+                },
+                {
+                    "ID": 35428,
+                    "PSEUDO": "rubkkoide",
+                    "ROLE": null,
+                    "PRENOM": "Facundo",
+                    "NOM": "Chavez",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-07-14",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:15"
+                },
+                {
+                    "ID": 43909,
+                    "PSEUDO": "Siduzord",
+                    "ROLE": null,
+                    "PRENOM": "Renan ",
+                    "NOM": "Siduoski",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-07-29",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:15"
+                },
+                {
+                    "ID": 52945,
+                    "PSEUDO": "Dantedeu5",
+                    "ROLE": null,
+                    "PRENOM": "Jesús Federico",
+                    "NOM": "Larrosa",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-06-02",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:14"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139641,
+                "NOM": "Leones",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                "HEURE DE LA DERNIERE MODIFICATION": "07:48:14"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34532,
+                    "PSEUDO": "Virtyy",
+                    "ROLE": null,
+                    "PRENOM": "Leandro",
+                    "NOM": "Moreno",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-03",
+                    "NATIONALITE": "DO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:13"
+                },
+                {
+                    "ID": 38214,
+                    "PSEUDO": "Jow",
+                    "ROLE": null,
+                    "PRENOM": "Juan Camilo Preciado",
+                    "NOM": "Ordoñez",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-11-28",
+                    "NATIONALITE": "CO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:13"
+                },
+                {
+                    "ID": 42641,
+                    "PSEUDO": "Dragon",
+                    "ROLE": null,
+                    "PRENOM": "Jason",
+                    "NOM": "Carrillo",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:13"
+                },
+                {
+                    "ID": 53031,
+                    "PSEUDO": "Mephisto05",
+                    "ROLE": null,
+                    "PRENOM": "Dante Armenta",
+                    "NOM": "Garfias",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-20",
+                    "NATIONALITE": "MX",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:14"
+                },
+                {
+                    "ID": 64029,
+                    "PSEUDO": "Weegle",
+                    "ROLE": null,
+                    "PRENOM": "Brendan",
+                    "NOM": "Taylor",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-08-09",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:48:14"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "VCT",
+        "DATE DE LA DERNIERE MODIFICATION": "2023-02-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "NOM": "Americas Kickoff - LATAM Final 2027",
+        "ANNEE": 2027,
+        "SAISON": null,
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+        "HEURE DE LA DERNIERE MODIFICATION": "07:48:43",
+        "ID DU VAINQUEUR": null
+    }
+}

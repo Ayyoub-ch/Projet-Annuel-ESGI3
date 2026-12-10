@@ -1,0 +1,514 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22582,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Valorant",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:58:58",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Semifinal 1: LEV vs TE",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-10",
+            "HEURE PRÉVUE": "09:00:00",
+            "DATE DE DEBUT": "2026-12-10",
+            "HEURE DE DEBUT": "2026-12-10",
+            "DATE DE FIN": "2026-12-10",
+            "HEURE DE FIN": "2026-12-10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:54:07",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-valorant-radiant-international-invitational-2026-playoffs",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "zh",
+                "LIEN BRUTE": "https://www.youtube.com/@VALORANTEsportsCN/live"
+            }
+        },
+        {
+            "NOM": "Semifinal 2: AG vs VIT",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-11",
+            "HEURE PRÉVUE": "09:00:00",
+            "DATE DE DEBUT": "2026-12-11",
+            "HEURE DE DEBUT": "2026-12-11",
+            "DATE DE FIN": "2026-12-11",
+            "HEURE DE FIN": "2026-12-11",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:59:14",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-valorant-radiant-international-invitational-2026-playoffs",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "zh",
+                "LIEN BRUTE": "https://www.youtube.com/@VALORANTEsportsCN/live"
+            }
+        },
+        {
+            "NOM": "Grand Final: TBD vs TBD",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-12",
+            "HEURE PRÉVUE": "09:00:00",
+            "DATE DE DEBUT": "2026-12-12",
+            "HEURE DE DEBUT": "2026-12-12",
+            "DATE DE FIN": "2026-12-12",
+            "HEURE DE FIN": "2026-12-12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:27:45",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-valorant-radiant-international-invitational-2026-playoffs",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "zh",
+                "LIEN BRUTE": "https://www.huya.com/vctcn"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 128796,
+            "NOM": "Team Vitality",
+            "LOCALISATION": "FR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:58",
+            "ACRONYME": "VIT"
+        },
+        {
+            "ID": 128974,
+            "NOM": "All Gamers",
+            "LOCALISATION": "CN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:57",
+            "ACRONYME": "AG"
+        },
+        {
+            "ID": 128990,
+            "NOM": "Leviatán Esports",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:54",
+            "ACRONYME": "LEV"
+        },
+        {
+            "ID": 133380,
+            "NOM": "Trace Esports",
+            "LOCALISATION": "CN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:56",
+            "ACRONYME": "TE"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 128796,
+                "NOM": "Team Vitality",
+                "LOCALISATION": "FR",
+                "ACRONYME": "VIT",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 20481,
+                    "PSEUDO": "Jamppi",
+                    "ROLE": null,
+                    "PRENOM": "Elias",
+                    "NOM": "Olkkonen",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-07-22",
+                    "NATIONALITE": "FI",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+                },
+                {
+                    "ID": 32843,
+                    "PSEUDO": "Chronicle",
+                    "ROLE": null,
+                    "PRENOM": "Timofey",
+                    "NOM": "Khromov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-08-16",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:57"
+                },
+                {
+                    "ID": 36092,
+                    "PSEUDO": "jawgemo",
+                    "ROLE": null,
+                    "PRENOM": "Alexander",
+                    "NOM": "Mor",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-06-24",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+                },
+                {
+                    "ID": 39229,
+                    "PSEUDO": "Luminous",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+                },
+                {
+                    "ID": 48676,
+                    "PSEUDO": "PROFEK",
+                    "ROLE": null,
+                    "PRENOM": "Dawid",
+                    "NOM": "Święć",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-07-25",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+                },
+                {
+                    "ID": 53614,
+                    "PSEUDO": "Sayonara",
+                    "ROLE": null,
+                    "PRENOM": "Ștefan ",
+                    "NOM": "Mîtcu",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-03-04",
+                    "NATIONALITE": "MD",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:58"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128974,
+                "NOM": "All Gamers",
+                "LOCALISATION": "CN",
+                "ACRONYME": "AG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:58:57"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34309,
+                    "PSEUDO": "Spring",
+                    "ROLE": null,
+                    "PRENOM": "Chun-ting",
+                    "NOM": "Liu",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-15",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:57"
+                },
+                {
+                    "ID": 37229,
+                    "PSEUDO": "Jinggg",
+                    "ROLE": null,
+                    "PRENOM": "Jing Jie",
+                    "NOM": "Wang",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-29",
+                    "NATIONALITE": "SG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                },
+                {
+                    "ID": 46231,
+                    "PSEUDO": "f4ngeer",
+                    "ROLE": null,
+                    "PRENOM": "Roman",
+                    "NOM": "Smirnov",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-04-08",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                },
+                {
+                    "ID": 56752,
+                    "PSEUDO": "K1ra",
+                    "ROLE": null,
+                    "PRENOM": "Zhu",
+                    "NOM": "Zhihao",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-05-28",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                },
+                {
+                    "ID": 60807,
+                    "PSEUDO": "Shr1mp",
+                    "ROLE": null,
+                    "PRENOM": "Yang ",
+                    "NOM": "Yong ",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-03-21",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                },
+                {
+                    "ID": 62193,
+                    "PSEUDO": "iamgrq",
+                    "ROLE": null,
+                    "PRENOM": "Gao",
+                    "NOM": "Ruiqi",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-20",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128990,
+                "NOM": "Leviatán Esports",
+                "LOCALISATION": "AR",
+                "ACRONYME": "LEV",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 49821,
+                    "PSEUDO": "luk xo",
+                    "ROLE": null,
+                    "PRENOM": "Lucca",
+                    "NOM": "Travaioli Bredariol",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-03-07",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+                },
+                {
+                    "ID": 52878,
+                    "PSEUDO": "spikeziN",
+                    "ROLE": null,
+                    "PRENOM": "Rodrigo",
+                    "NOM": "Lombardi",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-06-02",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+                },
+                {
+                    "ID": 52879,
+                    "PSEUDO": "blowz",
+                    "ROLE": null,
+                    "PRENOM": "Jose Guilherme",
+                    "NOM": "Oliveira de Arruda",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-11-08",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:53"
+                },
+                {
+                    "ID": 52938,
+                    "PSEUDO": "Neon",
+                    "ROLE": null,
+                    "PRENOM": "Bruno",
+                    "NOM": "Rodríguez",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-01-28",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+                },
+                {
+                    "ID": 52940,
+                    "PSEUDO": "erde",
+                    "ROLE": null,
+                    "PRENOM": "Roberto",
+                    "NOM": "Lobos",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-02-11",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:53"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 133380,
+                "NOM": "Trace Esports",
+                "LOCALISATION": "CN",
+                "ACRONYME": "TE",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34311,
+                    "PSEUDO": "LuoK1ng",
+                    "ROLE": null,
+                    "PRENOM": "Zhang",
+                    "NOM": "Zhanpeng",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-03-28",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                },
+                {
+                    "ID": 34386,
+                    "PSEUDO": "FengF",
+                    "ROLE": null,
+                    "PRENOM": "Song",
+                    "NOM": "Xuefeng",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-09",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                },
+                {
+                    "ID": 35915,
+                    "PSEUDO": "nobody",
+                    "ROLE": null,
+                    "PRENOM": "Senxu",
+                    "NOM": "Wang",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-12-05",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:56"
+                },
+                {
+                    "ID": 41744,
+                    "PSEUDO": "deLb",
+                    "ROLE": null,
+                    "PRENOM": "Delbert",
+                    "NOM": "Tanoto",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-10",
+                    "NATIONALITE": "ID",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                },
+                {
+                    "ID": 43901,
+                    "PSEUDO": "CHICHOO",
+                    "ROLE": null,
+                    "PRENOM": "Shunzhi",
+                    "NOM": "Wan",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-27",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                },
+                {
+                    "ID": 47187,
+                    "PSEUDO": "Nicc",
+                    "ROLE": null,
+                    "PRENOM": "Shao",
+                    "NOM": "Yi-chun",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-10-31",
+                    "NATIONALITE": "TW",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                },
+                {
+                    "ID": 47312,
+                    "PSEUDO": "Abo",
+                    "ROLE": null,
+                    "PRENOM": "Han",
+                    "NOM": "Bohao",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-04-12",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+                },
+                {
+                    "ID": 50603,
+                    "PSEUDO": "Kai",
+                    "ROLE": null,
+                    "PRENOM": "Zhi Nan",
+                    "NOM": "Lu",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-01",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:58:55"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "VALORANT Radiant International Invitational",
+        "DATE DE LA DERNIERE MODIFICATION": "2025-12-04",
+        "HEURE DE LA DERNIERE MODIFICATION": "08:56:30"
+    },
+    "SERIE": {
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "SAISON": null,
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-06",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:11:42",
+        "ID DU VAINQUEUR": null
+    }
+}

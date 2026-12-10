@@ -5,7 +5,7 @@ import sys
 
 def main():
     dossier_scripts = Path(__file__).resolve().parent        # .../data_recolt/e-sport
-    racine_depot = dossier_scripts.parent.parent.parent    # racine du dépôt
+    racine_depot = dossier_scripts.parent.parent  # racine du dépôt
     scripts = (
         "league.py",
         "matchs.py",

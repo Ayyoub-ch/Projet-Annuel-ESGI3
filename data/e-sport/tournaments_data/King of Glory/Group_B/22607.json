@@ -1,0 +1,160 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22607,
+        "NOM": "Group_B",
+        "JEU VIDEO": "King of Glory",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "07:30:00",
+        "DATE DE FIN": "2027-01-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:14:13",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "JGE vs RORA",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-26",
+            "HEURE PRÉVUE": "07:30:00",
+            "DATE DE DEBUT": "2026-12-26",
+            "HEURE DE DEBUT": "2026-12-26",
+            "DATE DE FIN": "2026-12-26",
+            "HEURE DE FIN": "2026-12-26",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:14:13",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "kog-honor-of-kings-world-champion-cup-international-championship-2026-group-b",
+            "TIER": "a",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.twitch.tv/hok_esports"
+            }
+        },
+        {
+            "NOM": "ROC vs LOS",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 5,
+            "DATE PRÉVUE": "2026-12-27",
+            "HEURE PRÉVUE": "05:00:00",
+            "DATE DE DEBUT": "2026-12-27",
+            "HEURE DE DEBUT": "2026-12-27",
+            "DATE DE FIN": "2026-12-27",
+            "HEURE DE FIN": "2026-12-27",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:14:13",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "kog-honor-of-kings-world-champion-cup-international-championship-2026-group-b",
+            "TIER": "a",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.twitch.tv/hok_esports"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 138653,
+            "NOM": "Aurora Gaming",
+            "LOCALISATION": "MY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:25:59",
+            "ACRONYME": "RORA"
+        },
+        {
+            "ID": 138910,
+            "NOM": "ROC Esports",
+            "LOCALISATION": "MY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-10-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:36:51",
+            "ACRONYME": "ROC"
+        },
+        {
+            "ID": 139616,
+            "NOM": "JGame Esports",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:24:57",
+            "ACRONYME": "JGE"
+        },
+        {
+            "ID": 139732,
+            "NOM": "LOS",
+            "LOCALISATION": "BR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:07:21",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 138653,
+                "NOM": "Aurora Gaming",
+                "LOCALISATION": "MY",
+                "ACRONYME": "RORA",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-21",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:25:59"
+            },
+            "JOUEURS": []
+        },
+        {
+            "EQUIPE": {
+                "ID": 138910,
+                "NOM": "ROC Esports",
+                "LOCALISATION": "MY",
+                "ACRONYME": "ROC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-10-09",
+                "HEURE DE LA DERNIERE MODIFICATION": "10:36:51"
+            },
+            "JOUEURS": []
+        },
+        {
+            "EQUIPE": {
+                "ID": 139616,
+                "NOM": "JGame Esports",
+                "LOCALISATION": "",
+                "ACRONYME": "JGE",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-11-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:24:57"
+            },
+            "JOUEURS": []
+        },
+        {
+            "EQUIPE": {
+                "ID": 139732,
+                "NOM": "LOS",
+                "LOCALISATION": "BR",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:07:21"
+            },
+            "JOUEURS": []
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Honor of Kings",
+        "DATE DE LA DERNIERE MODIFICATION": "2023-12-26",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "SAISON": null,
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:14:13",
+        "ID DU VAINQUEUR": null
+    }
+}
