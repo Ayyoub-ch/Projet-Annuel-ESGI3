@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1603053,
-            "ARBITRE": null,
+            "ID": 1603099,
+            "ARBITRE": "Ibrahim Ahmed Al-Jurays",
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
-            "HEURE": "13:40:00",
-            "HORODATAGE": 29944180
+            "DATE": "2026-12-10",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29948730
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 10516,
-            "NOM": "Prince Sultan bin Abdulaziz Sports City Stadium",
-            "VILLE": "Khamis Mushait"
+            "ID": null,
+            "NOM": "Prince Turki bin Abdul Aziz Stadium",
+            "VILLE": "Riyadh"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 35,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 69,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Pro League",
             "PAYS": "Saudi-Arabia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2951,
-                "NOM": "Abha",
+                "ID": 26738,
+                "NOM": "Al Diriyah",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 10509,
-                "NOM": "Al Kholood",
+                "ID": 2944,
+                "NOM": "Al-Fayha",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
