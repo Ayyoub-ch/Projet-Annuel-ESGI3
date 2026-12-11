@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654377,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-11",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29949630
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19275,
+            "NOM": "Genis Steel Stadium",
+            "VILLE": "Reservoir"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 44,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1202,
+            "NOM": "Australian Championship",
+            "PAYS": "Australia",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 19705,
+                "NOM": "Preston Lions",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3811,
+                "NOM": "South Melbourne",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 3,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1637746,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-11",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29949630
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3230,
+            "NOM": "Stadion Galuh",
+            "VILLE": "Ciamis"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 11
+        },
+        "LIGUE": {
+            "ID": 275,
+            "NOM": "Liga 2",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4234,
+                "NOM": "PSGC Ciamis",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 4242,
+                "NOM": "Persiraja Banda Aceh",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

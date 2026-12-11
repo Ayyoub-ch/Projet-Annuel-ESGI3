@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1632133,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-11",
+            "HEURE": "08:00:00",
+            "HORODATAGE": 29949600
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Wanderers Football Park ",
+            "VILLE": "Sydney"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 77,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 190,
+            "NOM": "A-League Women",
+            "PAYS": "Australia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 7",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1974,
+                "NOM": "Western Sydney Wanderers W",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1975,
+                "NOM": "Newcastle Jets FC W",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
