@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1859766,
+        "NOM": "BTR.A_vs_SRG.A",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "13:42:49",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "14:56:20",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:54:07",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8596,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2168,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "13:42:49",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "14:18:57",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139726,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8597,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1120,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "14:37:40",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "14:56:21",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139726,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139726,
+            "NOM": "Bigetron Academy",
+            "LOCALISATION": "ID",
+            "ACRONYME": "BTR.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:26:29"
+        },
+        {
+            "ID": 139727,
+            "NOM": "SRG Academy",
+            "LOCALISATION": "MY",
+            "ACRONYME": "SRG.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:25:57"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139726
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139727
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22595,
+        "NOM": "Group D",
+        "TYPE": "online/offline",
+        "PAYS": "TH",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "14:56:00",
+        "DATE DE MODIFICATION": "2026-12-10",
+        "HEURE DE MODIFICATION": "19:44:32",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5591,
+        "NOM": "MLBB Championship Tour",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:54:07"
+    },
+    "SERIE": {
+        "ID": 11268,
+        "NOM": "SEA 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:54:07"
+    }
+}

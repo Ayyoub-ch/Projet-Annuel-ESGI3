@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865022,
+        "NOM": "Lower_Bracket_Round_2_Match_3__PCSS_vs_TV",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "20:55:58",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "21:32:37",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39553,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 560,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "20:55:58",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "21:05:18",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138673,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39554,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 384,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "21:07:08",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "21:13:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138673,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39555,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 379,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "21:16:01",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "21:22:21",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138513,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39556,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 479,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "21:24:38",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "21:32:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138673,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138513,
+            "NOM": "PCS Stride",
+            "LOCALISATION": "FR",
+            "ACRONYME": "PCSS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:08"
+        },
+        {
+            "ID": 138673,
+            "NOM": "Team Vision",
+            "LOCALISATION": "SA",
+            "ACRONYME": "TV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:02:40"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138513
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 138673
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "14:29:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53"
+    }
+}

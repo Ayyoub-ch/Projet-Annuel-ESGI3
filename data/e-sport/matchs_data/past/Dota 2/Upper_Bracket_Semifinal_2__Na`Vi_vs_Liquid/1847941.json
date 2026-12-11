@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1847941,
+        "NOM": "Upper_Bracket_Semifinal_2__Na`Vi_vs_Liquid",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "18:01:38",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "21:11:33",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": true,
+            "OUVERTURE": "2026-12-10T17:45:00.000000Z"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742412,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2145,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "18:01:39",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "18:51:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1699,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742413,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3825,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "19:08:22",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "20:12:07",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1647,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742414,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1531,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "20:31:48",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "21:11:34",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1647,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 1699,
+            "NOM": "Natus Vincere",
+            "LOCALISATION": "UA",
+            "ACRONYME": "Na`Vi",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:21:30"
+        },
+        {
+            "ID": 1647,
+            "NOM": "Team Liquid",
+            "LOCALISATION": "NL",
+            "ACRONYME": "Liquid",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:21:37"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 1699
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 1647
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22557,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "s",
+        "CASH PRIZE": "750000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "21:21:40",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": true
+    },
+    "LIGUE": {
+        "ID": 4125,
+        "NOM": "DreamLeague",
+        "DATE DE MODIFICATION": "2019-03-05",
+        "HEURE DE MODIFICATION": "11:02:02"
+    },
+    "SERIE": {
+        "ID": 11243,
+        "NOM": "Season 30 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-01",
+        "HEURE DE MODIFICATION": "13:19:49"
+    }
+}

@@ -1,0 +1,216 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22621,
+        "NOM": "Group_E",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:37:30",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "ENVY vs BAL",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-16",
+            "HEURE PRÉVUE": "18:30:00",
+            "DATE DE DEBUT": "2026-12-16",
+            "HEURE DE DEBUT": "2026-12-16",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "2026-12-16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:27",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-draculan-8-2026-group-e",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 3222,
+            "NOM": "Envy",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:07:40",
+            "ACRONYME": "ENVY"
+        },
+        {
+            "ID": 139529,
+            "NOM": "Balkan Outlaws",
+            "LOCALISATION": "RO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:07:40",
+            "ACRONYME": "BAL"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 3222,
+                "NOM": "Envy",
+                "LOCALISATION": "US",
+                "ACRONYME": "ENVY",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 18297,
+                    "PSEUDO": "Maka",
+                    "ROLE": null,
+                    "PRENOM": "Bryan",
+                    "NOM": "Canda",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-07-06",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:39"
+                },
+                {
+                    "ID": 20212,
+                    "PSEUDO": "Lucky",
+                    "ROLE": null,
+                    "PRENOM": "Lucas",
+                    "NOM": "Chastang",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-04-06",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:38"
+                },
+                {
+                    "ID": 24779,
+                    "PSEUDO": "Misutaaa",
+                    "ROLE": null,
+                    "PRENOM": "Kévin",
+                    "NOM": "Rabier",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-15",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+                },
+                {
+                    "ID": 31586,
+                    "PSEUDO": "Kursy",
+                    "ROLE": null,
+                    "PRENOM": "Jeremy",
+                    "NOM": "Gast",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-17",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:38"
+                },
+                {
+                    "ID": 32624,
+                    "PSEUDO": "Graviti",
+                    "ROLE": null,
+                    "PRENOM": "Filip",
+                    "NOM": "Brankovic",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-08",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:37"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139529,
+                "NOM": "Balkan Outlaws",
+                "LOCALISATION": "RO",
+                "ACRONYME": "BAL",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 36588,
+                    "PSEUDO": "Ciocardau",
+                    "ROLE": null,
+                    "PRENOM": "Daniel-Cătălin",
+                    "NOM": "Purice",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-10-27",
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+                },
+                {
+                    "ID": 36590,
+                    "PSEUDO": "d1maje",
+                    "ROLE": null,
+                    "PRENOM": "Tudor ",
+                    "NOM": "Aparaschivei",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+                },
+                {
+                    "ID": 36591,
+                    "PSEUDO": "starplajerz",
+                    "ROLE": null,
+                    "PRENOM": "Gyorfy ",
+                    "NOM": "Gabriel",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+                },
+                {
+                    "ID": 57882,
+                    "PSEUDO": "grecu",
+                    "ROLE": null,
+                    "PRENOM": "Andrei ",
+                    "NOM": "Grecu",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "DraculaN",
+        "DATE DE LA DERNIERE MODIFICATION": "2025-08-17",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:49:28"
+    },
+    "SERIE": {
+        "NOM": "Season 8 2026",
+        "ANNEE": 2026,
+        "SAISON": "8",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:59:27",
+        "ID DU VAINQUEUR": null
+    }
+}

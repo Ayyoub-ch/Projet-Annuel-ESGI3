@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865004,
+        "NOM": "Upper_Bracket_Quarterfinals_3__NRG_vs_FURIA",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "16:18:37",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "16:44:50",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39493,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 186,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:18:37",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:21:44",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128933,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39494,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 522,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:24:09",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:32:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128933,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39495,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 541,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:35:49",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:44:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128933,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 126301,
+            "NOM": "NRG Esports",
+            "LOCALISATION": "US",
+            "ACRONYME": "NRG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:18:48"
+        },
+        {
+            "ID": 128933,
+            "NOM": "FURIA Esports",
+            "LOCALISATION": "BR",
+            "ACRONYME": "FURIA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:01"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 126301
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 128933
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "14:29:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53"
+    }
+}

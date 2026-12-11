@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865003,
+        "NOM": "Upper_Bracket_Quarterfinals_2__GENG_vs_VIT",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "16:21:55",
+        "DATE DE FIN": "2026-12-10",
+        "HEURE DE FIN": "17:04:35",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39488,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 278,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:21:55",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:26:33",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39489,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 363,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:29:51",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:35:55",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39490,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 389,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:38:47",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:45:17",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129919,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39491,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 336,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:47:05",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "16:52:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129919,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39492,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 568,
+            "DATE DE DEBUT DE PARTIE": "2026-12-10",
+            "HEURE DE DEBUT DE PARTIE": "16:55:07",
+            "DATE DE FIN DE PARTIE": "2026-12-10",
+            "HEURE DE FIN DE PARTIE": "17:04:35",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133385,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133385,
+            "NOM": "Gen.G Mobil1 Racing",
+            "LOCALISATION": "US",
+            "ACRONYME": "GENG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:05"
+        },
+        {
+            "ID": 129919,
+            "NOM": "Vitality",
+            "LOCALISATION": "FR",
+            "ACRONYME": "VIT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:02"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 133385
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129919
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "14:29:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "12:17:53"
+    }
+}

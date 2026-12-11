@@ -1,0 +1,229 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22622,
+        "NOM": "Group_F",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:59:27",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "EF vs STA",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-16",
+            "HEURE PRÉVUE": "18:30:00",
+            "DATE DE DEBUT": "2026-12-16",
+            "HEURE DE DEBUT": "2026-12-16",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "2026-12-16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:27",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-draculan-8-2026-group-f",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 129413,
+            "NOM": "Eternal Fire",
+            "LOCALISATION": "TR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:19:03",
+            "ACRONYME": "EF"
+        },
+        {
+            "ID": 137861,
+            "NOM": "STATE",
+            "LOCALISATION": "DK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:19:05",
+            "ACRONYME": "STA"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 129413,
+                "NOM": "Eternal Fire",
+                "LOCALISATION": "TR",
+                "ACRONYME": "EF",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:19:03"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 19256,
+                    "PSEUDO": "MisteM",
+                    "ROLE": null,
+                    "PRENOM": "Gareth",
+                    "NOM": "Ries",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-11-09",
+                    "NATIONALITE": "ZA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:02"
+                },
+                {
+                    "ID": 29414,
+                    "PSEUDO": "regali",
+                    "ROLE": null,
+                    "PRENOM": "Iulian",
+                    "NOM": "Harjău",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-08-26",
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:03"
+                },
+                {
+                    "ID": 36429,
+                    "PSEUDO": "Soulfly",
+                    "ROLE": null,
+                    "PRENOM": "Caner ",
+                    "NOM": "Kesici",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-06-16",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:03"
+                },
+                {
+                    "ID": 37607,
+                    "PSEUDO": "Kvem",
+                    "ROLE": null,
+                    "PRENOM": "Vladislav",
+                    "NOM": "Korol",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-29",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:02"
+                },
+                {
+                    "ID": 41168,
+                    "PSEUDO": "jottAAA",
+                    "ROLE": null,
+                    "PRENOM": "Samet",
+                    "NOM": "Köklü",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-15",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:18:58"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 137861,
+                "NOM": "STATE",
+                "LOCALISATION": "DK",
+                "ACRONYME": "STA",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:19:05"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24718,
+                    "PSEUDO": "kwezz",
+                    "ROLE": null,
+                    "PRENOM": "Oliver",
+                    "NOM": "Rasmussen",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-07-20",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:04"
+                },
+                {
+                    "ID": 25123,
+                    "PSEUDO": "Queenix",
+                    "ROLE": null,
+                    "PRENOM": "Jonas",
+                    "NOM": "Dideriksen",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-07-15",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:05"
+                },
+                {
+                    "ID": 31967,
+                    "PSEUDO": "Altekz",
+                    "ROLE": null,
+                    "PRENOM": "Alexander",
+                    "NOM": "Givskov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-08",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:03"
+                },
+                {
+                    "ID": 36785,
+                    "PSEUDO": "Zanto",
+                    "ROLE": null,
+                    "PRENOM": "André ",
+                    "NOM": "Christiansen",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:05"
+                },
+                {
+                    "ID": 49769,
+                    "PSEUDO": "sL1m3",
+                    "ROLE": null,
+                    "PRENOM": "Emil ",
+                    "NOM": "Stolz",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-01-13",
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:19:05"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "DraculaN",
+        "DATE DE LA DERNIERE MODIFICATION": "2025-08-17",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:49:28"
+    },
+    "SERIE": {
+        "NOM": "Season 8 2026",
+        "ANNEE": 2026,
+        "SAISON": "8",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:59:27",
+        "ID DU VAINQUEUR": null
+    }
+}
