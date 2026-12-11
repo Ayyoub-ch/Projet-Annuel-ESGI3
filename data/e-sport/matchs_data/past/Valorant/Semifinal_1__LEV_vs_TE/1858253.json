@@ -15,7 +15,7 @@
         "HEURE DE FIN": "11:56:53",
         "DATE DE MODIFICATION": "2026-12-06",
         "HEURE DE MODIFICATION": "15:11:42",
-        "STATS DETAILLEES": true,
+        "STATS DETAILLEES": false,
         "LIVE": {
             "SUPPORT": false,
             "OUVERTURE": "Pas d'information sur l'ouverture"
@@ -25,7 +25,7 @@
     "PARTIES": [
         {
             "ID": 54124,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 1,
             "STATUT": "finished",
             "LONGUEUR": 4020,
@@ -33,14 +33,14 @@
             "HEURE DE DEBUT DE PARTIE": "09:14:37",
             "DATE DE FIN DE PARTIE": "2026-12-10",
             "HEURE DE FIN DE PARTIE": "10:21:38",
-            "DETAIL STAT": true,
+            "DETAIL STAT": false,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 128990,
             "TYPE DU VAINQUEUR": "Team"
         },
         {
             "ID": 54125,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 2,
             "STATUT": "finished",
             "LONGUEUR": 2042,
@@ -48,14 +48,14 @@
             "HEURE DE DEBUT DE PARTIE": "10:36:36",
             "DATE DE FIN DE PARTIE": "2026-12-10",
             "HEURE DE FIN DE PARTIE": "11:10:38",
-            "DETAIL STAT": true,
+            "DETAIL STAT": false,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 128990,
             "TYPE DU VAINQUEUR": "Team"
         },
         {
             "ID": 54126,
-            "PARTIE FINIE": false,
+            "PARTIE FINIE": true,
             "POSITION PARTIE": 3,
             "STATUT": "finished",
             "LONGUEUR": 1948,
@@ -63,7 +63,7 @@
             "HEURE DE DEBUT DE PARTIE": "11:24:25",
             "DATE DE FIN DE PARTIE": "2026-12-10",
             "HEURE DE FIN DE PARTIE": "11:56:53",
-            "DETAIL STAT": true,
+            "DETAIL STAT": false,
             "FORFAIT": false,
             "ID DU VAINQUEUR": 128990,
             "TYPE DU VAINQUEUR": "Team"
@@ -112,7 +112,7 @@
         "HEURE DE FIN": "14:00:00",
         "DATE DE MODIFICATION": "2026-12-08",
         "HEURE DE MODIFICATION": "14:58:58",
-        "STATS DETAILLEES": true,
+        "STATS DETAILLEES": false,
         "LIVE SUPPORT": false
     },
     "LIGUE": {
