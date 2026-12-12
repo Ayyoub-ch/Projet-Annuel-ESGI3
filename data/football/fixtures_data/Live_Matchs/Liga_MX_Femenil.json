@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1650224,
+            "ID": 1650225,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-10",
-            "HEURE": "02:07:00",
-            "HORODATAGE": 29947807
+            "DATE": "2026-12-12",
+            "HEURE": "01:00:00",
+            "HORODATAGE": 29950620
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1076,
-            "NOM": "Estadio Akron",
-            "VILLE": "Guadalajara"
+            "ID": 1083,
+            "NOM": "Estadio Olímpico Universitario",
+            "VILLE": "Mexico City"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 74,
+            "TEMPS ECOULE": 86,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 14876,
-                "NOM": "Guadalajara W",
+                "ID": 14870,
+                "NOM": "Pumas UNAM W",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 14879,
-                "NOM": "Monterrey W",
+                "ID": 14868,
+                "NOM": "América W",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 2,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {
