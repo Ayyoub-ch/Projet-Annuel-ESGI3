@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1558705,
+            "ARBITRE": "Kevin Van Damme",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "17:15:00",
+            "HORODATAGE": 29951595
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 10514,
+            "NOM": "Stade Communal du Tivoli",
+            "VILLE": "La Louvière"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 18,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 144,
+            "NOM": "Jupiler Pro League",
+            "PAYS": "Belgium",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5902,
+                "NOM": "RAAL La Louvière",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 740,
+                "NOM": "Antwerp",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

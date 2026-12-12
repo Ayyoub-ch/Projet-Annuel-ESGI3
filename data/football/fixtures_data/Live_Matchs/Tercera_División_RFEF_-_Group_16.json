@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1617416,
+            "ID": 1617427,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-12",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29951610
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 69,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 2,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,24 +27,24 @@
             "NOM": "Tercera División RFEF - Group 16",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 16 - 14",
+            "TOUR": "Group 16 - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9871,
-                "NOM": "River Ebro",
+                "ID": 9876,
+                "NOM": "Yagüe",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 9581,
-                "NOM": "Calahorra",
+                "ID": 15323,
+                "NOM": "Agoncillo",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {

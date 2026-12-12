@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1553933,
-            "ARBITRE": "N. Minakovic",
+            "ID": 1551618,
+            "ARBITRE": "L. Dzivjak",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "DATE": "2026-12-12",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29951580
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -15,41 +15,41 @@
         "STADE": {
             "ID": null,
             "NOM": null,
-            "VILLE": "Novi Sad"
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 22,
+            "TEMPS ECOULE": 32,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 286,
+            "ID": 332,
             "NOM": "Super Liga",
-            "PAYS": "Serbia",
+            "PAYS": "Slovakia",
             "SAISON": 2026,
             "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 702,
-                "NOM": "Vojvodina",
+                "ID": 3548,
+                "NOM": "Podbrezová",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2643,
-                "NOM": "Novi Pazar",
+                "ID": 3554,
+                "NOM": "Žilina",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

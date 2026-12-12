@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1552842,
-            "ARBITRE": "Hakim Ben el Hadj",
+            "ID": 1656431,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:15:00",
-            "HORODATAGE": 29942895
+            "DATE": "2026-12-12",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29951580
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 680,
-            "NOM": "Roazhon Park",
-            "VILLE": "Rennes"
+            "ID": 2021,
+            "NOM": "Stade Demba Diop",
+            "VILLE": "Dakar"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 9,
+            "TEMPS ECOULE": 30,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 61,
+            "ID": 403,
             "NOM": "Ligue 1",
-            "PAYS": "France",
+            "PAYS": "Senegal",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 94,
-                "NOM": "Rennes",
+                "ID": 5287,
+                "NOM": "Gorée",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 106,
-                "NOM": "Stade Brestois 29",
+                "ID": 5285,
+                "NOM": "Casa Sport",
                 "VAINQUEUR": null
             }
         },
@@ -67,12 +67,78 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1648544,
+            "ID": 1552852,
+            "ARBITRE": "Francois Letexier",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:15:00",
+            "HORODATAGE": 29951535
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 671,
+            "NOM": "Parc des Princes",
+            "VILLE": "Paris"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 57,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 61,
+            "NOM": "Ligue 1",
+            "PAYS": "France",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 85,
+                "NOM": "Paris Saint Germain",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 114,
+                "NOM": "Paris FC",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1656427,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -80,31 +146,31 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade Demba Diop",
+            "NOM": "Stade Deni Biram Ndao",
             "VILLE": "Dakar"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 7
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 74,
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 423,
+            "ID": 403,
             "NOM": "Ligue 1",
-            "PAYS": "Burkina-Faso",
+            "PAYS": "Senegal",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 12",
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 13978,
-                "NOM": "Douanes",
+                "ID": 5288,
+                "NOM": "Génération Foot",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 8570,
-                "NOM": "USFA",
+                "ID": 5295,
+                "NOM": "Stade de Mbour",
                 "VAINQUEUR": false
             }
         },
@@ -133,12 +199,12 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1654046,
+            "ID": 1656428,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -152,35 +218,167 @@
         "STATUT": {
             "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
-            "EXTRAT": 1
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 386,
+            "ID": 403,
             "NOM": "Ligue 1",
-            "PAYS": "Ivory-Coast",
+            "PAYS": "Senegal",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 8",
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 22583,
-                "NOM": "Mouna",
-                "VAINQUEUR": true
+                "ID": 25068,
+                "NOM": "HLM",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 4520,
-                "NOM": "SOA",
-                "VAINQUEUR": false
+                "ID": 5293,
+                "NOM": "Pikine",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1656429,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stade Fode Wade",
+            "VILLE": "Diourbel"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 403,
+            "NOM": "Ligue 1",
+            "PAYS": "Senegal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5552,
+                "NOM": "Diambars",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 5290,
+                "NOM": "La Linguère",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1656430,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 403,
+            "NOM": "Ligue 1",
+            "PAYS": "Senegal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28349,
+                "NOM": "Essamaye",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 5554,
+                "NOM": "Ouakam",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

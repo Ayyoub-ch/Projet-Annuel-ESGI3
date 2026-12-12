@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653506,
-            "ARBITRE": "M. Grotta",
+            "ID": 1603635,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "DATE": "2026-12-12",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29951580
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1180,
-            "NOM": "Gjemselund Stadion",
-            "VILLE": "Kongsvinger"
+            "ID": null,
+            "NOM": "GSP Stadium",
+            "VILLE": "Nicosia"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 24,
+            "TEMPS ECOULE": 32,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 104,
+            "ID": 318,
             "NOM": "1. Division",
-            "PAYS": "Norway",
+            "PAYS": "Cyprus",
             "SAISON": 2026,
-            "TOUR": "Final",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2144,
-                "NOM": "Kongsvinger",
+                "ID": 2247,
+                "NOM": "Apoel Nicosia",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 323,
-                "NOM": "Stabaek",
+                "ID": 614,
+                "NOM": "AEK Larnaca",
                 "VAINQUEUR": null
             }
         },

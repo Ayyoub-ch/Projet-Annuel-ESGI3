@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1550233,
+            "ARBITRE": "Maurizio Mariani",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29951580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 911,
+            "NOM": "Stadio Via del Mare",
+            "VILLE": "Lecce"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 33,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 135,
+            "NOM": "Serie A",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 867,
+                "NOM": "Lecce",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 488,
+                "NOM": "Sassuolo",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

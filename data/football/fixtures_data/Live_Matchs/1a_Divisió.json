@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1623178,
+            "ID": 1623184,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
+            "DATE": "2026-12-12",
             "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29951520,
+            "DEUXIEME PERIODE": 29951580
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Estadi Comunal",
+            "ID": 2618,
+            "NOM": "Estadi Nacional",
             "VILLE": "Andorra la Vella"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 22,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 72,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "1a Divisió",
             "PAYS": "Andorra",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 11",
+            "TOUR": "Regular Season - 12",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3342,
-                "NOM": "Inter Club d'Escaldes",
+                "ID": 3344,
+                "NOM": "Ordino",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 591,
-                "NOM": "FC Santa Coloma",
+                "ID": 3353,
+                "NOM": "Ranger's",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

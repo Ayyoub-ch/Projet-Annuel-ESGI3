@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1614354,
+            "ID": 1614361,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29942790
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942790,
-            "DEUXIEME PERIODE": 29942850
+            "PREMIERE PERIODE": 29951520,
+            "DEUXIEME PERIODE": 29951580
         },
         "STADE": {
             "ID": null,
@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
+            "TEMPS ECOULE": 68,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "Tercera División RFEF - Group 6",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 6 - 14",
+            "TOUR": "Group 6 - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9693,
-                "NOM": "Hércules II",
-                "VAINQUEUR": false
+                "ID": 9694,
+                "NOM": "Jove Español",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 22139,
-                "NOM": "Ontinyent 1931",
-                "VAINQUEUR": true
+                "ID": 17559,
+                "NOM": "Torrellano",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

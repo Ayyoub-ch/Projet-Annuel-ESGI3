@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1609163,
+            "ARBITRE": "D. Mirabella",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29951550,
+            "DEUXIEME PERIODE": 29951610
+        },
+        "STADE": {
+            "ID": 6640,
+            "NOM": "Stadio Giuseppe Capozza",
+            "VILLE": "Casarano"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 46,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 943,
+            "NOM": "Serie C - Girone C",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone C - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9542,
+                "NOM": "Casarano",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 10137,
+                "NOM": "Cosenza",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1609166,
+            "ARBITRE": "A. Silvestri",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29951550,
+            "DEUXIEME PERIODE": 29951610
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadio Pino Zaccheria",
+            "VILLE": "Foggia"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 47,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 943,
+            "NOM": "Serie C - Girone C",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone C - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 521,
+                "NOM": "Foggia",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 9549,
+                "NOM": "Team Altamura",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

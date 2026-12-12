@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1561982,
-            "ARBITRE": "Josef Spurny",
+            "ID": 1575249,
+            "ARBITRE": "Martin Petersen",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "DATE": "2026-12-12",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29951610
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 150,
-            "NOM": "Stadion Graz-Liebenau",
-            "VILLE": "Graz"
+            "ID": 20471,
+            "NOM": "Borussia-Park",
+            "VILLE": "Monchengladbach"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 22,
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 218,
+            "ID": 78,
             "NOM": "Bundesliga",
-            "PAYS": "Austria",
+            "PAYS": "Germany",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
+            "TOUR": "Regular Season - 13",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 637,
-                "NOM": "Sturm Graz",
+                "ID": 163,
+                "NOM": "Borussia Mönchengladbach",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 601,
-                "NOM": "Austria Vienna",
+                "ID": 169,
+                "NOM": "Eintracht Frankfurt",
                 "VAINQUEUR": null
             }
         },
@@ -67,50 +67,50 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1575246,
-            "ARBITRE": "Sven Jablonski",
+            "ID": 1561989,
+            "ARBITRE": "Isa Simsek",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29942790
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 741,
-            "NOM": "VELTINS-Arena",
-            "VILLE": "Gelsenkirchen"
+            "ID": 152,
+            "NOM": "Tivoli Stadion Tirol",
+            "VILLE": "Innsbruck"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
-            "EXTRAT": 5
+            "TEMPS ECOULE": 78,
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 78,
+            "ID": 218,
             "NOM": "Bundesliga",
-            "PAYS": "Germany",
+            "PAYS": "Austria",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 12",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 174,
-                "NOM": "FC Schalke 04",
+                "ID": 1398,
+                "NOM": "WSG Wattens",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 165,
-                "NOM": "Borussia Dortmund",
+                "ID": 618,
+                "NOM": "SCR Altach",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 3
         },
         "SCORES": {
             "MI-TEMPS": {

@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651634,
-            "ARBITRE": null,
+            "ID": 1570067,
+            "ARBITRE": "Salvador Lax",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "22:00:00",
-            "HORODATAGE": 29943240
+            "DATE": "2026-12-12",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29951610
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 1490,
+            "NOM": "Nuevo Carlos Tartiere",
+            "VILLE": "Oviedo"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 21,
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 300,
+            "ID": 141,
             "NOM": "Segunda División",
-            "PAYS": "Venezuela",
+            "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Final",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 10091,
-                "NOM": "Fundación Lara Deportiva",
+                "ID": 718,
+                "NOM": "Oviedo",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2812,
-                "NOM": "Deportivo Lara",
+                "ID": 9585,
+                "NOM": "Real Sociedad II",
                 "VAINQUEUR": null
             }
         },

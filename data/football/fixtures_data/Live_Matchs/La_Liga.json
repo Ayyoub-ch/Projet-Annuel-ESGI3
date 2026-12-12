@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1570474,
-            "ARBITRE": "Victor Garcia Verdura",
+            "ID": 1570489,
+            "ARBITRE": "Miguel Sesma Espinosa",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:15:00",
-            "HORODATAGE": 29942835
+            "DATE": "2026-12-12",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29951610
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1460,
-            "NOM": "San Mamés Stadium",
-            "VILLE": "Bilbao"
+            "ID": 1483,
+            "NOM": "La Rosaleda",
+            "VILLE": "Malaga"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 46,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 1,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "La Liga",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 531,
-                "NOM": "Athletic Club",
+                "ID": 535,
+                "NOM": "Malaga",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 541,
-                "NOM": "Real Madrid",
+                "ID": 529,
+                "NOM": "Barcelona",
                 "VAINQUEUR": null
             }
         },

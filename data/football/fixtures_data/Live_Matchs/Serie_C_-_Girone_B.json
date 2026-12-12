@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1608785,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadio Pasquale Giannattasio",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 5
+        },
+        "LIGUE": {
+            "ID": 942,
+            "NOM": "Serie C - Girone B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone B - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9530,
+                "NOM": "Ostia Mare",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 9510,
+                "NOM": "Campobasso FC",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

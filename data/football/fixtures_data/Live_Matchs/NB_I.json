@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1560294,
+            "ID": 1560298,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:30:00",
-            "HORODATAGE": 29942850
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1764,
-            "NOM": "Pancho Aréna",
-            "VILLE": "Felcsut"
+            "ID": 801,
+            "NOM": "Gyori Eto",
+            "VILLE": "Gyor"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 72,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "NB I",
             "PAYS": "Hungary",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 17",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2391,
-                "NOM": "Puskas Academy",
+                "ID": 2402,
+                "NOM": "Gyori ETO FC",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 675,
-                "NOM": "Vasas",
+                "ID": 2394,
+                "NOM": "Kisvarda FC",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 2,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

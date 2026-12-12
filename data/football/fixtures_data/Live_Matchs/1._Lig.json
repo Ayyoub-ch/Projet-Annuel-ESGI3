@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1585852,
-            "ARBITRE": "Burak Olcar",
+            "ID": 1585861,
+            "ARBITRE": "Yusuf Ziya Gunduz",
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29944200
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Igdir Kisla Semt Sahasi",
-            "VILLE": "Igdir"
+            "ID": 2385,
+            "NOM": "Bodrum Ilce Stadi",
+            "VILLE": "Bodrum"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 14,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 70,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "1. Lig",
             "PAYS": "Turkey",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 17259,
-                "NOM": "Iğdır FK",
+                "ID": 3583,
+                "NOM": "Bodrum FK",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 1002,
-                "NOM": "Sivasspor",
+                "ID": 17259,
+                "NOM": "Iğdır FK",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

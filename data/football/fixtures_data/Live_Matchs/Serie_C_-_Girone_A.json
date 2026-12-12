@@ -1,0 +1,200 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1608410,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29951550,
+            "DEUXIEME PERIODE": 29951610
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Mino Favini",
+            "VILLE": "Meda"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 47,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 138,
+            "NOM": "Serie C - Girone A",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone A - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 875,
+                "NOM": "Renate",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 526,
+                "NOM": "PRO Vercelli",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1608401,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "AlbinoLeffe",
+            "VILLE": "Zanica"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 138,
+            "NOM": "Serie C - Girone A",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone A - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 879,
+                "NOM": "Albinoleffe",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6379,
+                "NOM": "Lecco",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1608408,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadio Comunale Gino Corioni",
+            "VILLE": "Ospitaletto"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
+        },
+        "LIGUE": {
+            "ID": 138,
+            "NOM": "Serie C - Girone A",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone A - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24696,
+                "NOM": "Ospitaletto",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 865,
+                "NOM": "Giana Erminio",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

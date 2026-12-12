@@ -1,49 +1,115 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1640137,
-            "ARBITRE": null,
+            "ID": 1557515,
+            "ARBITRE": "Samuel Barrott",
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29949630
+            "DATE": "2026-12-12",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29951610
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Rafiq Uddin Bhuiyan Stadium",
-            "VILLE": "Mymensingh"
+            "ID": 555,
+            "NOM": "Etihad Stadium",
+            "VILLE": "Manchester"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 3,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 398,
+            "ID": 39,
             "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 8",
+            "PAYS": "England",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 10106,
-                "NOM": "Bangladesh Police",
+                "ID": 50,
+                "NOM": "Manchester City",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 49,
+                "NOM": "Chelsea",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1645719,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "16:00:00",
+            "HORODATAGE": 29951520
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29951520,
+            "DEUXIEME PERIODE": 29951580
+        },
+        "STADE": {
+            "ID": 1549,
+            "NOM": "Aleppo International Stadium",
+            "VILLE": "Aleppo"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 71,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 425,
+            "NOM": "Premier League",
+            "PAYS": "Syria",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8019,
+                "NOM": "Al Ittihad",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 5013,
-                "NOM": "Brothers Union",
+                "ID": 9115,
+                "NOM": "Hottin",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 2,
             "VISITEURS": 0
         },
         "SCORES": {
@@ -67,55 +133,55 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1640138,
+            "ID": 1648816,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29949630
+            "DATE": "2026-12-12",
+            "HEURE": "16:30:00",
+            "HORODATAGE": 29951550
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29951550,
+            "DEUXIEME PERIODE": 29951610
         },
         "STADE": {
-            "ID": 22702,
-            "NOM": "Shahid Barkat Stadium",
-            "VILLE": "Gazipur"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 5
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 47,
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 398,
+            "ID": 393,
             "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 8",
+            "PAYS": "Malta",
+            "SAISON": 2026,
+            "TOUR": "First Stage - Play Out - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 25415,
-                "NOM": "Dhaka Wanderers",
+                "ID": 16533,
+                "NOM": "Birzebbuga",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 28428,
-                "NOM": "Chattogram",
+                "ID": 4622,
+                "NOM": "Zabbar St. Patrick",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 4
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 4
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -133,12 +199,12 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1640139,
+            "ID": 1622676,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29949630
+            "DATE": "2026-12-12",
+            "HEURE": "16:35:00",
+            "HORODATAGE": 29951555
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -146,42 +212,42 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Rafiq Uddin Bhuiyan Stadium",
-            "VILLE": "Mymensingh"
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
-            "EXTRAT": null
+            "EXTRAT": 1
         },
         "LIGUE": {
-            "ID": 398,
+            "ID": 330,
             "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 8",
+            "PAYS": "Kuwait",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 5014,
-                "NOM": "Mohammedan Dhaka",
+                "ID": 3538,
+                "NOM": "Al Salmiyah",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 28429,
-                "NOM": "City Club",
+                "ID": 3537,
+                "NOM": "Al Qadsia",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

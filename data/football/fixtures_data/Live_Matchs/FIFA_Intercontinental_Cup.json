@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1655914,
+            "ARBITRE": "Adham Makhadmeh",
+            "ZONE": "UTC",
+            "DATE": "2026-12-12",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29951580
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1303,
+            "NOM": "Jassim Bin Hamad Stadium",
+            "VILLE": "Doha"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 34,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1168,
+            "NOM": "FIFA Intercontinental Cup",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Semi-final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 121,
+                "NOM": "Palmeiras",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2699,
+                "NOM": "Mamelodi Sundowns",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
