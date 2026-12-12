@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834904,
+        "NOM": "Lower_bracket_round_1_match_1__HOU_vs_VAN",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "23:25:58",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "00:26:52",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 10091,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 465,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "23:25:58",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "23:33:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135970,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10092,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 671,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "23:39:42",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "23:50:53",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10093,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 832,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "23:58:19",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "00:12:11",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10094,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 604,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "00:16:48",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "00:26:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139709,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139709,
+            "NOM": "Houston Empire",
+            "LOCALISATION": "US",
+            "ACRONYME": "HOU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:04"
+        },
+        {
+            "ID": 135970,
+            "NOM": "Vancouver Surge",
+            "LOCALISATION": "US",
+            "ACRONYME": "VAN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:02"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139709
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 135970
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22537,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "01:50:06",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}

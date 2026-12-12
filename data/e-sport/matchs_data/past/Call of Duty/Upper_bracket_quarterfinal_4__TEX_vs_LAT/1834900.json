@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834900,
+        "NOM": "Upper_bracket_quarterfinal_4__TEX_vs_LAT",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "22:14:00",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "23:07:17",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 10071,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 441,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:14:01",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "22:21:23",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128027,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10072,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 783,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:25:51",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "22:38:55",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130157,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10073,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 645,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:44:44",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "22:55:30",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130157,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10074,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 508,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:58:49",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "23:07:17",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 130157,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 130157,
+            "NOM": "OpTic Texas",
+            "LOCALISATION": "US",
+            "ACRONYME": "TEX",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:06"
+        },
+        {
+            "ID": 128027,
+            "NOM": "Los Angeles Thieves",
+            "LOCALISATION": "US",
+            "ACRONYME": "LAT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:05"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 130157
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 128027
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22537,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "01:50:06",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}

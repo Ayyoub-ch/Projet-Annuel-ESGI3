@@ -1,0 +1,151 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1861421,
+        "NOM": "Lower_Bracket_Final__DKB_vs_BAN",
+        "JEU VIDEO": "LoL",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "16.23.1",
+            "current": false
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "17:11:44",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "20:35:07",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 285040,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1389,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "17:11:44",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "17:44:22",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285041,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1566,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "17:52:31",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "18:30:22",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285042,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2141,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "18:48:52",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "19:34:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135654,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 285043,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2085,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "19:48:37",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "20:35:07",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139730,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135654,
+            "NOM": "DKB XPERION NXT",
+            "LOCALISATION": "DE",
+            "ACRONYME": "DKB",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:24:41"
+        },
+        {
+            "ID": 139730,
+            "NOM": " The Bandits Prime",
+            "LOCALISATION": "DE",
+            "ACRONYME": "BAN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:59:06"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 135654
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139730
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22605,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-11-27",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "21:24:42",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5033,
+        "NOM": "Prime League 2nd Division",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02"
+    },
+    "SERIE": {
+        "ID": 11271,
+        "NOM": "Fall 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-11-27",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-08",
+        "HEURE DE MODIFICATION": "11:40:02"
+    }
+}

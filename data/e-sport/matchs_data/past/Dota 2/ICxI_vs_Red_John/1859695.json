@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1859695,
+        "NOM": "ICxI_vs_Red_John",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "21:31:21",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "00:59:14",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:02:13",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742492,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2493,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "21:31:24",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "22:35:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139600,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742493,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2996,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:50:16",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "23:53:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137417,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742494,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2388,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "00:05:39",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "00:59:14",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137417,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137417,
+            "NOM": "Inner Circle x Insanity",
+            "LOCALISATION": "GB",
+            "ACRONYME": "ICxI",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:59:29"
+        },
+        {
+            "ID": 139600,
+            "NOM": "Red John",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:31:00"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137417
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139600
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22591,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "07:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-12",
+        "HEURE DE MODIFICATION": "01:03:55",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5544,
+        "NOM": "EPL Masters",
+        "DATE DE MODIFICATION": "2026-07-16",
+        "HEURE DE MODIFICATION": "14:21:14"
+    },
+    "SERIE": {
+        "ID": 11267,
+        "NOM": "Play-In season 4 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-08",
+        "HEURE DE DEBUT": "07:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "13:02:13"
+    }
+}

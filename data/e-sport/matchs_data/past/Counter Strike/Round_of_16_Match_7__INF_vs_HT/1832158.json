@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1832158,
+        "NOM": "Round_of_16_Match_7__INF_vs_HT",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "15:38:42",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "17:52:50",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241182,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2482,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "15:38:46",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:20:08",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127976,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241183,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 4836,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:32:14",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "17:52:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127976,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 127976,
+            "NOM": "Infinite",
+            "LOCALISATION": "RO",
+            "ACRONYME": "INF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:24:48"
+        },
+        {
+            "ID": 139603,
+            "NOM": "Hype Tech",
+            "LOCALISATION": "RS",
+            "ACRONYME": "HT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:20:53"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 127976
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139603
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22531,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "25000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "10:24:41",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11238,
+        "NOM": "Series #16 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59"
+    }
+}

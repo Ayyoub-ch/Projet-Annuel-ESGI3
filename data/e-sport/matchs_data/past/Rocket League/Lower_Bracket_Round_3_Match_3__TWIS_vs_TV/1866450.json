@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1866450,
+        "NOM": "Lower_Bracket_Round_3_Match_3__TWIS_vs_TV",
+        "JEU VIDEO": "Rocket League",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "16:08:49",
+        "DATE DE FIN": "2026-12-11",
+        "HEURE DE FIN": "16:49:19",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "22:30:33",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 39591,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 410,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:08:49",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:15:40",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131331,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39592,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 381,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:16:59",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:23:21",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131331,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39593,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 422,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:25:52",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:32:54",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131331,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39594,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 292,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:36:34",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:41:27",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138673,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 39595,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 379,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "16:43:00",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "16:49:20",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131331,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 131331,
+            "NOM": "Twisted Minds",
+            "LOCALISATION": "SA",
+            "ACRONYME": "TWIS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:23:04"
+        },
+        {
+            "ID": 138673,
+            "NOM": "Team Vision",
+            "LOCALISATION": "SA",
+            "ACRONYME": "TV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:02:40"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 131331
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138673
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22579,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "GB",
+        "REGION": "WEU",
+        "TIER": "s",
+        "CASH PRIZE": "300,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "22:30:33",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5590,
+        "NOM": "RLCS Club Championship",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "11:58:25"
+    },
+    "SERIE": {
+        "ID": 11262,
+        "NOM": "Kick-Off 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-09",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "22:30:33"
+    }
+}

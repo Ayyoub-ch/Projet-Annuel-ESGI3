@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "18:00:00",
         "DATE DE FIN": "2026-12-14",
         "HEURE DE FIN": "06:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:10:33",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+        "HEURE DE LA DERNIERE MODIFICATION": "04:09:17",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Quarterfinal 1: TBD vs TBD",
+            "NOM": "Quarterfinal 1: LOUD vs NV",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-12",
             "DATE DE FIN": "2026-12-12",
             "HEURE DE FIN": "2026-12-12",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:03:36",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:09:43",
             "PRIZEPOOL": "100000 United States Dollar",
             "SLUG": "valorant-red-bull-home-ground-2026-playoffs",
             "TIER": "b",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 2: TBD vs TBD",
+            "NOM": "Quarterfinal 2: G2 vs ZETA",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-12",
             "DATE DE FIN": "2026-12-12",
             "HEURE DE FIN": "2026-12-12",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:03:37",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:09:59",
             "PRIZEPOOL": "100000 United States Dollar",
             "SLUG": "valorant-red-bull-home-ground-2026-playoffs",
             "TIER": "b",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Semifinal 1: TBD vs TBD",
+            "NOM": "Semifinal 1: FNC vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-13",
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:22:22",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:10:14",
             "PRIZEPOOL": "100000 United States Dollar",
             "SLUG": "valorant-red-bull-home-ground-2026-playoffs",
             "TIER": "b",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Semifinal 2: TBD vs TBD",
+            "NOM": "Semifinal 2: SEN vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-13",
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:22:25",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:10:20",
             "PRIZEPOOL": "100000 United States Dollar",
             "SLUG": "valorant-red-bull-home-ground-2026-playoffs",
             "TIER": "b",
@@ -139,8 +139,520 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 128470,
+            "NOM": "Team Envy",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:09:16",
+            "ACRONYME": "NV"
+        },
+        {
+            "ID": 128472,
+            "NOM": "Sentinels",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:35:03",
+            "ACRONYME": "SEN"
+        },
+        {
+            "ID": 128537,
+            "NOM": "Fnatic",
+            "LOCALISATION": "GB",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:35:01",
+            "ACRONYME": "FNC"
+        },
+        {
+            "ID": 128538,
+            "NOM": "G2 Esports",
+            "LOCALISATION": "DE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:34:59",
+            "ACRONYME": "G2"
+        },
+        {
+            "ID": 129326,
+            "NOM": "ZETA DIVISION",
+            "LOCALISATION": "JP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:09:16",
+            "ACRONYME": "ZETA"
+        },
+        {
+            "ID": 130338,
+            "NOM": "LOUD",
+            "LOCALISATION": "BR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:35:02",
+            "ACRONYME": "LOUD"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 128470,
+                "NOM": "Team Envy",
+                "LOCALISATION": "US",
+                "ACRONYME": "NV",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 30118,
+                    "PSEUDO": "v1c",
+                    "ROLE": null,
+                    "PRENOM": "Victor ",
+                    "NOM": "Truong",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2004-12-31",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+                },
+                {
+                    "ID": 35489,
+                    "PSEUDO": "Paincakes",
+                    "ROLE": null,
+                    "PRENOM": "Jake",
+                    "NOM": "Hass",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-05-05",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+                },
+                {
+                    "ID": 35606,
+                    "PSEUDO": "Xeppaa",
+                    "ROLE": null,
+                    "PRENOM": "Erick",
+                    "NOM": "Bach",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-07-19",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+                },
+                {
+                    "ID": 51080,
+                    "PSEUDO": "ion2x",
+                    "ROLE": null,
+                    "PRENOM": "Ayan",
+                    "NOM": null,
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": "2009-01-07",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+                },
+                {
+                    "ID": 58876,
+                    "PSEUDO": "exa",
+                    "ROLE": null,
+                    "PRENOM": "Kim",
+                    "NOM": "Lee-hwan",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-09-27",
+                    "NATIONALITE": "KR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128472,
+                "NOM": "Sentinels",
+                "LOCALISATION": "US",
+                "ACRONYME": "SEN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:35:03"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24766,
+                    "PSEUDO": "johnqt",
+                    "ROLE": null,
+                    "PRENOM": "Mouhamed",
+                    "NOM": "Amine Ouarid",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-09-21",
+                    "NATIONALITE": "MA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+                },
+                {
+                    "ID": 36074,
+                    "PSEUDO": "brawk",
+                    "ROLE": null,
+                    "PRENOM": "Brock ",
+                    "NOM": "Somerhalder",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-05-06",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:03"
+                },
+                {
+                    "ID": 39375,
+                    "PSEUDO": "OXY",
+                    "ROLE": null,
+                    "PRENOM": "Francis",
+                    "NOM": "Hoang",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-04-30",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+                },
+                {
+                    "ID": 41613,
+                    "PSEUDO": "Keiko",
+                    "ROLE": null,
+                    "PRENOM": "Georgio",
+                    "NOM": "Sanassy",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-12",
+                    "NATIONALITE": "GB",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:03"
+                },
+                {
+                    "ID": 51082,
+                    "PSEUDO": "canezera",
+                    "ROLE": null,
+                    "PRENOM": "Alex",
+                    "NOM": "Banyasz",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-06-04",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:03"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128537,
+                "NOM": "Fnatic",
+                "LOCALISATION": "GB",
+                "ACRONYME": "FNC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 32854,
+                    "PSEUDO": "Cloud",
+                    "ROLE": null,
+                    "PRENOM": "Kirill",
+                    "NOM": "Nehozhin",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-10",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+                },
+                {
+                    "ID": 34520,
+                    "PSEUDO": "valyn",
+                    "ROLE": null,
+                    "PRENOM": "Jacob",
+                    "NOM": "Batio",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-04",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+                },
+                {
+                    "ID": 36065,
+                    "PSEUDO": "marteen",
+                    "ROLE": null,
+                    "PRENOM": "Martin",
+                    "NOM": "Pátek",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-21",
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:00"
+                },
+                {
+                    "ID": 41718,
+                    "PSEUDO": "Minny",
+                    "ROLE": null,
+                    "PRENOM": "Patrik",
+                    "NOM": "Hušek",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-05-14",
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+                },
+                {
+                    "ID": 50633,
+                    "PSEUDO": "kaajak",
+                    "ROLE": null,
+                    "PRENOM": "Kajetan",
+                    "NOM": "Haremski",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-08",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:00"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128538,
+                "NOM": "G2 Esports",
+                "LOCALISATION": "DE",
+                "ACRONYME": "G2",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:34:59"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 33761,
+                    "PSEUDO": "leaf",
+                    "ROLE": null,
+                    "PRENOM": "Nathan",
+                    "NOM": "Orf",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-24",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:34:59"
+                },
+                {
+                    "ID": 34429,
+                    "PSEUDO": "kiNgg",
+                    "ROLE": null,
+                    "PRENOM": "Francisco",
+                    "NOM": "Aravena",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-10-23",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:34:59"
+                },
+                {
+                    "ID": 38787,
+                    "PSEUDO": "trent",
+                    "ROLE": null,
+                    "PRENOM": "Trent",
+                    "NOM": "Cairns",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-12-09",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:34:59"
+                },
+                {
+                    "ID": 49616,
+                    "PSEUDO": "sato",
+                    "ROLE": null,
+                    "PRENOM": "Eduardo Kenzo",
+                    "NOM": "Nagahama Sato",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-02-07",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:34:59"
+                },
+                {
+                    "ID": 56812,
+                    "PSEUDO": "HYUNMIN",
+                    "ROLE": null,
+                    "PRENOM": "Hyun-min",
+                    "NOM": "Song",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-02-27",
+                    "NATIONALITE": "KR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:34:58"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 129326,
+                "NOM": "ZETA DIVISION",
+                "LOCALISATION": "JP",
+                "ACRONYME": "ZETA",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "04:09:16"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24844,
+                    "PSEUDO": "eKo",
+                    "ROLE": null,
+                    "PRENOM": "Wang-Ryong",
+                    "NOM": "Yeom",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-02-12",
+                    "NATIONALITE": "KR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:14"
+                },
+                {
+                    "ID": 40695,
+                    "PSEUDO": "SyouTa",
+                    "ROLE": null,
+                    "PRENOM": "Shota",
+                    "NOM": "Aoki",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-09",
+                    "NATIONALITE": "JP",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:15"
+                },
+                {
+                    "ID": 51158,
+                    "PSEUDO": "yatsuka",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-01-05",
+                    "NATIONALITE": "JP",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:15"
+                },
+                {
+                    "ID": 52668,
+                    "PSEUDO": "Absol",
+                    "ROLE": null,
+                    "PRENOM": "Kazuki",
+                    "NOM": "Fujinoki",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-08-27",
+                    "NATIONALITE": "JP",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:15"
+                },
+                {
+                    "ID": 54462,
+                    "PSEUDO": "KEN",
+                    "ROLE": null,
+                    "PRENOM": "Kim",
+                    "NOM": "Yun-seung",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-03-02",
+                    "NATIONALITE": "KR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "04:09:15"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 130338,
+                "NOM": "LOUD",
+                "LOCALISATION": "BR",
+                "ACRONYME": "LOUD",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 41975,
+                    "PSEUDO": "artzin",
+                    "ROLE": null,
+                    "PRENOM": "Arthur",
+                    "NOM": "Araujo",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-29",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+                },
+                {
+                    "ID": 43915,
+                    "PSEUDO": "cortezia",
+                    "ROLE": null,
+                    "PRENOM": "Gabriel",
+                    "NOM": "Cortez",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2004-12-16",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+                },
+                {
+                    "ID": 44757,
+                    "PSEUDO": "DaviH",
+                    "ROLE": null,
+                    "PRENOM": "David ",
+                    "NOM": "Cruz",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-28",
+                    "NATIONALITE": "PT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:01"
+                },
+                {
+                    "ID": 54266,
+                    "PSEUDO": "tkzin",
+                    "ROLE": null,
+                    "PRENOM": "Enzo",
+                    "NOM": "Zimiani",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-02-13",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+                },
+                {
+                    "ID": 57458,
+                    "PSEUDO": "basic",
+                    "ROLE": null,
+                    "PRENOM": "Luis",
+                    "NOM": "Henrique",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-07-19",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:35:02"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "Red Bull Home Ground",
         "DATE DE LA DERNIERE MODIFICATION": "2021-11-04",

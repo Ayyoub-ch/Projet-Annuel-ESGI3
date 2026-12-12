@@ -1,0 +1,121 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1864366,
+        "NOM": "SRB_vs_SEN",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.10",
+            "current": false
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "22:41:25",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "00:30:12",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "21:09:18",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54212,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2856,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "22:41:27",
+            "DATE DE FIN DE PARTIE": "2026-12-11",
+            "HEURE DE FIN DE PARTIE": "23:29:04",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128472,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54213,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2955,
+            "DATE DE DEBUT DE PARTIE": "2026-12-11",
+            "HEURE DE DEBUT DE PARTIE": "23:40:57",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "00:30:12",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128472,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 131255,
+            "NOM": "Shopify Rebellion Black",
+            "LOCALISATION": "US",
+            "ACRONYME": "SRB",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-09",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:03:27"
+        },
+        {
+            "ID": 128472,
+            "NOM": "Sentinels",
+            "LOCALISATION": "US",
+            "ACRONYME": "SEN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:35:03"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 131255
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 128472
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22611,
+        "NOM": "Group Sage",
+        "TYPE": "offline",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "b",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "06:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "21:09:18",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4676,
+        "NOM": "Red Bull Home Ground",
+        "DATE DE MODIFICATION": "2021-11-04",
+        "HEURE DE MODIFICATION": "09:28:03"
+    },
+    "SERIE": {
+        "ID": 11273,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-14",
+        "HEURE DE FIN": "06:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "21:09:18"
+    }
+}

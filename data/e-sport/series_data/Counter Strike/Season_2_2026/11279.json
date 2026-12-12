@@ -1,0 +1,74 @@
+{
+    "DONNEES GENERALES DE LA SERIE": {
+        "ID": 11279,
+        "NOM": "Season_2_2026",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:13:00",
+        "ANNEE": 2026,
+        "SAISON": "2"
+    },
+    "LIGUE": {
+        "ID": 5592,
+        "NOM": "Epicbet Open",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:13:00"
+    },
+    "TOURNOIS": [
+        {
+            "NOM": "Group A",
+            "TYPE": "online",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-14",
+            "HEURE DE DEBUT": "16:00:00",
+            "DATE DE FIN": "2026-12-15",
+            "HEURE DE FIN": "23:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:00",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-epicbet-open-2-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Group B",
+            "TYPE": "online",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-16",
+            "HEURE DE DEBUT": "16:00:00",
+            "DATE DE FIN": "2026-12-17",
+            "HEURE DE FIN": "23:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:13:00",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-epicbet-open-2-2026-group-b",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Playoffs",
+            "TYPE": "online",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-18",
+            "HEURE DE DEBUT": "16:00:00",
+            "DATE DE FIN": "2026-12-19",
+            "HEURE DE FIN": "22:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:17:16",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        }
+    ]
+}
