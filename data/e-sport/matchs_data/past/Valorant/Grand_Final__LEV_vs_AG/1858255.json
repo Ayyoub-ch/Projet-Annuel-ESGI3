@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1858255,
+        "NOM": "Grand_Final__LEV_vs_AG",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-12",
+        "HEURE DE DEBUT": "09:13:46",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "13:38:52",
+        "DATE DE MODIFICATION": "2026-12-12",
+        "HEURE DE MODIFICATION": "20:39:30",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54134,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2866,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "09:13:48",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "10:01:34",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128974,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54135,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2808,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "10:14:02",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "11:00:51",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128974,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54136,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2580,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "11:14:50",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "11:57:50",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128990,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54137,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2016,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "12:10:12",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "12:43:48",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128990,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54138,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 2466,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "12:57:46",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "13:38:53",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128990,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128990,
+            "NOM": "Leviatán Esports",
+            "LOCALISATION": "AR",
+            "ACRONYME": "LEV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:54"
+        },
+        {
+            "ID": 128974,
+            "NOM": "All Gamers",
+            "LOCALISATION": "CN",
+            "ACRONYME": "AG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:58:57"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 128990
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 128974
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22582,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 128990,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "13:38:00",
+        "DATE DE MODIFICATION": "2026-12-12",
+        "HEURE DE MODIFICATION": "20:39:30",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5465,
+        "NOM": "VALORANT Radiant International Invitational",
+        "DATE DE MODIFICATION": "2025-12-04",
+        "HEURE DE MODIFICATION": "08:56:30"
+    },
+    "SERIE": {
+        "ID": 11264,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "13:38:00",
+        "DATE DE MODIFICATION": "2026-12-12",
+        "HEURE DE MODIFICATION": "20:39:30"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834901,
+        "NOM": "Upper_bracket_semifinal_1__M80_vs_FAZE.V",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-12",
+        "HEURE DE DEBUT": "20:22:15",
+        "DATE DE FIN": "2026-12-12",
+        "HEURE DE FIN": "21:01:39",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 10076,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 420,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "20:22:15",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "20:29:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10077,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 625,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "20:33:12",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "20:43:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10078,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 803,
+            "DATE DE DEBUT DE PARTIE": "2026-12-12",
+            "HEURE DE DEBUT DE PARTIE": "20:48:16",
+            "DATE DE FIN DE PARTIE": "2026-12-12",
+            "HEURE DE FIN DE PARTIE": "21:01:40",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139464,
+            "NOM": "M80 Boston",
+            "LOCALISATION": "US",
+            "ACRONYME": "M80",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:03"
+        },
+        {
+            "ID": 137602,
+            "NOM": "FaZe Vegas",
+            "LOCALISATION": "US",
+            "ACRONYME": "FAZE.V",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:03"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139464
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 137602
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22537,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-07",
+        "HEURE DE MODIFICATION": "01:50:06",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}
