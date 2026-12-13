@@ -7,16 +7,16 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-20",
         "HEURE DE FIN": "12:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-        "HEURE DE LA DERNIERE MODIFICATION": "20:37:03",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:13:00",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "ex-Copenhagen Wolves vs BALU TEAM",
+            "NOM": "VOIT vs WIMOK",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-13",
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:43:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:19:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "VOIT vs WIMOK",
+            "NOM": "KOMANDA vs BALU TEAM",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-13",
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:43:22",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:48:30",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -144,16 +144,8 @@
             "ID": 139249,
             "NOM": "WIMOK",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-10-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:20:25",
-            "ACRONYME": null
-        },
-        {
-            "ID": 139626,
-            "NOM": "ex-Copenhagen Wolves",
-            "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:50:47",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:12:59",
             "ACRONYME": null
         },
         {
@@ -168,8 +160,16 @@
             "ID": 139739,
             "NOM": "VOIT",
             "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:13:00",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139741,
+            "NOM": "KOMANDA",
+            "LOCALISATION": "NO",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:35:57",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:54:04",
             "ACRONYME": null
         }
     ],
@@ -180,21 +180,76 @@
                 "NOM": "WIMOK",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-10-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "23:20:25"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:12:59"
             },
-            "JOUEURS": []
-        },
-        {
-            "EQUIPE": {
-                "ID": 139626,
-                "NOM": "ex-Copenhagen Wolves",
-                "LOCALISATION": "",
-                "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-02",
-                "HEURE DE LA DERNIERE MODIFICATION": "17:50:47"
-            },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 42754,
+                    "PSEUDO": "BlocH",
+                    "ROLE": null,
+                    "PRENOM": "Oliver Bloch",
+                    "NOM": "Eriksen",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:12:59"
+                },
+                {
+                    "ID": 55141,
+                    "PSEUDO": "5tumble",
+                    "ROLE": null,
+                    "PRENOM": "Ruslan",
+                    "NOM": "Koltsov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:23:55"
+                },
+                {
+                    "ID": 64709,
+                    "PSEUDO": "rosiU",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:23:56"
+                },
+                {
+                    "ID": 65760,
+                    "PSEUDO": "KIRADODO",
+                    "ROLE": null,
+                    "PRENOM": "Dorian",
+                    "NOM": "Rouquette",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:12:59"
+                },
+                {
+                    "ID": 66017,
+                    "PSEUDO": "Olicsa",
+                    "ROLE": null,
+                    "PRENOM": "Oliver",
+                    "NOM": "Cramon",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:12:59"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -213,8 +268,85 @@
                 "NOM": "VOIT",
                 "LOCALISATION": "",
                 "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:13:00"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 57863,
+                    "PSEUDO": "impulse",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:23:57"
+                },
+                {
+                    "ID": 57900,
+                    "PSEUDO": "M4rdik",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "EE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:23:58"
+                },
+                {
+                    "ID": 62353,
+                    "PSEUDO": "X1on",
+                    "ROLE": null,
+                    "PRENOM": "Bohdan",
+                    "NOM": "Polishchuk",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:13:00"
+                },
+                {
+                    "ID": 65916,
+                    "PSEUDO": "milteg",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:23:59"
+                },
+                {
+                    "ID": 66453,
+                    "PSEUDO": "cacao",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "EE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:24:01"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139741,
+                "NOM": "KOMANDA",
+                "LOCALISATION": "NO",
+                "ACRONYME": null,
                 "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:35:57"
+                "HEURE DE LA DERNIERE MODIFICATION": "20:54:04"
             },
             "JOUEURS": []
         }

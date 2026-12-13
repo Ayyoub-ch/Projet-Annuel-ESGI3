@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1856038,
+        "NOM": "Grand_Final__XE_vs_SPE",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "08:09:07",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "10:15:42",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "10:20:40",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54119,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2334,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "08:09:08",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "08:48:02",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135281,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54120,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2157,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "09:00:01",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "09:35:59",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135281,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54121,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1701,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "09:47:21",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "10:15:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135281,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135281,
+            "NOM": "Xipto Esports",
+            "LOCALISATION": "PH",
+            "ACRONYME": "XE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:24:38"
+        },
+        {
+            "ID": 129076,
+            "NOM": "Sharper Esport",
+            "LOCALISATION": "TH",
+            "ACRONYME": "SPE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:24:36"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 135281
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 129076
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22580,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 135281,
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "10:20:48",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11263,
+        "NOM": "Pacific Kickoff: Southeast Asia - Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": 135281,
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "10:20:40"
+    }
+}

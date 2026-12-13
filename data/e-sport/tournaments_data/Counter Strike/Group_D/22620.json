@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-16",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-        "HEURE DE LA DERNIERE MODIFICATION": "13:37:27",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:28:30",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -33,9 +33,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": null,
-                "LANGUE": null,
-                "LIEN BRUTE": null
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
             }
         },
         {
@@ -58,9 +58,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": null,
-                "LANGUE": null,
-                "LIEN BRUTE": null
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
             }
         },
         {
@@ -83,9 +83,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": null,
-                "LANGUE": null,
-                "LIEN BRUTE": null
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
             }
         },
         {
@@ -108,9 +108,9 @@
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": null,
-                "LANGUE": null,
-                "LIEN BRUTE": null
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/draculancs"
             }
         }
     ],
@@ -135,8 +135,8 @@
             "ID": 139735,
             "NOM": "Aimclub Academy",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "12:02:51",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:28:04",
             "ACRONYME": "AA"
         }
     ],
@@ -301,10 +301,76 @@
                 "NOM": "Aimclub Academy",
                 "LOCALISATION": "",
                 "ACRONYME": "AA",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-                "HEURE DE LA DERNIERE MODIFICATION": "12:02:51"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:28:04"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 31990,
+                    "PSEUDO": "warbringer",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": false,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:28:10"
+                },
+                {
+                    "ID": 50058,
+                    "PSEUDO": "Bogi",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:28:04"
+                },
+                {
+                    "ID": 57758,
+                    "PSEUDO": "Yoghi",
+                    "ROLE": null,
+                    "PRENOM": "Arba",
+                    "NOM": "Ionut",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:28:04"
+                },
+                {
+                    "ID": 69356,
+                    "PSEUDO": "Danielovski",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:28:04"
+                },
+                {
+                    "ID": 69357,
+                    "PSEUDO": "k1DU",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:28:04"
+                }
+            ]
         }
     ],
     "LIGUE": {
