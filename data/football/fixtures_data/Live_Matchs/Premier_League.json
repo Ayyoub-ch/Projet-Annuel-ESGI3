@@ -1,242 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1557515,
-            "ARBITRE": "Samuel Barrott",
+            "ID": 1607353,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29951610
+            "DATE": "2026-12-13",
+            "HEURE": "07:00:00",
+            "HORODATAGE": 29952420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 555,
-            "NOM": "Etihad Stadium",
-            "VILLE": "Manchester"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 3,
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 39,
+            "ID": 380,
             "NOM": "Premier League",
-            "PAYS": "England",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 15",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 50,
-                "NOM": "Manchester City",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 49,
-                "NOM": "Chelsea",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1645719,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
-        },
-        "STADE": {
-            "ID": 1549,
-            "NOM": "Aleppo International Stadium",
-            "VILLE": "Aleppo"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 71,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 425,
-            "NOM": "Premier League",
-            "PAYS": "Syria",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 9",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 8019,
-                "NOM": "Al Ittihad",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 9115,
-                "NOM": "Hottin",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1648816,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:30:00",
-            "HORODATAGE": 29951550
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29951550,
-            "DEUXIEME PERIODE": 29951610
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 47,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 393,
-            "NOM": "Premier League",
-            "PAYS": "Malta",
-            "SAISON": 2026,
-            "TOUR": "First Stage - Play Out - 16",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 16533,
-                "NOM": "Birzebbuga",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 4622,
-                "NOM": "Zabbar St. Patrick",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 2
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 2
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1622676,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:35:00",
-            "HORODATAGE": 29951555
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 1
-        },
-        "LIGUE": {
-            "ID": 330,
-            "NOM": "Premier League",
-            "PAYS": "Kuwait",
+            "PAYS": "Hong-Kong",
             "SAISON": 2026,
             "TOUR": "Regular Season - 11",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3538,
-                "NOM": "Al Salmiyah",
+                "ID": 4471,
+                "NOM": "Shatin",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3537,
-                "NOM": "Al Qadsia",
+                "ID": 4456,
+                "NOM": "Southern District",
                 "VAINQUEUR": null
             }
         },

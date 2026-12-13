@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1632133,
+            "ID": 1632136,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
-            "HEURE": "08:00:00",
-            "HORODATAGE": 29949600
+            "DATE": "2026-12-13",
+            "HEURE": "06:00:00",
+            "HORODATAGE": 29952360
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Wanderers Football Park ",
-            "VILLE": "Sydney"
+            "ID": 20806,
+            "NOM": "Polytec Stadium",
+            "VILLE": "Gosford"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 77,
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1974,
-                "NOM": "Western Sydney Wanderers W",
+                "ID": 22292,
+                "NOM": "Central Coast Mariners W",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 1975,
-                "NOM": "Newcastle Jets FC W",
+                "ID": 1973,
+                "NOM": "Brisbane Roar FC W",
                 "VAINQUEUR": true
             }
         },

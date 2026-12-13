@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1639401,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-13",
+            "HEURE": "07:00:00",
+            "HORODATAGE": 29952420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 5732,
+            "NOM": "Taipei Municipal Stadium",
+            "VILLE": "Taipei"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 3,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 589,
+            "NOM": "Taiwan Football Premier League",
+            "PAYS": "Chinese-Taipei",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 10",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8028,
+                "NOM": "Hang Yuen",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28419,
+                "NOM": "Kaohsiung",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
