@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654466,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-13",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29953260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29953260,
+            "DEUXIEME PERIODE": 29953320
+        },
+        "STADE": {
+            "ID": 787,
+            "NOM": "Estadio Yankel Rosenthal",
+            "VILLE": "San Pedro Sula"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 234,
+            "NOM": "Liga Nacional",
+            "PAYS": "Honduras",
+            "SAISON": 2026,
+            "TOUR": "Apertura - Semi-finals",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1050,
+                "NOM": "CD Marathon",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1055,
+                "NOM": "CD Motagua",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

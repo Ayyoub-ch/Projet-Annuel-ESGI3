@@ -1,49 +1,49 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653509,
-            "ARBITRE": "David Gomez",
+            "ID": 1654322,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-10",
-            "HEURE": "02:00:00",
-            "HORODATAGE": 29947800
+            "DATE": "2026-12-13",
+            "HEURE": "22:00:00",
+            "HORODATAGE": 29953320
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 393,
-            "NOM": "Estadio Alejandro Morera Soto",
-            "VILLE": "Alajuela"
+            "ID": 1230,
+            "NOM": "Estadio Alejandro Villanueva",
+            "VILLE": "Lima"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 83,
-            "EXTRAT": null
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
         },
         "LIGUE": {
-            "ID": 162,
+            "ID": 281,
             "NOM": "Primera División",
-            "PAYS": "Costa-Rica",
+            "PAYS": "Peru",
             "SAISON": 2026,
-            "TOUR": "Apertura - Semi-finals",
+            "TOUR": "Final",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 822,
-                "NOM": "LD Alajuelense",
-                "VAINQUEUR": true
+                "ID": 2553,
+                "NOM": "Alianza Lima",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 816,
-                "NOM": "Deportivo Saprissa",
-                "VAINQUEUR": false
+                "ID": 2540,
+                "NOM": "Universitario",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 0,
             "VISITEURS": 0
         },
         "SCORES": {

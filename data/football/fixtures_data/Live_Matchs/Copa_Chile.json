@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1656653,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-13",
+            "HEURE": "21:00:00",
+            "HORODATAGE": 29953260
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29953260,
+            "DEUXIEME PERIODE": 29953320
+        },
+        "STADE": {
+            "ID": 337,
+            "NOM": "Estadio El Teniente",
+            "VILLE": "Rancagua"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 83,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 267,
+            "NOM": "Copa Chile",
+            "PAYS": "Chile",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2315,
+                "NOM": "Colo Colo",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2323,
+                "NOM": "Universidad de Chile",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
