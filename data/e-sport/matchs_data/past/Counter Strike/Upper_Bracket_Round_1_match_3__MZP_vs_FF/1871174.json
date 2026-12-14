@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1871174,
+        "NOM": "Upper_Bracket_Round_1_match_3__MZP_vs_FF",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "14:09:21",
+        "DATE DE FIN": "2026-12-14",
+        "HEURE DE FIN": "17:11:36",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "08:17:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242518,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3953,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "14:09:25",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "15:15:19",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135474,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242519,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2732,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "15:33:18",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "16:18:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129440,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242520,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2186,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "16:35:10",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "17:11:37",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129440,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129440,
+            "NOM": "Metizport",
+            "LOCALISATION": "NO",
+            "ACRONYME": "MZP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:23:57"
+        },
+        {
+            "ID": 135474,
+            "NOM": "Fire Flux Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:24:13"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129440
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 135474
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22643,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "00:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "16:38:44",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11284,
+        "NOM": "Europe Finals season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "00:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "08:17:46"
+    }
+}

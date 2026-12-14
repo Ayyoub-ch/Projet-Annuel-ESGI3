@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872319,
+        "NOM": "LVLUP_vs_4P",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "11:57:18",
+        "DATE DE FIN": "2026-12-14",
+        "HEURE DE FIN": "14:01:57",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742613,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2193,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "11:57:19",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "12:49:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135855,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742614,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2485,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "13:00:26",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "14:01:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135855,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 1948,
+            "NOM": "Level UP",
+            "LOCALISATION": "RS",
+            "ACRONYME": "LVLUP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:06:20"
+        },
+        {
+            "ID": 135855,
+            "NOM": "4Pirates",
+            "LOCALISATION": "RU",
+            "ACRONYME": "4P",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:30:24"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 1948
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135855
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22650,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-25",
+        "HEURE DE FIN": "11:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "16:20:28",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5425,
+        "NOM": "CIS Battle",
+        "DATE DE MODIFICATION": "2025-07-30",
+        "HEURE DE MODIFICATION": "08:04:34"
+    },
+    "SERIE": {
+        "ID": 11290,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30"
+    }
+}

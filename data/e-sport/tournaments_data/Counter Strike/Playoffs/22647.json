@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-21",
         "HEURE DE FIN": "03:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-        "HEURE DE LA DERNIERE MODIFICATION": "13:58:12",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:12:51",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -164,8 +164,350 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 126709,
+            "NOM": "9z",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:12:19",
+            "ACRONYME": "9z"
+        },
+        {
+            "ID": 135468,
+            "NOM": "ShindeN",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:12:20",
+            "ACRONYME": "SHIN"
+        },
+        {
+            "ID": 139752,
+            "NOM": "PAPAGAIO",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:12:21",
+            "ACRONYME": "PPG"
+        },
+        {
+            "ID": 139754,
+            "NOM": "LA FALCONETA",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:12:50",
+            "ACRONYME": "LFC"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126709,
+                "NOM": "9z",
+                "LOCALISATION": "AR",
+                "ACRONYME": "9z",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 28854,
+                    "PSEUDO": "max",
+                    "ROLE": null,
+                    "PRENOM": "Maximiliano",
+                    "NOM": "Gonzalez",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-06-15",
+                    "NATIONALITE": "UY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:14"
+                },
+                {
+                    "ID": 30395,
+                    "PSEUDO": "luchov",
+                    "ROLE": null,
+                    "PRENOM": "Luciano",
+                    "NOM": "Herrera",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-05-11",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                },
+                {
+                    "ID": 34000,
+                    "PSEUDO": "dgt",
+                    "ROLE": null,
+                    "PRENOM": "Franco Manuel",
+                    "NOM": "Garcia Cabrera",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-05-12",
+                    "NATIONALITE": "UY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:18"
+                },
+                {
+                    "ID": 34675,
+                    "PSEUDO": "history",
+                    "ROLE": null,
+                    "PRENOM": "Allan",
+                    "NOM": "Lawrenz Santi Botton",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-06-08",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                },
+                {
+                    "ID": 37982,
+                    "PSEUDO": "HUASOPEEK",
+                    "ROLE": null,
+                    "PRENOM": "Matías",
+                    "NOM": "Ibañez",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-29",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 135468,
+                "NOM": "ShindeN",
+                "LOCALISATION": "AR",
+                "ACRONYME": "SHIN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:12:20"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 25449,
+                    "PSEUDO": "tom1jed",
+                    "ROLE": null,
+                    "PRENOM": "Tomas",
+                    "NOM": "Rivero",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-11-14",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:20"
+                },
+                {
+                    "ID": 30987,
+                    "PSEUDO": "abizz",
+                    "ROLE": null,
+                    "PRENOM": "Matias",
+                    "NOM": "Muñiz Cusi",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-01",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                },
+                {
+                    "ID": 34606,
+                    "PSEUDO": "ivz",
+                    "ROLE": null,
+                    "PRENOM": "Ivan",
+                    "NOM": "Quintana",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-22",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:20"
+                },
+                {
+                    "ID": 35902,
+                    "PSEUDO": "naz",
+                    "ROLE": null,
+                    "PRENOM": "Nazareno",
+                    "NOM": "Romero",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-06-04",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:20"
+                },
+                {
+                    "ID": 58143,
+                    "PSEUDO": "FraGuTy",
+                    "ROLE": null,
+                    "PRENOM": "Lautaro Agustin",
+                    "NOM": " Morales Gomez",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:20"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139752,
+                "NOM": "PAPAGAIO",
+                "LOCALISATION": "",
+                "ACRONYME": "PPG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 31815,
+                    "PSEUDO": "TIKO",
+                    "ROLE": null,
+                    "PRENOM": "Lautaro",
+                    "NOM": "Thöle",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 49695,
+                    "PSEUDO": "pegin",
+                    "ROLE": null,
+                    "PRENOM": "Hernán",
+                    "NOM": "Roca",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 51458,
+                    "PSEUDO": "maaxg",
+                    "ROLE": null,
+                    "PRENOM": "Enzo Maximiliano",
+                    "NOM": "Gimenez",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 60636,
+                    "PSEUDO": "AGL",
+                    "ROLE": null,
+                    "PRENOM": "Angel ",
+                    "NOM": "Lopez",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 63938,
+                    "PSEUDO": "nikito",
+                    "ROLE": null,
+                    "PRENOM": "Nicolás",
+                    "NOM": "Fernandez",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139754,
+                "NOM": "LA FALCONETA",
+                "LOCALISATION": "",
+                "ACRONYME": "LFC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:12:50"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 69363,
+                    "PSEUDO": "juanch1",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 69364,
+                    "PSEUDO": "KING",
+                    "ROLE": null,
+                    "PRENOM": "Emanuel",
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 69365,
+                    "PSEUDO": "meka",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 69387,
+                    "PSEUDO": "Rodrii",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:50"
+                },
+                {
+                    "ID": 69388,
+                    "PSEUDO": "snk.",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:12:50"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "Punto Gamers Cup",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
