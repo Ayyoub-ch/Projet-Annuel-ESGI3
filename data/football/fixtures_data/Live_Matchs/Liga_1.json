@@ -1,54 +1,54 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1622866,
+            "ID": 1622876,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-09",
-            "HEURE": "12:00:00",
-            "HORODATAGE": 29946960
+            "DATE": "2026-12-14",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29953950
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29953950,
+            "DEUXIEME PERIODE": 29954010
         },
         "STADE": {
             "ID": null,
-            "NOM": "PTIK Stadium",
-            "VILLE": "Jakarta"
+            "NOM": "Utama Sport Center Kelapa Dua",
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 43,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
         },
         "LIGUE": {
             "ID": 274,
             "NOM": "Liga 1",
             "PAYS": "Indonesia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2443,
-                "NOM": "Bhayangkara FC",
-                "VAINQUEUR": true
+                "ID": 4244,
+                "NOM": "Persita",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 26645,
-                "NOM": "Garudayaksa",
-                "VAINQUEUR": false
+                "ID": 2443,
+                "NOM": "Bhayangkara FC",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -67,55 +67,55 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1622867,
+            "ID": 1622877,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-09",
-            "HEURE": "12:00:00",
-            "HORODATAGE": 29946960
+            "DATE": "2026-12-14",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29953950
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29953950,
+            "DEUXIEME PERIODE": 29954010
         },
         "STADE": {
-            "ID": 835,
-            "NOM": "Gelora Bung Tomo",
-            "VILLE": "Surabaya"
+            "ID": null,
+            "NOM": "Mandala Krida Stadium",
+            "VILLE": "Yogyakarta"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 43,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 3
         },
         "LIGUE": {
             "ID": 274,
             "NOM": "Liga 1",
             "PAYS": "Indonesia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2446,
-                "NOM": "Persebaya Surabaya",
-                "VAINQUEUR": false
+                "ID": 4235,
+                "NOM": "PSIM Yogyakarta",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 17902,
-                "NOM": "Dewa United",
-                "VAINQUEUR": true
+                "ID": 2438,
+                "NOM": "Arema FC",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 2,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

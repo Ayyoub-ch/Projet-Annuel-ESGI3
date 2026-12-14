@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1646645,
+            "ID": 1646649,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29945580
+            "DATE": "2026-12-14",
+            "HEURE": "09:30:00",
+            "HORODATAGE": 29954010
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29945580,
-            "DEUXIEME PERIODE": 29945640
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
-            "NOM": "EMS Stadium",
-            "VILLE": "Kozhikode"
+            "NOM": "Vidyadhar Nagar Stadium",
+            "VILLE": "Jaipur"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
-            "EXTRAT": 6
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
         },
         "LIGUE": {
             "ID": 324,
             "NOM": "I-League",
             "PAYS": "India",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 7",
+            "TOUR": "Regular Season - 8",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3464,
-                "NOM": "Gokulam",
+                "ID": 18009,
+                "NOM": "Rajasthan United",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 3469,
-                "NOM": "Real Kashmir",
+                "ID": 15748,
+                "NOM": "Bengaluru United",
                 "VAINQUEUR": true
             }
         },
