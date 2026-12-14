@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1832166,
+        "NOM": "Semifinal_1__ENVY_vs_INF",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "14:09:12",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "17:17:25",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241206,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3080,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "14:09:14",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "15:00:35",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3222,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241207,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3669,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "15:18:22",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "16:19:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127976,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241208,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2593,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "16:34:12",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "17:17:25",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3222,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 3222,
+            "NOM": "Envy",
+            "LOCALISATION": "US",
+            "ACRONYME": "ENVY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:07:40"
+        },
+        {
+            "ID": 127976,
+            "NOM": "Infinite",
+            "LOCALISATION": "RO",
+            "ACRONYME": "INF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:24:48"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 3222
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 127976
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22531,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "25000 United States Dollar",
+        "VAINQUEUR": 135673,
+        "DATE DE DEBUT": "2026-12-10",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:14:39",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11238,
+        "NOM": "Series #16 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-01",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-11-23",
+        "HEURE DE MODIFICATION": "22:01:59"
+    }
+}

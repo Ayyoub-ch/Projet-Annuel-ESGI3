@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1834903,
+        "NOM": "Upper_bracket_final__FAZE.V_vs_TOR",
+        "JEU VIDEO": "Call of Duty",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "20:22:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "21:51:31",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 10086,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 492,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "20:22:00",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "20:30:13",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10087,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 610,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "20:43:04",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "20:53:14",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10088,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2270,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "20:59:35",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "21:37:25",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137601,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 10089,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 562,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "21:42:09",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "21:51:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137602,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137602,
+            "NOM": "FaZe Vegas",
+            "LOCALISATION": "US",
+            "ACRONYME": "FAZE.V",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:03"
+        },
+        {
+            "ID": 137601,
+            "NOM": "Toronto KOI",
+            "LOCALISATION": "CA",
+            "ACRONYME": "TOR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:50:01"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 137602
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 137601
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22537,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": 137602,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "01:42:07",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4304,
+        "NOM": "Call of Duty League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:37:01"
+    },
+    "SERIE": {
+        "ID": 11239,
+        "NOM": "Kickoff Classic 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-03",
+        "HEURE DE MODIFICATION": "15:03:39"
+    }
+}

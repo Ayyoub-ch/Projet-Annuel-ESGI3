@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1836968,
+        "NOM": "Round_5__FW_vs_ONE",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "12:46:41",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "16:16:08",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19841,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2354,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "12:46:41",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "13:25:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133968,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19842,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2140,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "13:35:07",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "14:10:48",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133968,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19843,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1561,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "14:27:26",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "14:53:28",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133857,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19844,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2073,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "15:05:44",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "15:40:18",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133857,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19845,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1377,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "15:53:11",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "16:16:08",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133857,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133968,
+            "NOM": "WANIN Flash Wolves",
+            "LOCALISATION": "TW",
+            "ACRONYME": "FW",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-11-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:00:43"
+        },
+        {
+            "ID": 133857,
+            "NOM": "ONE Team",
+            "LOCALISATION": "TW",
+            "ACRONYME": "ONE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:41:57"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133968
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 133857
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22544,
+        "NOM": "Group Stage",
+        "TYPE": "offline",
+        "PAYS": "VN",
+        "REGION": "ASIA",
+        "TIER": "b",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "16:16:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5168,
+        "NOM": "Arena of Valor International Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:04:27"
+    },
+    "SERIE": {
+        "ID": 11242,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00"
+    }
+}

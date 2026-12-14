@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1871762,
+        "NOM": "Decider_Match__SHIN_vs_LFC",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:11:36",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "20:17:17",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "13:57:34",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242631,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1483,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "19:11:36",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "19:36:20",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135468,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242632,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1699,
+            "DATE DE DEBUT DE PARTIE": "2026-12-13",
+            "HEURE DE DEBUT DE PARTIE": "19:48:58",
+            "DATE DE FIN DE PARTIE": "2026-12-13",
+            "HEURE DE FIN DE PARTIE": "20:17:18",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135468,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135468,
+            "NOM": "ShindeN",
+            "LOCALISATION": "AR",
+            "ACRONYME": "SHIN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+        },
+        {
+            "ID": 139754,
+            "NOM": "LA FALCONETA",
+            "LOCALISATION": "",
+            "ACRONYME": "LFC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:53:15"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135468
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139754
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22646,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "SA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "20:17:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "20:47:21",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5593,
+        "NOM": "Punto Gamers Cup",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "13:39:27"
+    },
+    "SERIE": {
+        "ID": 11286,
+        "NOM": "Closed Qualifier season 2 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "03:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "13:57:34"
+    }
+}

@@ -1,0 +1,229 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22646,
+        "NOM": "Group_B",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-13",
+        "HEURE DE FIN": "20:17:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "20:47:21",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Decider Match: SHIN vs LFC",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-13",
+            "HEURE PRÉVUE": "19:00:00",
+            "DATE DE DEBUT": "2026-12-13",
+            "HEURE DE DEBUT": "2026-12-13",
+            "DATE DE FIN": "2026-12-13",
+            "HEURE DE FIN": "2026-12-13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:48:10",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-punto-gamers-cup-2026-group-b",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "es",
+                "LIEN BRUTE": "https://www.twitch.tv/juaanch1"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 135468,
+            "NOM": "ShindeN",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:53:14",
+            "ACRONYME": "SHIN"
+        },
+        {
+            "ID": 139754,
+            "NOM": "LA FALCONETA",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:53:15",
+            "ACRONYME": "LFC"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 135468,
+                "NOM": "ShindeN",
+                "LOCALISATION": "AR",
+                "ACRONYME": "SHIN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 25449,
+                    "PSEUDO": "tom1jed",
+                    "ROLE": null,
+                    "PRENOM": "Tomas",
+                    "NOM": "Rivero",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-11-14",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:12"
+                },
+                {
+                    "ID": 30987,
+                    "PSEUDO": "abizz",
+                    "ROLE": null,
+                    "PRENOM": "Matias",
+                    "NOM": "Muñiz Cusi",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-01",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 34606,
+                    "PSEUDO": "ivz",
+                    "ROLE": null,
+                    "PRENOM": "Ivan",
+                    "NOM": "Quintana",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-22",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 35902,
+                    "PSEUDO": "naz",
+                    "ROLE": null,
+                    "PRENOM": "Nazareno",
+                    "NOM": "Romero",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-06-04",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 58143,
+                    "PSEUDO": "FraGuTy",
+                    "ROLE": null,
+                    "PRENOM": "Lautaro Agustin",
+                    "NOM": " Morales Gomez",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139754,
+                "NOM": "LA FALCONETA",
+                "LOCALISATION": "",
+                "ACRONYME": "LFC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:53:15"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 69363,
+                    "PSEUDO": "juanch1",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 69364,
+                    "PSEUDO": "KING",
+                    "ROLE": null,
+                    "PRENOM": "Emanuel",
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 69365,
+                    "PSEUDO": "meka",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:15"
+                },
+                {
+                    "ID": 69366,
+                    "PSEUDO": "sNk.",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BF",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                },
+                {
+                    "ID": 69367,
+                    "PSEUDO": "L4CER",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:53:14"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Punto Gamers Cup",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:39:27"
+    },
+    "SERIE": {
+        "NOM": "Closed Qualifier season 2 2026",
+        "ANNEE": 2026,
+        "SAISON": "2",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:57:34",
+        "ID DU VAINQUEUR": null
+    }
+}

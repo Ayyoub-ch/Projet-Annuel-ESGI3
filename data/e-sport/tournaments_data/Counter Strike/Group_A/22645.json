@@ -1,0 +1,339 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22645,
+        "NOM": "Group_A",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:38:03",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "PPG vs VSC",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-13",
+            "HEURE PRÉVUE": "19:00:00",
+            "DATE DE DEBUT": "2026-12-13",
+            "HEURE DE DEBUT": "2026-12-13",
+            "DATE DE FIN": "2026-12-13",
+            "HEURE DE FIN": "2026-12-13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:48:37",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-punto-gamers-cup-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "es",
+                "LIEN BRUTE": "https://www.twitch.tv/puntogamers_"
+            }
+        },
+        {
+            "NOM": "Winners' Match: 9z vs PPG",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-13",
+            "HEURE PRÉVUE": "21:10:00",
+            "DATE DE DEBUT": "2026-12-13",
+            "HEURE DE DEBUT": "2026-12-13",
+            "DATE DE FIN": "2026-12-13",
+            "HEURE DE FIN": "2026-12-13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:38:03",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-punto-gamers-cup-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "es",
+                "LIEN BRUTE": "https://www.twitch.tv/puntogamers_"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 126709,
+            "NOM": "9z",
+            "LOCALISATION": "AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:48:04",
+            "ACRONYME": "9z"
+        },
+        {
+            "ID": 139752,
+            "NOM": "PAPAGAIO",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:48:04",
+            "ACRONYME": "PPG"
+        },
+        {
+            "ID": 139753,
+            "NOM": " Villa San Carlos Team",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:48:04",
+            "ACRONYME": "VSC"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126709,
+                "NOM": "9z",
+                "LOCALISATION": "AR",
+                "ACRONYME": "9z",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 21430,
+                    "PSEUDO": "meyern",
+                    "ROLE": null,
+                    "PRENOM": "Ignacio",
+                    "NOM": "Meyer",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-09-10",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 28854,
+                    "PSEUDO": "max",
+                    "ROLE": null,
+                    "PRENOM": "Maximiliano",
+                    "NOM": "Gonzalez",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-06-15",
+                    "NATIONALITE": "UY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:03"
+                },
+                {
+                    "ID": 30395,
+                    "PSEUDO": "luchov",
+                    "ROLE": null,
+                    "PRENOM": "Luciano",
+                    "NOM": "Herrera",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-05-11",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:03"
+                },
+                {
+                    "ID": 34000,
+                    "PSEUDO": "dgt",
+                    "ROLE": null,
+                    "PRENOM": "Franco Manuel",
+                    "NOM": "Garcia Cabrera",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-05-12",
+                    "NATIONALITE": "UY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:03"
+                },
+                {
+                    "ID": 37982,
+                    "PSEUDO": "HUASOPEEK",
+                    "ROLE": null,
+                    "PRENOM": "Matías",
+                    "NOM": "Ibañez",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-29",
+                    "NATIONALITE": "CL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:47:59"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139752,
+                "NOM": "PAPAGAIO",
+                "LOCALISATION": "",
+                "ACRONYME": "PPG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 49695,
+                    "PSEUDO": "pegin",
+                    "ROLE": null,
+                    "PRENOM": "Hernán",
+                    "NOM": "Roca",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 51458,
+                    "PSEUDO": "maaxg",
+                    "ROLE": null,
+                    "PRENOM": "Enzo Maximiliano",
+                    "NOM": "Gimenez",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 60636,
+                    "PSEUDO": "AGL",
+                    "ROLE": null,
+                    "PRENOM": "Angel ",
+                    "NOM": "Lopez",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 63937,
+                    "PSEUDO": "nate",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:09"
+                },
+                {
+                    "ID": 63938,
+                    "PSEUDO": "nikito",
+                    "ROLE": null,
+                    "PRENOM": "Nicolás",
+                    "NOM": "Fernandez",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139753,
+                "NOM": " Villa San Carlos Team",
+                "LOCALISATION": "",
+                "ACRONYME": "VSC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 31820,
+                    "PSEUDO": "limi7",
+                    "ROLE": null,
+                    "PRENOM": "Martin",
+                    "NOM": "Miozzo",
+                    "AGE": 39,
+                    "DATE DE NAISSANCE": "1987-01-18",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 31853,
+                    "PSEUDO": "Pab1",
+                    "ROLE": null,
+                    "PRENOM": "Pablo",
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:12"
+                },
+                {
+                    "ID": 69360,
+                    "PSEUDO": "leov",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 69361,
+                    "PSEUDO": "keniz",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                },
+                {
+                    "ID": 69362,
+                    "PSEUDO": "octa.",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:48:04"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Punto Gamers Cup",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:39:27"
+    },
+    "SERIE": {
+        "NOM": "Closed Qualifier season 2 2026",
+        "ANNEE": 2026,
+        "SAISON": "2",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:57:34",
+        "ID DU VAINQUEUR": null
+    }
+}

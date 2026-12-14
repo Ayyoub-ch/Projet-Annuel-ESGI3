@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-20",
         "HEURE DE FIN": "12:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-        "HEURE DE LA DERNIERE MODIFICATION": "09:13:00",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:42:27",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,7 +16,7 @@
         {
             "NOM": "VOIT vs WIMOK",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -27,7 +27,7 @@
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:19:53",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:18:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -41,18 +41,18 @@
         {
             "NOM": "KOMANDA vs BALU TEAM",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-13",
-            "HEURE PRÉVUE": "11:30:00",
+            "HEURE PRÉVUE": "12:30:00",
             "DATE DE DEBUT": "2026-12-13",
             "HEURE DE DEBUT": "2026-12-13",
             "DATE DE FIN": "2026-12-13",
             "HEURE DE FIN": "2026-12-13",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:48:30",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:49:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Winners match: TBD vs TBD",
+            "NOM": "Winners match: VOIT vs KOMANDA",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-17",
             "DATE DE FIN": "2026-12-17",
             "HEURE DE FIN": "2026-12-17",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:22:59",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:49:52",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Elimination match: TBD vs TBD",
+            "NOM": "Elimination match: WIMOK vs BALU TEAM",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-17",
             "DATE DE FIN": "2026-12-17",
             "HEURE DE FIN": "2026-12-17",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:23:15",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:49:53",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-60-2026-group-c",
             "TIER": "d",
@@ -152,8 +152,8 @@
             "ID": 139738,
             "NOM": "BALU TEAM",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:03:15",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:42:27",
             "ACRONYME": null
         },
         {
@@ -168,8 +168,8 @@
             "ID": 139741,
             "NOM": "KOMANDA",
             "LOCALISATION": "NO",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:54:04",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:42:05",
             "ACRONYME": null
         }
     ],
@@ -257,10 +257,76 @@
                 "NOM": "BALU TEAM",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:03:15"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:42:27"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 67774,
+                    "PSEUDO": "shixiteo",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 67775,
+                    "PSEUDO": "wiselord",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:33"
+                },
+                {
+                    "ID": 67791,
+                    "PSEUDO": "Hammer",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 68245,
+                    "PSEUDO": "Donto",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 69358,
+                    "PSEUDO": "tentaxz",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:27"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -345,10 +411,76 @@
                 "NOM": "KOMANDA",
                 "LOCALISATION": "NO",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:54:04"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 35775,
+                    "PSEUDO": "sk1tt",
+                    "ROLE": null,
+                    "PRENOM": "Szymon",
+                    "NOM": "Rogoziński",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-27",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 41503,
+                    "PSEUDO": "klyrO",
+                    "ROLE": null,
+                    "PRENOM": "Gert",
+                    "NOM": "Truupõld",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-04-30",
+                    "NATIONALITE": "EE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 52759,
+                    "PSEUDO": "MadeInRed",
+                    "ROLE": null,
+                    "PRENOM": "Erikas",
+                    "NOM": "Musnikas",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "LT",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 61910,
+                    "PSEUDO": "kalyambys",
+                    "ROLE": null,
+                    "PRENOM": "Mykola",
+                    "NOM": "Skumin",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 62514,
+                    "PSEUDO": "majky",
+                    "ROLE": null,
+                    "PRENOM": "Lukas ",
+                    "NOM": "Mechacek",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                }
+            ]
         }
     ],
     "LIGUE": {
