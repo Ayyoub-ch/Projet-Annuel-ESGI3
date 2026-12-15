@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1868398,
+        "NOM": "Elimination_match__NXT_vs_TheChampionGG",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "11:38:55",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "13:03:10",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "20:29:58",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242454,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1886,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "11:38:55",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "12:10:21",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139314,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242455,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2218,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "12:26:12",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "13:03:11",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139314,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139736,
+            "NOM": "NEXT",
+            "LOCALISATION": "SE",
+            "ACRONYME": "NXT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:22:39"
+        },
+        {
+            "ID": 139314,
+            "NOM": "TheChampionGG",
+            "LOCALISATION": "UA",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:34:02"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139736
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139314
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22634,
+        "NOM": "Group A",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 139500,
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:48:23",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11280,
+        "NOM": "Season 60 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "20:29:58"
+    }
+}

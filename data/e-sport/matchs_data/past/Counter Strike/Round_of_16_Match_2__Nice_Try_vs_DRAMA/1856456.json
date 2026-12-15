@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1856456,
+        "NOM": "Round_of_16_Match_2__Nice_Try_vs_DRAMA",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "11:38:56",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "13:08:09",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "17:31:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241925,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1853,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "11:38:58",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "12:09:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139200,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241926,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2549,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "12:25:40",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "13:08:09",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139200,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139200,
+            "NOM": "Nice Try",
+            "LOCALISATION": "UA",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:20:35"
+        },
+        {
+            "ID": 138146,
+            "NOM": "Drama eSports",
+            "LOCALISATION": "",
+            "ACRONYME": "DRAMA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:20:36"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139200
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 138146
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22581,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "12:20:36",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4854,
+        "NOM": "European Pro League",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:34:11"
+    },
+    "SERIE": {
+        "ID": 11260,
+        "NOM": "Season 11 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-05",
+        "HEURE DE MODIFICATION": "17:31:46"
+    }
+}

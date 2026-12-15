@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1871219,
+        "NOM": "Upper_Bracket_Round_1_Match_3__FOR_vs_Borealis",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "19:02:30",
+        "DATE DE FIN": "2026-12-14",
+        "HEURE DE FIN": "21:34:25",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:04:11",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242607,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2873,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "19:02:30",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "19:50:24",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137953,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242608,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2770,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "20:06:31",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "20:52:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139750,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242609,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2503,
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "20:52:42",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "21:34:26",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137953,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137953,
+            "NOM": "Fortress",
+            "LOCALISATION": "DK",
+            "ACRONYME": "FOR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:04:02"
+        },
+        {
+            "ID": 139750,
+            "NOM": "Borealis",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:03:08"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137953
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139750
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22644,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "2500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "02:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:14:02",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11285,
+        "NOM": "Contenders #12 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "02:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:04:11"
+    }
+}

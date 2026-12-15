@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1874447,
+        "NOM": "FUT_vs_VK",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.09",
+            "current": false
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-14",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "22:36:45",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54268,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "15:00:00",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "15:35:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128578,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54269,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "15:45:00",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "16:30:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139758,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54270,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-14",
+            "HEURE DE DEBUT DE PARTIE": "16:35:00",
+            "DATE DE FIN DE PARTIE": "2026-12-14",
+            "HEURE DE FIN DE PARTIE": "17:00:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128578,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128578,
+            "NOM": "FUT Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FUT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:55:20"
+        },
+        {
+            "ID": 139758,
+            "NOM": "VESSENK",
+            "LOCALISATION": "TR",
+            "ACRONYME": "VK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:02:01"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 128578
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139758
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22654,
+        "NOM": "Group A",
+        "TYPE": "online/offline",
+        "PAYS": "TR",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 128578,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "07:02:01",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5202,
+        "NOM": "TESFED Turkish Cup",
+        "DATE DE MODIFICATION": "2024-04-18",
+        "HEURE DE MODIFICATION": "07:33:38"
+    },
+    "SERIE": {
+        "ID": 11292,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "22:36:45"
+    }
+}

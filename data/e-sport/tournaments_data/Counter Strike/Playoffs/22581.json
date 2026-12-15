@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-23",
         "HEURE DE FIN": "15:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-        "HEURE DE LA DERNIERE MODIFICATION": "10:29:59",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:20:36",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,7 +16,7 @@
         {
             "NOM": "Round of 16 Match 1: G1 vs G2.A",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -26,22 +26,22 @@
             "HEURE DE DEBUT": "2026-12-15",
             "DATE DE FIN": "2026-12-15",
             "HEURE DE FIN": "2026-12-15",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:03:06",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:48:46",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/eplcs_en"
+                "MAIN": false,
+                "LANGUE": "fi",
+                "LIEN BRUTE": "https://www.twitch.tv/titaanitv"
             }
         },
         {
             "NOM": "Round of 16 Match 2: Nice Try vs DRAMA",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -51,16 +51,16 @@
             "HEURE DE DEBUT": "2026-12-15",
             "DATE DE FIN": "2026-12-15",
             "HEURE DE FIN": "2026-12-15",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:03:47",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:11:26",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/eplcs_en"
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/icemo21"
             }
         },
         {
@@ -214,7 +214,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 1: TBD vs TBD",
+            "NOM": "Quarterfinal 1: G1 vs Nice Try",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -226,8 +226,8 @@
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-05",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:34:11",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:08:10",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
@@ -419,8 +419,8 @@
             "ID": 128519,
             "NOM": "GenOne",
             "LOCALISATION": "FR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:10:06",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:54:04",
             "ACRONYME": "G1"
         },
         {
@@ -475,8 +475,8 @@
             "ID": 138146,
             "NOM": "Drama eSports",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:10:15",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:20:36",
             "ACRONYME": "DRAMA"
         },
         {
@@ -491,8 +491,8 @@
             "ID": 139200,
             "NOM": "Nice Try",
             "LOCALISATION": "UA",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:10:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:20:35",
             "ACRONYME": null
         },
         {
@@ -527,8 +527,8 @@
                 "NOM": "GenOne",
                 "LOCALISATION": "FR",
                 "ACRONYME": "G1",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:10:06"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:54:04"
             },
             "JOUEURS": [
                 {
@@ -571,6 +571,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:05"
                 },
                 {
+                    "ID": 29805,
+                    "PSEUDO": "Ex3rcice",
+                    "ROLE": null,
+                    "PRENOM": "Pierre",
+                    "NOM": " Bulinge",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-02-04",
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:53:57"
+                },
+                {
                     "ID": 40697,
                     "PSEUDO": "Brooxsy",
                     "ROLE": null,
@@ -582,6 +595,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:06"
+                },
+                {
+                    "ID": 43963,
+                    "PSEUDO": "Chucky",
+                    "ROLE": null,
+                    "PRENOM": "Jordan ",
+                    "NOM": "Molnar",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:54:04"
                 },
                 {
                     "ID": 61362,
@@ -1066,8 +1092,8 @@
                 "NOM": "Drama eSports",
                 "LOCALISATION": "",
                 "ACRONYME": "DRAMA",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:10:15"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:20:36"
             },
             "JOUEURS": [
                 {
@@ -1095,6 +1121,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:15"
+                },
+                {
+                    "ID": 25658,
+                    "PSEUDO": "reiko",
+                    "ROLE": null,
+                    "PRENOM": "Kamil ",
+                    "NOM": "Cegiełko",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-09-04",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:20:36"
                 },
                 {
                     "ID": 30360,
@@ -1220,8 +1259,8 @@
                 "NOM": "Nice Try",
                 "LOCALISATION": "UA",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:10:16"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:20:35"
             },
             "JOUEURS": [
                 {
@@ -1247,8 +1286,8 @@
                     "DATE DE NAISSANCE": null,
                     "NATIONALITE": "UA",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-                    "HEURE DE LA DERNIERE MODIFICATION": "11:10:16"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:53:45"
                 },
                 {
                     "ID": 55996,
@@ -1275,6 +1314,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:16"
+                },
+                {
+                    "ID": 61691,
+                    "PSEUDO": "oNESTLY",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:20:35"
+                },
+                {
+                    "ID": 62276,
+                    "PSEUDO": "La1roN",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:20:35"
                 },
                 {
                     "ID": 67749,

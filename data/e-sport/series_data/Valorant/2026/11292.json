@@ -1,0 +1,74 @@
+{
+    "DONNEES GENERALES DE LA SERIE": {
+        "ID": 11292,
+        "NOM": "2026",
+        "JEU VIDEO": "Valorant",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:36:45",
+        "ANNEE": 2026,
+        "SAISON": null
+    },
+    "LIGUE": {
+        "ID": 5202,
+        "NOM": "TESFED Turkish Cup",
+        "DATE DE LA DERNIERE MODIFICATION": "2024-04-18",
+        "HEURE DE LA DERNIERE MODIFICATION": "07:33:38"
+    },
+    "TOURNOIS": [
+        {
+            "NOM": "Group A",
+            "TYPE": "online/offline",
+            "PAYS": "TR",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-14",
+            "HEURE DE DEBUT": "15:00:00",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "20:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:02:01",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-tesfed-turkish-cup-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Group B",
+            "TYPE": "online/offline",
+            "PAYS": "TR",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-15",
+            "HEURE DE DEBUT": "15:00:00",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "20:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:53:50",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "valorant-tesfed-turkish-cup-2026-group-b",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Playoffs",
+            "TYPE": "online/offline",
+            "PAYS": "TR",
+            "REGION": "EEU",
+            "DATE DE DEBUT": "2026-12-17",
+            "HEURE DE DEBUT": "14:30:00",
+            "DATE DE FIN": "2026-12-27",
+            "HEURE DE FIN": "21:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:57:12",
+            "PRIZEPOOL": "300,000 Turkish Lira",
+            "SLUG": "valorant-tesfed-turkish-cup-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        }
+    ]
+}
