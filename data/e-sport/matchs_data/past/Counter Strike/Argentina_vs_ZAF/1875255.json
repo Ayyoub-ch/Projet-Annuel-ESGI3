@@ -1,0 +1,103 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1875255,
+        "NOM": "Argentina_vs_ZAF",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 1,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:55:40",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "10:25:05",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242809,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1765,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "09:55:40",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "10:25:06",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 132209,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 132209,
+            "NOM": "Argentina",
+            "LOCALISATION": "AR",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:56:52"
+        },
+        {
+            "ID": 135787,
+            "NOM": "South Africa",
+            "LOCALISATION": "ZA",
+            "ACRONYME": "ZAF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:56:41"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 132209
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 135787
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22659,
+        "NOM": "Group B",
+        "TYPE": "offline",
+        "PAYS": "ID",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "11:54:31",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4648,
+        "NOM": "IESF World Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:46:20"
+    },
+    "SERIE": {
+        "ID": 11295,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46"
+    }
+}

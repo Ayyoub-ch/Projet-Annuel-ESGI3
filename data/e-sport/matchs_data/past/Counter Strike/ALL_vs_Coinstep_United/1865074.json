@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865074,
+        "NOM": "ALL_vs_Coinstep_United",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:04:28",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "10:39:35",
+        "DATE DE MODIFICATION": "2026-12-10",
+        "HEURE DE MODIFICATION": "07:22:05",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242097,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2602,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "09:04:28",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "09:47:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133725,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242098,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2059,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "10:05:16",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "10:39:36",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133725,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133725,
+            "NOM": "Alliance",
+            "LOCALISATION": "SE",
+            "ACRONYME": "ALL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:14:14"
+        },
+        {
+            "ID": 139293,
+            "NOM": "Coinstep United",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:14:16"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133725
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139293
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22614,
+        "NOM": "Group A",
+        "TYPE": "offline",
+        "PAYS": "SE",
+        "REGION": "WEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "20:16:58",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4874,
+        "NOM": "Svenska Cupen",
+        "DATE DE MODIFICATION": "2022-10-01",
+        "HEURE DE MODIFICATION": "14:14:32"
+    },
+    "SERIE": {
+        "ID": 11275,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-10",
+        "HEURE DE MODIFICATION": "07:22:05"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865395,
+        "NOM": "Decider_match__MNTE_vs_INF",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "15:30:58",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-10",
+        "HEURE DE MODIFICATION": "12:59:27",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242168,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3461,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "15:31:00",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "16:28:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127976,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242169,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2684,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "16:37:53",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "17:22:37",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131441,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242170,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "running",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "17:38:02",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 131441,
+            "NOM": "Monte",
+            "LOCALISATION": "UA",
+            "ACRONYME": "MNTE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:24:46"
+        },
+        {
+            "ID": 127976,
+            "NOM": "Infinite",
+            "LOCALISATION": "RO",
+            "ACRONYME": "INF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:24:48"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 131441
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 127976
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22624,
+        "NOM": "Group H",
+        "TYPE": "offline",
+        "PAYS": "RO",
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "11:45:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "18:30:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "19:31:21",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5427,
+        "NOM": "DraculaN",
+        "DATE DE MODIFICATION": "2025-08-17",
+        "HEURE DE MODIFICATION": "17:49:28"
+    },
+    "SERIE": {
+        "ID": 11276,
+        "NOM": "Season 8 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-10",
+        "HEURE DE MODIFICATION": "12:59:27"
+    }
+}

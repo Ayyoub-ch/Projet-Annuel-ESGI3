@@ -7,16 +7,16 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-17",
         "HEURE DE FIN": "23:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:13:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:06:53",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "KSM vs DUSTY",
+            "NOM": "MSC vs vsters",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-16",
             "DATE DE FIN": "2026-12-16",
             "HEURE DE FIN": "2026-12-16",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:55:05",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:07:13",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-epicbet-open-2-2026-group-b",
             "TIER": "d",
@@ -35,13 +35,13 @@
             "INFO DE STREAMING": {
                 "MAIN": true,
                 "LANGUE": "en",
-                "LIEN BRUTE": "https://www.twitch.tv/Epicbet1x2"
+                "LIEN BRUTE": "https://kick.com/cryck"
             }
         },
         {
-            "NOM": "MSC vs vsters",
+            "NOM": "KSM vs DUSTY",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -51,16 +51,16 @@
             "HEURE DE DEBUT": "2026-12-16",
             "DATE DE FIN": "2026-12-16",
             "HEURE DE FIN": "2026-12-16",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:55:06",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:15:50",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-epicbet-open-2-2026-group-b",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://www.twitch.tv/Epicbet1x2"
+                "MAIN": false,
+                "LANGUE": "fi",
+                "LIEN BRUTE": "https://www.twitch.tv/titaanitv"
             }
         },
         {
@@ -144,8 +144,8 @@
             "ID": 127911,
             "NOM": "MASONIC",
             "LOCALISATION": "DK",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:10:17",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:06:45",
             "ACRONYME": "MSC"
         },
         {
@@ -160,16 +160,16 @@
             "ID": 130733,
             "NOM": "KUUSAMO.gg",
             "LOCALISATION": "FI",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:10:09",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:06:15",
             "ACRONYME": "KSM"
         },
         {
             "ID": 138280,
             "NOM": "Västerås",
             "LOCALISATION": "SE",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:10:18",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:06:53",
             "ACRONYME": "vsters"
         }
     ],
@@ -180,8 +180,8 @@
                 "NOM": "MASONIC",
                 "LOCALISATION": "DK",
                 "ACRONYME": "MSC",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:10:17"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:06:45"
             },
             "JOUEURS": [
                 {
@@ -222,6 +222,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
                     "HEURE DE LA DERNIERE MODIFICATION": "21:10:16"
+                },
+                {
+                    "ID": 55886,
+                    "PSEUDO": "Viggo",
+                    "ROLE": null,
+                    "PRENOM": "Viktor",
+                    "NOM": "Simonsen",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:06:45"
                 },
                 {
                     "ID": 60790,
@@ -334,8 +347,8 @@
                 "NOM": "KUUSAMO.gg",
                 "LOCALISATION": "FI",
                 "ACRONYME": "KSM",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:10:09"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:06:15"
             },
             "JOUEURS": [
                 {
@@ -402,6 +415,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
                     "HEURE DE LA DERNIERE MODIFICATION": "21:10:09"
+                },
+                {
+                    "ID": 62924,
+                    "PSEUDO": "Lene",
+                    "ROLE": null,
+                    "PRENOM": "Lenni-Veikko",
+                    "NOM": "Lahtinen",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "FI",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:06:13"
+                },
+                {
+                    "ID": 69522,
+                    "PSEUDO": "Kala666",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:06:15"
                 }
             ]
         },
@@ -411,8 +450,8 @@
                 "NOM": "Västerås",
                 "LOCALISATION": "SE",
                 "ACRONYME": "vsters",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "21:10:18"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:06:53"
             },
             "JOUEURS": [
                 {
@@ -479,6 +518,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
                     "HEURE DE LA DERNIERE MODIFICATION": "21:10:18"
+                },
+                {
+                    "ID": 69523,
+                    "PSEUDO": "k0bra",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:06:53"
                 }
             ]
         }
