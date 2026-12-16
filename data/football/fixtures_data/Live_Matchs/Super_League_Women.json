@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1649572,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-16",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29957100
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29957100,
+            "DEUXIEME PERIODE": 29957160
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 82,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1243,
+            "NOM": "Super League Women",
+            "PAYS": "South-Africa",
+            "SAISON": 2026,
+            "TOUR": "Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 25376,
+                "NOM": "Mamelodi Sundowns W",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 28362,
+                "NOM": "University of Fort Hare W",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

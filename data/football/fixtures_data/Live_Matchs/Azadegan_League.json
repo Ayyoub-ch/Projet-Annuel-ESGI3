@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651166,
+            "ID": 1651174,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
+            "DATE": "2026-12-16",
             "HEURE": "13:45:00",
-            "HORODATAGE": 29944185
+            "HORODATAGE": 29957145
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -18,38 +18,38 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 27,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 4
         },
         "LIGUE": {
             "ID": 291,
             "NOM": "Azadegan League",
             "PAYS": "Iran",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 22890,
-                "NOM": "Shenavarsazi Qeshm",
-                "VAINQUEUR": false
+                "ID": 24800,
+                "NOM": "Naft Bandar Abbas",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 15541,
-                "NOM": "Havadar",
-                "VAINQUEUR": true
+                "ID": 22890,
+                "NOM": "Shenavarsazi Qeshm",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

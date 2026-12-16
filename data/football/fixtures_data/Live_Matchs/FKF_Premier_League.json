@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1629175,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-16",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29957100
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29957100,
+            "DEUXIEME PERIODE": 29957160
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 83,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 276,
+            "NOM": "FKF Premier League",
+            "PAYS": "Kenya",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 22231,
+                "NOM": "Nairobi United",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2472,
+                "NOM": "AFC Leopards",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

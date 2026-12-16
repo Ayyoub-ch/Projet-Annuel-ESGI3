@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1604089,
+            "ID": 1604097,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-08",
-            "HEURE": "14:50:00",
-            "HORODATAGE": 29945690
+            "DATE": "2026-12-16",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29957190
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "King Abdullah Sports City Stadium",
-            "VILLE": "Buraidah"
+            "ID": 22271,
+            "NOM": "Prince Abdullah bin Jalawi Stadium",
+            "VILLE": "Hasa"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 5,
+            "TEMPS ECOULE": 12,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Division 1",
             "PAYS": "Saudi-Arabia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2992,
-                "NOM": "Al Najma",
+                "ID": 2950,
+                "NOM": "Al-Adalah",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 2950,
-                "NOM": "Al-Adalah",
+                "ID": 2948,
+                "NOM": "Hajer",
                 "VAINQUEUR": false
             }
         },

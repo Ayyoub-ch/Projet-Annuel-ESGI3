@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1651285,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-16",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29957160
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3642,
+            "NOM": "Estadio Dr. Jose de Matos",
+            "VILLE": "Viana do Castelo"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 38,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 96,
+            "NOM": "Taça de Portugal",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Round of 16",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4809,
+                "NOM": "Vianense",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 245,
+                "NOM": "Mafra",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

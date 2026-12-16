@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654613,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-16",
+            "HEURE": "12:40:00",
+            "HORODATAGE": 29957080
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29957080,
+            "DEUXIEME PERIODE": 29957140
+        },
+        "STADE": {
+            "ID": 4025,
+            "NOM": "Seeb Stadium",
+            "VILLE": "Seeb"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 10
+        },
+        "LIGUE": {
+            "ID": 726,
+            "NOM": "Sultan Cup",
+            "PAYS": "Oman",
+            "SAISON": 2026,
+            "TOUR": "Quarter-finals",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7506,
+                "NOM": "Fanja",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2878,
+                "NOM": "Al Nasr",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

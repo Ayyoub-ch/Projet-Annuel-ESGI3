@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1630482,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-16",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29957190
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 12459,
+            "NOM": "Bayil Arena",
+            "VILLE": "Baku"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 11,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 418,
+            "NOM": "Birinci Dasta",
+            "PAYS": "Azerbaijan",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4199,
+                "NOM": "Səbail",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 22788,
+                "NOM": "Baku Sportinq",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
