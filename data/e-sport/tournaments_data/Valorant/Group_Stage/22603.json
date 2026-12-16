@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "18:00:00",
         "DATE DE FIN": "2026-12-18",
         "HEURE DE FIN": "03:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
-        "HEURE DE LA DERNIERE MODIFICATION": "09:39:58",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:59:29",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-17",
             "DATE DE FIN": "2026-12-17",
             "HEURE DE FIN": "2026-12-17",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:40:26",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:08:57",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-group-stage",
             "TIER": "c",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "TBD vs YFP",
+            "NOM": "Leones vs YFP",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-17",
             "DATE DE FIN": "2026-12-17",
             "HEURE DE FIN": "2026-12-17",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:40:26",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:59:42",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-group-stage",
             "TIER": "c",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "TBD vs ELE",
+            "NOM": "Leones vs ELE",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:40:26",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:59:48",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-group-stage",
             "TIER": "c",
@@ -105,6 +105,14 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
             "HEURE DE LA DERNIERE MODIFICATION": "09:36:30",
             "ACRONYME": "ELE"
+        },
+        {
+            "ID": 139641,
+            "NOM": "Leones",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:59:29",
+            "ACRONYME": null
         }
     ],
     "MEMBRES DE L'EQUIPE": [
@@ -259,6 +267,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
                     "HEURE DE LA DERNIERE MODIFICATION": "09:36:29"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139641,
+                "NOM": "Leones",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "22:59:29"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34532,
+                    "PSEUDO": "Virtyy",
+                    "ROLE": null,
+                    "PRENOM": "Leandro",
+                    "NOM": "Moreno",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-03",
+                    "NATIONALITE": "DO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:59:28"
+                },
+                {
+                    "ID": 38214,
+                    "PSEUDO": "Jow",
+                    "ROLE": null,
+                    "PRENOM": "Juan Camilo Preciado",
+                    "NOM": "Ordoñez",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-11-28",
+                    "NATIONALITE": "CO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:59:28"
+                },
+                {
+                    "ID": 42641,
+                    "PSEUDO": "Dragon",
+                    "ROLE": null,
+                    "PRENOM": "Jason",
+                    "NOM": "Carrillo",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:59:28"
+                },
+                {
+                    "ID": 53031,
+                    "PSEUDO": "Mephisto05",
+                    "ROLE": null,
+                    "PRENOM": "Dante Armenta",
+                    "NOM": "Garfias",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-20",
+                    "NATIONALITE": "MX",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:59:28"
+                },
+                {
+                    "ID": 64029,
+                    "PSEUDO": "Weegle",
+                    "ROLE": null,
+                    "PRENOM": "Brendan",
+                    "NOM": "Taylor",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-08-09",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "22:59:29"
                 }
             ]
         }

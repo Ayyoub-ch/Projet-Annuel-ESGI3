@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1859184,
+        "NOM": "Grand_final__9z_vs_Leones",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "20:04:36",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "22:48:34",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "07:13:34",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54139,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3803,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "20:04:39",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "21:08:03",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128968,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54140,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2158,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "21:17:42",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "21:53:41",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128968,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54141,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2631,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "22:04:43",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "22:48:34",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128968,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128968,
+            "NOM": "9z Team",
+            "LOCALISATION": "AR",
+            "ACRONYME": "9z",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-07",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:48:15"
+        },
+        {
+            "ID": 139641,
+            "NOM": "Leones",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:59:29"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 128968
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139641
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22589,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "BR",
+        "REGION": "SA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 128968,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "22:48:35",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4531,
+        "NOM": "VCT",
+        "DATE DE MODIFICATION": "2023-02-13",
+        "HEURE DE MODIFICATION": "19:07:55"
+    },
+    "SERIE": {
+        "ID": 11266,
+        "NOM": "Americas Kickoff - LATAM Final 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-16",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "07:13:34"
+    }
+}
