@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1603108,
+            "ID": 1657608,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-16",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29957190
+            "HEURE": "20:00:00",
+            "HORODATAGE": 29957520
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 22271,
-            "NOM": "Prince Abdullah bin Jalawi Stadium",
-            "VILLE": "Hasa"
+            "ID": 0,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 12,
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 307,
+            "ID": 591,
             "NOM": "Pro League",
-            "PAYS": "Saudi-Arabia",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
-            "CLASSEMENT EXISTANT": true
+            "PAYS": "Trinidad-And-Tobago",
+            "SAISON": 2027,
+            "TOUR": "Regular Season - 3",
+            "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2931,
-                "NOM": "Al-Fateh",
+                "ID": 8005,
+                "NOM": "Central",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 10509,
-                "NOM": "Al Kholood",
+                "ID": 28732,
+                "NOM": "Carnbee/Mt. Pleasant",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

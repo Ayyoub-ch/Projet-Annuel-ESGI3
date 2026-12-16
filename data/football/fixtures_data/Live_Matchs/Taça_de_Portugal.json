@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651285,
+            "ID": 1651286,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-16",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29957160
+            "HEURE": "20:45:00",
+            "HORODATAGE": 29957565
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29957565,
+            "DEUXIEME PERIODE": 29957625
         },
         "STADE": {
-            "ID": 3642,
-            "NOM": "Estadio Dr. Jose de Matos",
-            "VILLE": "Viana do Castelo"
+            "ID": 1293,
+            "NOM": "Estádio José Alvalade",
+            "VILLE": "Lisbon"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 38,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 71,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4809,
-                "NOM": "Vianense",
-                "VAINQUEUR": null
+                "ID": 228,
+                "NOM": "Sporting CP",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 245,
-                "NOM": "Mafra",
-                "VAINQUEUR": null
+                "ID": 4872,
+                "NOM": "Atlético CP",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 5,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 2,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
