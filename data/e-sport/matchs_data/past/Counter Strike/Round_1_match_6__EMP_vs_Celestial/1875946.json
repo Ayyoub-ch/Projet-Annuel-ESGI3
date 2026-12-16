@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1875946,
+        "NOM": "Round_1_match_6__EMP_vs_Celestial",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "02:30:00",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "04:30:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "14:26:04",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242843,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "02:30:00",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "03:10:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138421,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242844,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "03:20:00",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "04:00:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139204,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242845,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "04:10:00",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "04:30:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138421,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138421,
+            "NOM": "EMPIRE",
+            "LOCALISATION": "US",
+            "ACRONYME": "EMP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:25:20"
+        },
+        {
+            "ID": 139204,
+            "NOM": "Celestial",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:25:22"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138421
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139204
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22666,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "d",
+        "CASH PRIZE": "2500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "14:45:01",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5535,
+        "NOM": "NSTLGA League",
+        "DATE DE MODIFICATION": "2026-06-10",
+        "HEURE DE MODIFICATION": "14:39:35"
+    },
+    "SERIE": {
+        "ID": 11297,
+        "NOM": "Black Pearl Cup 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "14:26:04"
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "DONNEES GENERALES DE LA SERIE": {
+        "ID": 11299,
+        "NOM": "Stage_1",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+        "HEURE DE LA DERNIERE MODIFICATION": "22:52:37",
+        "ANNEE": 2026,
+        "SAISON": null
+    },
+    "LIGUE": {
+        "ID": 4253,
+        "NOM": "eXTREMESLAND",
+        "DATE DE LA DERNIERE MODIFICATION": "2023-12-22",
+        "HEURE DE LA DERNIERE MODIFICATION": "10:52:29"
+    },
+    "TOURNOIS": [
+        {
+            "NOM": "Group A",
+            "TYPE": "offline",
+            "PAYS": "CN",
+            "REGION": "ASIA",
+            "DATE DE DEBUT": "2026-12-16",
+            "HEURE DE DEBUT": "04:00:00",
+            "DATE DE FIN": "2026-12-16",
+            "HEURE DE FIN": "13:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:44:25",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-extremesland-cs-go-asia-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Group B",
+            "TYPE": "offline",
+            "PAYS": "CN",
+            "REGION": "ASIA",
+            "DATE DE DEBUT": "2026-12-17",
+            "HEURE DE DEBUT": "04:00:00",
+            "DATE DE FIN": "2026-12-17",
+            "HEURE DE FIN": "13:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:52:37",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-extremesland-cs-go-asia-2026-group-b",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        }
+    ]
+}

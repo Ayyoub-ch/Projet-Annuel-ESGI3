@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1871183,
+        "NOM": "Lower_Bracket_Round_1_Match_1__VLQ_vs_XMETA",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "14:04:28",
+        "DATE DE FIN": "2026-12-15",
+        "HEURE DE FIN": "17:21:01",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "08:17:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242545,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2898,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "14:04:31",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "14:52:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139443,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242546,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 4517,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "15:09:30",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "16:24:48",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139703,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242547,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2457,
+            "DATE DE DEBUT DE PARTIE": "2026-12-15",
+            "HEURE DE DEBUT DE PARTIE": "16:40:04",
+            "DATE DE FIN DE PARTIE": "2026-12-15",
+            "HEURE DE FIN DE PARTIE": "17:21:02",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139443,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139703,
+            "NOM": "VELQOR",
+            "LOCALISATION": "",
+            "ACRONYME": "VLQ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:42:30"
+        },
+        {
+            "ID": 139443,
+            "NOM": "XMETA",
+            "LOCALISATION": "RU",
+            "ACRONYME": "XMETA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:24:06"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139703
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139443
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22643,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "00:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "15:03:46",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4734,
+        "NOM": "ESL Challenger League",
+        "DATE DE MODIFICATION": "2022-01-19",
+        "HEURE DE MODIFICATION": "21:26:41"
+    },
+    "SERIE": {
+        "ID": 11284,
+        "NOM": "Europe Finals season 52 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "00:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "08:17:46"
+    }
+}

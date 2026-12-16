@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-23",
         "HEURE DE FIN": "15:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-        "HEURE DE LA DERNIERE MODIFICATION": "12:20:36",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+        "HEURE DE LA DERNIERE MODIFICATION": "02:42:20",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-16",
             "DATE DE FIN": "2026-12-16",
             "HEURE DE FIN": "2026-12-16",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:04:05",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:53:25",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Round of 16 Match 4: ex-INOX vs TBD",
+            "NOM": "Round of 16 Match 4: ex-INOX vs FF",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-16",
             "DATE DE FIN": "2026-12-16",
             "HEURE DE FIN": "2026-12-16",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:04:10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:44",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
@@ -164,7 +164,7 @@
             }
         },
         {
-            "NOM": "Round of 16 Match 7: ACE vs TBD",
+            "NOM": "Round of 16 Match 7: ACE vs NAVI.J",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -176,8 +176,8 @@
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:04:44",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:52",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
@@ -189,7 +189,7 @@
             }
         },
         {
-            "NOM": "Round of 16 Match 8: QUA vs TBD",
+            "NOM": "Round of 16 Match 8: QUA vs SPE",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -201,8 +201,8 @@
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:04:41",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:59",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "cs-go-european-pro-league-11-2026-playoffs",
             "TIER": "d",
@@ -416,6 +416,14 @@
     ],
     "EQUIPES": [
         {
+            "ID": 126491,
+            "NOM": "NAVI Junior",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:19",
+            "ACRONYME": "NAVI.J"
+        },
+        {
             "ID": 128519,
             "NOM": "GenOne",
             "LOCALISATION": "FR",
@@ -446,6 +454,14 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
             "HEURE DE LA DERNIERE MODIFICATION": "11:10:11",
             "ACRONYME": "G2.A"
+        },
+        {
+            "ID": 135474,
+            "NOM": "Fire Flux Esports",
+            "LOCALISATION": "TR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:16",
+            "ACRONYME": "FF"
         },
         {
             "ID": 135981,
@@ -518,9 +534,94 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
             "HEURE DE LA DERNIERE MODIFICATION": "11:10:18",
             "ACRONYME": "TLPR"
+        },
+        {
+            "ID": 139685,
+            "NOM": "Spectre Esports",
+            "LOCALISATION": "DK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:20",
+            "ACRONYME": "SPE"
         }
     ],
     "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126491,
+                "NOM": "NAVI Junior",
+                "LOCALISATION": "UA",
+                "ACRONYME": "NAVI.J",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 52021,
+                    "PSEUDO": "MahaR",
+                    "ROLE": null,
+                    "PRENOM": "Samuel",
+                    "NOM": "Horáček",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 52221,
+                    "PSEUDO": "FAZERY",
+                    "ROLE": null,
+                    "PRENOM": "David ",
+                    "NOM": "Procházka",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:18"
+                },
+                {
+                    "ID": 56072,
+                    "PSEUDO": "kodak",
+                    "ROLE": null,
+                    "PRENOM": "Nazar",
+                    "NOM": "Buchma",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:16"
+                },
+                {
+                    "ID": 61932,
+                    "PSEUDO": "skizzyee",
+                    "ROLE": null,
+                    "PRENOM": "Novica",
+                    "NOM": "Novkovikj",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "MK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 64352,
+                    "PSEUDO": "Katkame",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                }
+            ]
+        },
         {
             "EQUIPE": {
                 "ID": 128519,
@@ -852,6 +953,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:11"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 135474,
+                "NOM": "Fire Flux Esports",
+                "LOCALISATION": "TR",
+                "ACRONYME": "FF",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:42:16"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 29942,
+                    "PSEUDO": "Cizzx",
+                    "ROLE": null,
+                    "PRENOM": "Can",
+                    "NOM": "Pars",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-02-22",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:14"
+                },
+                {
+                    "ID": 46178,
+                    "PSEUDO": "Quality",
+                    "ROLE": null,
+                    "PRENOM": "Ali Furkan",
+                    "NOM": "Avcı",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:15"
+                },
+                {
+                    "ID": 60644,
+                    "PSEUDO": "zer0UKY",
+                    "ROLE": null,
+                    "PRENOM": "Ubeyde",
+                    "NOM": "Yalçin",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:16"
+                },
+                {
+                    "ID": 61349,
+                    "PSEUDO": "zemix",
+                    "ROLE": null,
+                    "PRENOM": "Semih",
+                    "NOM": "Baykara",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:16"
+                },
+                {
+                    "ID": 62034,
+                    "PSEUDO": "xEternaLxx",
+                    "ROLE": null,
+                    "PRENOM": "Eyüphan",
+                    "NOM": "Büken",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:15"
                 }
             ]
         },
@@ -1584,6 +1762,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "11:10:17"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139685,
+                "NOM": "Spectre Esports",
+                "LOCALISATION": "DK",
+                "ACRONYME": "SPE",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:42:20"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 44148,
+                    "PSEUDO": "anber",
+                    "ROLE": null,
+                    "PRENOM": "Andreas",
+                    "NOM": "Brandt",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 47153,
+                    "PSEUDO": "Skejs",
+                    "ROLE": null,
+                    "PRENOM": "Rasmus",
+                    "NOM": "Gleerup",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 54001,
+                    "PSEUDO": "sSen",
+                    "ROLE": null,
+                    "PRENOM": "Simon",
+                    "NOM": "Solnæs",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 55885,
+                    "PSEUDO": "bekker",
+                    "ROLE": null,
+                    "PRENOM": "Tobias",
+                    "NOM": "Bekker",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+                },
+                {
+                    "ID": 69139,
+                    "PSEUDO": "Golle",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:42:20"
                 }
             ]
         }

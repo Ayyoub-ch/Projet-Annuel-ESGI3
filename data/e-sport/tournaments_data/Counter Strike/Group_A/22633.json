@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-15",
         "HEURE DE FIN": "23:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:56:50",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:06:05",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -91,7 +91,7 @@
         {
             "NOM": "Elimination match: Þór vs LEO",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-15",
             "DATE DE FIN": "2026-12-15",
             "HEURE DE FIN": "2026-12-15",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:21:02",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:31:14",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-epicbet-open-2-2026-group-a",
             "TIER": "d",
@@ -114,20 +114,20 @@
             }
         },
         {
-            "NOM": "Decider match: KOMANDA vs TBD",
+            "NOM": "Decider match: KOMANDA vs LEO",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-15",
-            "HEURE PRÉVUE": "20:00:00",
+            "HEURE PRÉVUE": "20:10:00",
             "DATE DE DEBUT": "2026-12-15",
             "HEURE DE DEBUT": "2026-12-15",
             "DATE DE FIN": "2026-12-15",
             "HEURE DE FIN": "2026-12-15",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:56:50",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:43:33",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-epicbet-open-2-2026-group-a",
             "TIER": "d",
@@ -168,8 +168,8 @@
             "ID": 139741,
             "NOM": "KOMANDA",
             "LOCALISATION": "NO",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:12:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:06:05",
             "ACRONYME": null
         }
     ],
@@ -450,8 +450,8 @@
                 "NOM": "KOMANDA",
                 "LOCALISATION": "NO",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "17:12:16"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:06:05"
             },
             "JOUEURS": [
                 {
@@ -544,6 +544,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
                     "HEURE DE LA DERNIERE MODIFICATION": "12:42:05"
+                },
+                {
+                    "ID": 61910,
+                    "PSEUDO": "kalyambys",
+                    "ROLE": null,
+                    "PRENOM": "Mykola",
+                    "NOM": "Skumin",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:06:05"
                 }
             ]
         }
