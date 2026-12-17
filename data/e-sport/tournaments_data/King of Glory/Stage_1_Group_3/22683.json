@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "06:00:00",
         "DATE DE FIN": "2027-01-17",
         "HEURE DE FIN": "15:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-        "HEURE DE LA DERNIERE MODIFICATION": "22:52:01",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:30:06",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -394,48 +394,48 @@
             "ID": 129031,
             "NOM": "Douyu Gaming",
             "LOCALISATION": "CN",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:06:35",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:29:54",
             "ACRONYME": "DYG"
         },
         {
             "ID": 129035,
             "NOM": "Hero JiuJing",
             "LOCALISATION": "CN",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:49:35",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:29:57",
             "ACRONYME": "Hero"
         },
         {
             "ID": 129036,
             "NOM": "Kuaishou Gaming",
             "LOCALISATION": "CN",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:07:12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:29:59",
             "ACRONYME": "KSG"
         },
         {
             "ID": 129042,
             "NOM": "Team WE",
             "LOCALISATION": null,
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:54:20",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:30:01",
             "ACRONYME": "WE"
         },
         {
             "ID": 132753,
             "NOM": "Dragon Ranger Gaming",
             "LOCALISATION": "CN",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:51:19",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:30:04",
             "ACRONYME": "DRG"
         },
         {
             "ID": 134989,
             "NOM": "Qing Jiu Club",
             "LOCALISATION": "CN",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:11:25",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:30:06",
             "ACRONYME": "Q9"
         }
     ],
@@ -446,10 +446,115 @@
                 "NOM": "Douyu Gaming",
                 "LOCALISATION": "CN",
                 "ACRONYME": "DYG",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:06:35"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 34715,
+                    "PSEUDO": "JiuKu",
+                    "ROLE": "sup",
+                    "PRENOM": "Wang",
+                    "NOM": "Tao",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-01-15",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
+                },
+                {
+                    "ID": 34725,
+                    "PSEUDO": "QianC",
+                    "ROLE": "adc",
+                    "PRENOM": "Zhou",
+                    "NOM": "Yitao",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-02-07",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
+                },
+                {
+                    "ID": 34740,
+                    "PSEUDO": "YiQu",
+                    "ROLE": "mid",
+                    "PRENOM": "Zhou",
+                    "NOM": "Feng",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-22",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": false,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
+                },
+                {
+                    "ID": 34759,
+                    "PSEUDO": "XiangYu",
+                    "ROLE": "mid",
+                    "PRENOM": "Cai",
+                    "NOM": "Youqi",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-23",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:53"
+                },
+                {
+                    "ID": 49842,
+                    "PSEUDO": "ZhongYi",
+                    "ROLE": "jun",
+                    "PRENOM": "Chen",
+                    "NOM": "Jiahao",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2004-12-26",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:53"
+                },
+                {
+                    "ID": 49844,
+                    "PSEUDO": "XiaoLe",
+                    "ROLE": "top",
+                    "PRENOM": "Huang",
+                    "NOM": "Jiale",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-07-16",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:53"
+                },
+                {
+                    "ID": 62534,
+                    "PSEUDO": "LuoKong",
+                    "ROLE": null,
+                    "PRENOM": "Zhou ",
+                    "NOM": "Xirui",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-12",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
+                },
+                {
+                    "ID": 62536,
+                    "PSEUDO": "XiaoXuan",
+                    "ROLE": null,
+                    "PRENOM": "Sheng",
+                    "NOM": "Wang ",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-02-24",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:51"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -457,10 +562,115 @@
                 "NOM": "Hero JiuJing",
                 "LOCALISATION": "CN",
                 "ACRONYME": "Hero",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:49:35"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:29:57"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 34755,
+                    "PSEUDO": "ChenChen",
+                    "ROLE": null,
+                    "PRENOM": "Wang",
+                    "NOM": "Chen",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:54"
+                },
+                {
+                    "ID": 37307,
+                    "PSEUDO": "Yaodao",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                },
+                {
+                    "ID": 37309,
+                    "PSEUDO": "Tanran",
+                    "ROLE": "top",
+                    "PRENOM": "Linwei",
+                    "NOM": "Sun",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-20",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                },
+                {
+                    "ID": 52508,
+                    "PSEUDO": "XiaoLou",
+                    "ROLE": "jun",
+                    "PRENOM": "Shen",
+                    "NOM": "Yuxuan",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-08-25",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                },
+                {
+                    "ID": 60509,
+                    "PSEUDO": "JiuXi",
+                    "ROLE": null,
+                    "PRENOM": "Ao",
+                    "NOM": "Yusihan",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-01-05",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:57"
+                },
+                {
+                    "ID": 60751,
+                    "PSEUDO": "ZiYuan",
+                    "ROLE": null,
+                    "PRENOM": "Hou",
+                    "NOM": "Weiguo",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-03-28",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                },
+                {
+                    "ID": 60959,
+                    "PSEUDO": "Clean",
+                    "ROLE": null,
+                    "PRENOM": "Wu",
+                    "NOM": "Botong",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-05-24",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                },
+                {
+                    "ID": 66444,
+                    "PSEUDO": "KuoTian",
+                    "ROLE": null,
+                    "PRENOM": "Zhang",
+                    "NOM": "Fengchua",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:56"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -468,10 +678,102 @@
                 "NOM": "Kuaishou Gaming",
                 "LOCALISATION": "CN",
                 "ACRONYME": "KSG",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-12",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:07:12"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 38576,
+                    "PSEUDO": "Yisheng",
+                    "ROLE": "sup",
+                    "PRENOM": "Li",
+                    "NOM": "Ziwei",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-02-20",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                },
+                {
+                    "ID": 53115,
+                    "PSEUDO": "LiuLang",
+                    "ROLE": "mid",
+                    "PRENOM": "Heng",
+                    "NOM": "Zhang",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-11-13",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                },
+                {
+                    "ID": 57518,
+                    "PSEUDO": "JuHao",
+                    "ROLE": "jun",
+                    "PRENOM": "He",
+                    "NOM": "Weijia",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-09-07",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:57"
+                },
+                {
+                    "ID": 63646,
+                    "PSEUDO": "KaiShui",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                },
+                {
+                    "ID": 65634,
+                    "PSEUDO": "XiaoYu",
+                    "ROLE": null,
+                    "PRENOM": "Siqi",
+                    "NOM": "Wang",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                },
+                {
+                    "ID": 66769,
+                    "PSEUDO": "YuXi",
+                    "ROLE": "jun",
+                    "PRENOM": "Yang",
+                    "NOM": "Yuxuan",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:58"
+                },
+                {
+                    "ID": 66771,
+                    "PSEUDO": "YueYue",
+                    "ROLE": "adc",
+                    "PRENOM": "Zhang",
+                    "NOM": "Jinghao",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -479,10 +781,102 @@
                 "NOM": "Team WE",
                 "LOCALISATION": null,
                 "ACRONYME": "WE",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:54:20"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 35752,
+                    "PSEUDO": "An",
+                    "ROLE": "top",
+                    "PRENOM": "You",
+                    "NOM": "Yang",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
+                },
+                {
+                    "ID": 49729,
+                    "PSEUDO": "LanAn",
+                    "ROLE": "adc",
+                    "PRENOM": "Zhuoyang",
+                    "NOM": "Li",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-18",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:00"
+                },
+                {
+                    "ID": 53113,
+                    "PSEUDO": "MingZai",
+                    "ROLE": null,
+                    "PRENOM": "Jiaquan",
+                    "NOM": "Dai",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-24",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:00"
+                },
+                {
+                    "ID": 59322,
+                    "PSEUDO": "JiuYou",
+                    "ROLE": null,
+                    "PRENOM": "Junchao ",
+                    "NOM": "Li ",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
+                },
+                {
+                    "ID": 63372,
+                    "PSEUDO": "WenTao",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:29:59"
+                },
+                {
+                    "ID": 63642,
+                    "PSEUDO": "JingYun",
+                    "ROLE": null,
+                    "PRENOM": "Zheng",
+                    "NOM": "Yunhao",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
+                },
+                {
+                    "ID": 66440,
+                    "PSEUDO": "QianYun",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -490,10 +884,115 @@
                 "NOM": "Dragon Ranger Gaming",
                 "LOCALISATION": "CN",
                 "ACRONYME": "DRG",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-11",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:51:19"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:30:04"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 34724,
+                    "PSEUDO": "Fox",
+                    "ROLE": "mid",
+                    "PRENOM": "Xu",
+                    "NOM": "Xinjuan",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-11-22",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:03"
+                },
+                {
+                    "ID": 34813,
+                    "PSEUDO": "Yuan",
+                    "ROLE": "jun",
+                    "PRENOM": "Xiaolong",
+                    "NOM": "Jiang",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-08-29",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:02"
+                },
+                {
+                    "ID": 35763,
+                    "PSEUDO": "DaiDai",
+                    "ROLE": null,
+                    "PRENOM": "Lai ",
+                    "NOM": "Yongrui",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:03"
+                },
+                {
+                    "ID": 54011,
+                    "PSEUDO": "Mlan",
+                    "ROLE": null,
+                    "PRENOM": "Peng",
+                    "NOM": "Junlan",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-04-15",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:03"
+                },
+                {
+                    "ID": 57741,
+                    "PSEUDO": "YouZi",
+                    "ROLE": null,
+                    "PRENOM": "Yuan",
+                    "NOM": "Shuxin",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-07-06",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:03"
+                },
+                {
+                    "ID": 57742,
+                    "PSEUDO": "BeiMi",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:04"
+                },
+                {
+                    "ID": 60738,
+                    "PSEUDO": "ShuZi",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:03"
+                },
+                {
+                    "ID": 64012,
+                    "PSEUDO": "XiaoXiaoYang",
+                    "ROLE": "jun",
+                    "PRENOM": "Ying",
+                    "NOM": "Hengyang",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:01"
+                }
+            ]
         },
         {
             "EQUIPE": {
@@ -501,10 +1000,141 @@
                 "NOM": "Qing Jiu Club",
                 "LOCALISATION": "CN",
                 "ACRONYME": "Q9",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-                "HEURE DE LA DERNIERE MODIFICATION": "16:11:25"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:30:06"
             },
-            "JOUEURS": []
+            "JOUEURS": [
+                {
+                    "ID": 35089,
+                    "PSEUDO": "NanFeng",
+                    "ROLE": null,
+                    "PRENOM": "Li ",
+                    "NOM": "Liang",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-11",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:05"
+                },
+                {
+                    "ID": 38597,
+                    "PSEUDO": "BaiYi",
+                    "ROLE": "jun",
+                    "PRENOM": "Liu",
+                    "NOM": "Fangkai",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-01-21",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:04"
+                },
+                {
+                    "ID": 54385,
+                    "PSEUDO": "JiuHan",
+                    "ROLE": null,
+                    "PRENOM": "Zhu",
+                    "NOM": "Feiyang",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-30",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:05"
+                },
+                {
+                    "ID": 54386,
+                    "PSEUDO": "MoLeng",
+                    "ROLE": null,
+                    "PRENOM": "Xu",
+                    "NOM": "Zhou",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-02-15",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:05"
+                },
+                {
+                    "ID": 54388,
+                    "PSEUDO": "XiaoZe",
+                    "ROLE": null,
+                    "PRENOM": "Shen ",
+                    "NOM": "Yunze",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-01-18",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:06"
+                },
+                {
+                    "ID": 54656,
+                    "PSEUDO": "JingShi",
+                    "ROLE": "mid",
+                    "PRENOM": "Li",
+                    "NOM": "Zhijie",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-06-08",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:04"
+                },
+                {
+                    "ID": 59871,
+                    "PSEUDO": "JiaXin",
+                    "ROLE": null,
+                    "PRENOM": "Jiaxu",
+                    "NOM": "Li",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-11-18",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:06"
+                },
+                {
+                    "ID": 60511,
+                    "PSEUDO": "ShenDian",
+                    "ROLE": null,
+                    "PRENOM": "Zhang",
+                    "NOM": "Jiajun",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-08-18",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:05"
+                },
+                {
+                    "ID": 64535,
+                    "PSEUDO": "HengXin",
+                    "ROLE": null,
+                    "PRENOM": "Shuheng",
+                    "NOM": "Tang",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-03-23",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:04"
+                },
+                {
+                    "ID": 64536,
+                    "PSEUDO": "WuXuan",
+                    "ROLE": null,
+                    "PRENOM": "Zhikai ",
+                    "NOM": "Chen",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:30:05"
+                }
+            ]
         }
     ],
     "LIGUE": {
