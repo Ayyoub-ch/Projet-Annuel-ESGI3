@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1657608,
-            "ARBITRE": null,
+            "ID": 1603113,
+            "ARBITRE": "Abdullah Al-Harbi",
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
-            "HEURE": "20:00:00",
-            "HORODATAGE": 29957520
+            "DATE": "2026-12-17",
+            "HEURE": "14:45:00",
+            "HORODATAGE": 29958645
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 0,
-            "NOM": null,
-            "VILLE": null
+            "ID": 1374,
+            "NOM": "Prince Faisal Bin Fahd Stadium",
+            "VILLE": "Riyadh"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
+            "RESULTAT": "First Half",
             "TEMPS ECOULE": 45,
-            "EXTRAT": null
+            "EXTRAT": 2
         },
         "LIGUE": {
-            "ID": 591,
+            "ID": 307,
             "NOM": "Pro League",
-            "PAYS": "Trinidad-And-Tobago",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 3",
-            "CLASSEMENT EXISTANT": false
+            "PAYS": "Saudi-Arabia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 16",
+            "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 8005,
-                "NOM": "Central",
-                "VAINQUEUR": null
+                "ID": 10511,
+                "NOM": "Al Riyadh",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 28732,
-                "NOM": "Carnbee/Mt. Pleasant",
-                "VAINQUEUR": null
+                "ID": 2938,
+                "NOM": "Al-Ittihad FC",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

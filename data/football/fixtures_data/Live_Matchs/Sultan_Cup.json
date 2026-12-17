@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1654613,
+            "ID": 1654616,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
-            "HEURE": "12:40:00",
-            "HORODATAGE": 29957080
+            "DATE": "2026-12-17",
+            "HEURE": "15:10:00",
+            "HORODATAGE": 29958670
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29957080,
-            "DEUXIEME PERIODE": 29957140
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 4025,
-            "NOM": "Seeb Stadium",
-            "VILLE": "Seeb"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
-            "EXTRAT": 10
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 21,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 726,
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 7506,
-                "NOM": "Fanja",
-                "VAINQUEUR": null
+                "ID": 7504,
+                "NOM": "Al Seeb",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 2878,
-                "NOM": "Al Nasr",
-                "VAINQUEUR": null
+                "ID": 5334,
+                "NOM": "Oman Club",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 2,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 2,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

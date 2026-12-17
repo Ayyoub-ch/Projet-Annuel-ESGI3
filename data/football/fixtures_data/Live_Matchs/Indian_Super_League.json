@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1642221,
-            "ARBITRE": null,
+            "ID": 1642223,
+            "ARBITRE": "Lakshay Lakshay, India",
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
+            "DATE": "2026-12-17",
             "HEURE": "14:00:00",
-            "HORODATAGE": 29957160
+            "HORODATAGE": 29958600
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29958600,
+            "DEUXIEME PERIODE": 29958660
         },
         "STADE": {
-            "ID": 5199,
-            "NOM": "Kalinga Stadium",
-            "VILLE": "Bhubaneswar"
+            "ID": 2275,
+            "NOM": "Sree Kanteerava Stadium",
+            "VILLE": "Bengaluru"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 41,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 72,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 7177,
-                "NOM": "Odisha",
+                "ID": 3472,
+                "NOM": "Bengaluru",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 26963,
-                "NOM": "SC Delhi",
+                "ID": 21137,
+                "NOM": "East Bengal II",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 3,
+            "VISITEURS": 3
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 2,
+                "VISITEURS": 3
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

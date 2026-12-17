@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1569477,
+            "ID": 1569483,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29957100
+            "DATE": "2026-12-17",
+            "HEURE": "15:00:00",
+            "HORODATAGE": 29958660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29957100,
-            "DEUXIEME PERIODE": 29957160
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
-            "NOM": "Centro Sportivo Romagna Centro",
-            "VILLE": "Cesena"
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 82,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 31,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 24728,
-                "NOM": "Cesena U20",
-                "VAINQUEUR": false
+                "ID": 24733,
+                "NOM": "Hellas Verona U20",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 24734,
-                "NOM": "Internazionale U20",
-                "VAINQUEUR": true
+                "ID": 24741,
+                "NOM": "Sassuolo U20",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 2
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
