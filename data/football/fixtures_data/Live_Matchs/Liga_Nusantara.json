@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1650740,
+            "ID": 1650757,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-09",
-            "HEURE": "12:00:00",
-            "HORODATAGE": 29946960
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 43,
+            "TEMPS ECOULE": 22,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Liga Nusantara",
             "PAYS": "Indonesia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 7",
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 28714,
-                "NOM": "Persikutim",
+                "ID": 28711,
+                "NOM": "Pasuruan United",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 28710,
-                "NOM": "Ngada",
+                "ID": 28714,
+                "NOM": "Persikutim",
                 "VAINQUEUR": null
             }
         },
@@ -50,6 +50,402 @@
             "MI-TEMPS": {
                 "LOCAUX": 0,
                 "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650758,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 21,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28712,
+                "NOM": "Pekanbaru",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28718,
+                "NOM": "Persitara",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650759,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadion Letjend H.Soedirman Bojonegoro",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15814,
+                "NOM": "Persibo",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28721,
+                "NOM": "Putra Sang Fajar",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650760,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28716,
+                "NOM": "Persinab Nabire",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28717,
+                "NOM": "Persipani Paniai",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650761,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stadion Joyokusumo",
+            "VILLE": "Pati"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 20076,
+                "NOM": "Persipa Pati",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28715,
+                "NOM": "Persika Karanganyar",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650762,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 21,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28719,
+                "NOM": "Pesik",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 24996,
+                "NOM": "Persikota Tangerang",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1650822,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29958270
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 21,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 1253,
+            "NOM": "Liga Nusantara",
+            "PAYS": "Indonesia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28710,
+                "NOM": "Ngada",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 15803,
+                "NOM": "Persekabpas Pasuruan",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

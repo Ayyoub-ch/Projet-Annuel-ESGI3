@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1649672,
+            "ID": 1648225,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29942790
+            "DATE": "2026-12-17",
+            "HEURE": "08:00:00",
+            "HORODATAGE": 29958240
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 491,
-            "NOM": "Mill Farm",
-            "VILLE": "Wisham"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
-            "EXTRAT": 3
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 45,
+            "ID": 298,
             "NOM": "FA Cup",
-            "PAYS": "England",
+            "PAYS": "Thailand",
             "SAISON": 2026,
-            "TOUR": "Round of 128",
+            "TOUR": "Round of 32",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1839,
-                "NOM": "AFC Fylde",
-                "VAINQUEUR": false
+                "ID": 13320,
+                "NOM": "Kasem Bundit University",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 1359,
-                "NOM": "Luton",
-                "VAINQUEUR": true
+                "ID": 2775,
+                "NOM": "Police Tero",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 4
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 2
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -67,55 +67,55 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1649676,
+            "ID": 1648235,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:15:00",
-            "HORODATAGE": 29942835
+            "DATE": "2026-12-17",
+            "HEURE": "08:00:00",
+            "HORODATAGE": 29958240
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 11876,
-            "NOM": "Alexandra Stadium",
-            "VILLE": "Crewe"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 52,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
         },
         "LIGUE": {
-            "ID": 45,
+            "ID": 298,
             "NOM": "FA Cup",
-            "PAYS": "England",
+            "PAYS": "Thailand",
             "SAISON": 2026,
-            "TOUR": "Round of 128",
+            "TOUR": "Round of 32",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1363,
-                "NOM": "Crewe",
-                "VAINQUEUR": null
+                "ID": 27004,
+                "NOM": "Yala FC",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 1357,
-                "NOM": "Plymouth",
-                "VAINQUEUR": null
+                "ID": 15284,
+                "NOM": "Udon United",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 2,
+            "VISITEURS": 3
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
+                "LOCAUX": 2,
+                "VISITEURS": 3
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
