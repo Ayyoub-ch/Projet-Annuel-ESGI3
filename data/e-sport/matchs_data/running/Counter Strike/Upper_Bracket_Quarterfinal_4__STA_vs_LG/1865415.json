@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865415,
+        "NOM": "Upper_Bracket_Quarterfinal_4__STA_vs_LG",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "19:02:58",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242204,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2547,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "19:04:54",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "19:47:22",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137861,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242205,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1804,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "20:01:39",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "20:31:44",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3228,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242206,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "running",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "20:53:20",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137861,
+            "NOM": "STATE",
+            "LOCALISATION": "DK",
+            "ACRONYME": "STA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:06:17"
+        },
+        {
+            "ID": 3228,
+            "NOM": "Luminosity",
+            "LOCALISATION": "CA",
+            "ACRONYME": "LG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:45:26"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 137861
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 3228
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22625,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "RO",
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "39,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "18:30:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5427,
+        "NOM": "DraculaN",
+        "DATE DE MODIFICATION": "2025-08-17",
+        "HEURE DE MODIFICATION": "17:49:28"
+    },
+    "SERIE": {
+        "ID": 11276,
+        "NOM": "Season 8 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "18:30:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59"
+    }
+}
