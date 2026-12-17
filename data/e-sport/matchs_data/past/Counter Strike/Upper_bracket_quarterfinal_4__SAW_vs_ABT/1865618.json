@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865618,
+        "NOM": "Upper_bracket_quarterfinal_4__SAW_vs_ABT",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "11:08:58",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "12:42:58",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "16:44:08",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242295,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2893,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "11:09:01",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "11:57:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242296,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2228,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "12:05:50",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "12:42:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 126738,
+            "NOM": "SAW",
+            "LOCALISATION": "PT",
+            "ACRONYME": "SAW",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:32:12"
+        },
+        {
+            "ID": 131984,
+            "NOM": "ABT Esports",
+            "LOCALISATION": "PT",
+            "ACRONYME": "ABT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:18:26"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 126738
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 131984
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22628,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "PT",
+        "REGION": "WEU",
+        "TIER": "c",
+        "CASH PRIZE": "13,884 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "00:18:26",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5471,
+        "NOM": "Roman Imperium Cup",
+        "DATE DE MODIFICATION": "2025-12-17",
+        "HEURE DE MODIFICATION": "18:40:37"
+    },
+    "SERIE": {
+        "ID": 11277,
+        "NOM": "Season 10 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "16:44:08"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1876550,
+        "NOM": "Decider_match__Stallions_vs_Nora_Gaming",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "10:26:38",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "13:46:08",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "22:52:37",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242899,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 5348,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "10:26:38",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "11:55:47",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139779,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242900,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2364,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "12:10:27",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "12:49:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139780,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242901,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2313,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "13:07:35",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "13:46:08",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139780,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139780,
+            "NOM": "Stallions",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:42:01"
+        },
+        {
+            "ID": 139779,
+            "NOM": "Nora Gaming",
+            "LOCALISATION": "CN",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:08:00"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139780
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139779
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22671,
+        "NOM": "Group B",
+        "TYPE": "offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 139422,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "13:46:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "14:44:24",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4253,
+        "NOM": "eXTREMESLAND",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "10:52:29"
+    },
+    "SERIE": {
+        "ID": 11299,
+        "NOM": "Stage 1 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "22:52:37"
+    }
+}

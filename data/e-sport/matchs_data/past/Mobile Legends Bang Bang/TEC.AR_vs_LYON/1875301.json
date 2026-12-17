@@ -1,0 +1,103 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1875301,
+        "NOM": "TEC.AR_vs_LYON",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 1,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "14:51:03",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "15:10:40",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "11:26:51",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8657,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1177,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "14:51:03",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "15:10:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138608,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138608,
+            "NOM": "Titan Esports Club AR",
+            "LOCALISATION": "EG",
+            "ACRONYME": "TEC.AR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:45:15"
+        },
+        {
+            "ID": 139433,
+            "NOM": "LYON",
+            "LOCALISATION": "MX",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:49:53"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138608
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139433
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22660,
+        "NOM": "Wildcard Group A",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "15:10:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "15:54:26",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5249,
+        "NOM": "World Championship",
+        "DATE DE MODIFICATION": "2024-06-03",
+        "HEURE DE MODIFICATION": "20:46:18"
+    },
+    "SERIE": {
+        "ID": 11294,
+        "NOM": "M8 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-23",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "11:26:51"
+    }
+}
