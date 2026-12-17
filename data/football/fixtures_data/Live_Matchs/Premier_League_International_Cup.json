@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1623303,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29958900
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Elite Football Performance Centre",
+            "VILLE": "Lancing"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 8
+        },
+        "LIGUE": {
+            "ID": 1039,
+            "NOM": "Premier League International Cup",
+            "PAYS": "World",
+            "SAISON": 2026,
+            "TOUR": "Group Stage",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 7191,
+                "NOM": "Brighton U21",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28185,
+                "NOM": "FC Porto U21",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

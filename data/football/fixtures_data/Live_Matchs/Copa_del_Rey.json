@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654369,
+            "ARBITRE": "German Cid Camacho, Spain",
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29958840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29958840,
+            "DEUXIEME PERIODE": 29958900
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Estadi de la FAF",
+            "VILLE": "Encamp"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
+        },
+        "LIGUE": {
+            "ID": 143,
+            "NOM": "Copa del Rey",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Round of 32",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 8157,
+                "NOM": "FC Andorra",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 719,
+                "NOM": "Tenerife",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654374,
+            "ARBITRE": "Damaso Arcediano Monescillo, Spain",
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29958840
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29958840,
+            "DEUXIEME PERIODE": 29958900
+        },
+        "STADE": {
+            "ID": 11915,
+            "NOM": "JP Financial Estadio",
+            "VILLE": "Cadiz"
+        },
+        "STATUT": {
+            "RESULTAT": "Break Time",
+            "TEMPS ECOULE": null,
+            "EXTRAT": 5
+        },
+        "LIGUE": {
+            "ID": 143,
+            "NOM": "Copa del Rey",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Round of 32",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 724,
+                "NOM": "Cadiz",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 731,
+                "NOM": "Sporting Gijon",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

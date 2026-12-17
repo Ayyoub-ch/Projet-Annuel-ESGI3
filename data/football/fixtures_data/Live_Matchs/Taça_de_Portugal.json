@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651286,
-            "ARBITRE": null,
+            "ID": 1651282,
+            "ARBITRE": "Gustavo Correia, Portugal",
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
-            "HEURE": "20:45:00",
-            "HORODATAGE": 29957565
+            "DATE": "2026-12-17",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29958900
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29957565,
-            "DEUXIEME PERIODE": 29957625
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1293,
-            "NOM": "Estádio José Alvalade",
-            "VILLE": "Lisbon"
+            "ID": null,
+            "NOM": "Estádio Dr. Magalhães Pessoa",
+            "VILLE": "Leiria"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 71,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
         },
         "LIGUE": {
             "ID": 96,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 228,
-                "NOM": "Sporting CP",
-                "VAINQUEUR": true
+                "ID": 4662,
+                "NOM": "União de Leiria",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 4872,
-                "NOM": "Atlético CP",
-                "VAINQUEUR": false
+                "ID": 212,
+                "NOM": "FC Porto",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 5,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
