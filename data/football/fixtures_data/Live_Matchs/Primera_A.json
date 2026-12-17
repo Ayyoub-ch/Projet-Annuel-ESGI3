@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1655702,
+            "ARBITRE": "Santiago Bismarks",
+            "ZONE": "UTC",
+            "DATE": "2026-12-17",
+            "HEURE": "00:30:00",
+            "HORODATAGE": 29957790
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 21805,
+            "NOM": "Estadio Américo Montanini",
+            "VILLE": "Bucaramanga"
+        },
+        "STATUT": {
+            "RESULTAT": "Penalty In Progress",
+            "TEMPS ECOULE": null,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 239,
+            "NOM": "Primera A",
+            "PAYS": "Colombia",
+            "SAISON": 2026,
+            "TOUR": "Clausura - Final",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1131,
+                "NOM": "Bucaramanga",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 1139,
+                "NOM": "Santa Fe",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": 1,
+                "VISITEURS": 3
+            },
+            "EXTRA": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "PENALTY": {
+                "LOCAUX": 2,
+                "VISITEURS": 3
+            }
+        }
+    }
+]

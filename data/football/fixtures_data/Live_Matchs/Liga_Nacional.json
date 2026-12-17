@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1654466,
+            "ID": 1657472,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-13",
-            "HEURE": "21:00:00",
-            "HORODATAGE": 29953260
+            "DATE": "2026-12-17",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 29957880
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29953260,
-            "DEUXIEME PERIODE": 29953320
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": 787,
@@ -18,8 +18,8 @@
             "VILLE": "San Pedro Sula"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 34,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Liga Nacional",
             "PAYS": "Honduras",
             "SAISON": 2026,
-            "TOUR": "Apertura - Semi-finals",
+            "TOUR": "Apertura - Final",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
                 "ID": 1050,
                 "NOM": "CD Marathon",
-                "VAINQUEUR": true
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 1055,
-                "NOM": "CD Motagua",
-                "VAINQUEUR": false
+                "ID": 1051,
+                "NOM": "CD Olimpia",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
