@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1877793,
+        "NOM": "Round_1_Match_1__SP_vs_Keep_Talking",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "01:40:44",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "13:35:09",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242932,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1981,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "01:40:45",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "02:13:46",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139549,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242933,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2347,
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "02:24:06",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "03:03:13",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3431,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242934,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "running",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-17",
+            "HEURE DE DEBUT DE PARTIE": "03:08:14",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 3431,
+            "NOM": "Swole Patrol",
+            "LOCALISATION": "US",
+            "ACRONYME": "SP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:17:52"
+        },
+        {
+            "ID": 139549,
+            "NOM": "Keep Talking",
+            "LOCALISATION": "CA",
+            "ACRONYME": "Keep Talking",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:13:07"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 3431
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139549
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22680,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "d",
+        "CASH PRIZE": "33500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "05:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "16:13:08",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4243,
+        "NOM": "ESEA",
+        "DATE DE MODIFICATION": "2020-11-12",
+        "HEURE DE MODIFICATION": "15:51:24"
+    },
+    "SERIE": {
+        "ID": 11303,
+        "NOM": "North American Finals season 59 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "05:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "13:35:09"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1873577,
+        "NOM": "Upper_Bracket_Quarterfinal_1__DNK_vs_YNG",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "21:50:49",
+        "DATE DE FIN": "2026-12-17",
+        "HEURE DE FIN": "00:40:19",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:04:11",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242681,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2209,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "21:50:49",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "22:27:39",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138729,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242682,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2997,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "22:43:28",
+            "DATE DE FIN DE PARTIE": "2026-12-16",
+            "HEURE DE FIN DE PARTIE": "23:33:26",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137360,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242683,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2962,
+            "DATE DE DEBUT DE PARTIE": "2026-12-16",
+            "HEURE DE DEBUT DE PARTIE": "23:50:57",
+            "DATE DE FIN DE PARTIE": "2026-12-17",
+            "HEURE DE FIN DE PARTIE": "00:40:20",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138729,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138729,
+            "NOM": "DNK",
+            "LOCALISATION": "KZ",
+            "ACRONYME": "DNK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:04:03"
+        },
+        {
+            "ID": 137360,
+            "NOM": "yngods",
+            "LOCALISATION": "RU",
+            "ACRONYME": "YNG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:07:31"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138729
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 137360
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22644,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "2500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "02:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:14:02",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5232,
+        "NOM": "CCT Europe",
+        "DATE DE MODIFICATION": "2024-04-13",
+        "HEURE DE MODIFICATION": "08:58:18"
+    },
+    "SERIE": {
+        "ID": 11285,
+        "NOM": "Contenders #12 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-13",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "02:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "09:04:11"
+    }
+}
