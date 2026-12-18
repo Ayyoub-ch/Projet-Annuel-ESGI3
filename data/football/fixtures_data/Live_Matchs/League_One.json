@@ -1,44 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1557093,
-            "ARBITRE": null,
+            "ID": 1564467,
+            "ARBITRE": "Blair Harrison",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29951610
+            "DATE": "2026-12-18",
+            "HEURE": "19:45:00",
+            "HORODATAGE": 29960385
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 4945,
-            "NOM": "K-Park Training Academy",
-            "VILLE": "East Kilbride"
+            "ID": 515,
+            "NOM": "Abbey Stadium",
+            "VILLE": "Cambridge"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 3,
+            "TEMPS ECOULE": 17,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 183,
+            "ID": 41,
             "NOM": "League One",
-            "PAYS": "Scotland",
+            "PAYS": "England",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 18",
+            "TOUR": "Regular Season - 20",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 6765,
-                "NOM": "East Kilbride",
+                "ID": 1370,
+                "NOM": "Cambridge United",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 6764,
-                "NOM": "East Fife",
+                "ID": 1368,
+                "NOM": "Stevenage",
                 "VAINQUEUR": null
             }
         },

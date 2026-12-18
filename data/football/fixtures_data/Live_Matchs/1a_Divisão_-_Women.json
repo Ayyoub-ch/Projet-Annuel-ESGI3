@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1610800,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 29960400
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3638,
+            "NOM": "Estadio Manuel Marques",
+            "VILLE": "Torres Vedras"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 2,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 948,
+            "NOM": "1a Divisão - Women",
+            "PAYS": "Portugal",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 8",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 20512,
+                "NOM": "Torreense W",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 28057,
+                "NOM": "Porto W",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1609163,
-            "ARBITRE": "D. Mirabella",
+            "ID": 1609171,
+            "ARBITRE": "E. Cerbasi",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:30:00",
-            "HORODATAGE": 29951550
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951550,
-            "DEUXIEME PERIODE": 29951610
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 6640,
-            "NOM": "Stadio Giuseppe Capozza",
-            "VILLE": "Casarano"
+            "ID": null,
+            "NOM": null,
+            "VILLE": "Altamura"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 46,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 31,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "Serie C - Girone C",
             "PAYS": "Italy",
             "SAISON": 2026,
-            "TOUR": "Girone C - 18",
+            "TOUR": "Girone C - 19",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9542,
-                "NOM": "Casarano",
-                "VAINQUEUR": true
+                "ID": 9549,
+                "NOM": "Team Altamura",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 10137,
-                "NOM": "Cosenza",
-                "VAINQUEUR": false
+                "ID": 514,
+                "NOM": "Salernitana",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 0,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -67,25 +67,25 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1609166,
-            "ARBITRE": "A. Silvestri",
+            "ID": 1609178,
+            "ARBITRE": "F. Viapiana",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:30:00",
-            "HORODATAGE": 29951550
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951550,
-            "DEUXIEME PERIODE": 29951610
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Stadio Pino Zaccheria",
-            "VILLE": "Foggia"
+            "ID": 914,
+            "NOM": "Stadio Vito Simone Veneziani",
+            "VILLE": "Monopoli"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 47,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 32,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,18 +93,18 @@
             "NOM": "Serie C - Girone C",
             "PAYS": "Italy",
             "SAISON": 2026,
-            "TOUR": "Girone C - 18",
+            "TOUR": "Girone C - 19",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 521,
-                "NOM": "Foggia",
+                "ID": 10138,
+                "NOM": "SS Monopoli",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 9549,
-                "NOM": "Team Altamura",
+                "ID": 1587,
+                "NOM": "AZ Picerno",
                 "VAINQUEUR": null
             }
         },
@@ -115,6 +115,72 @@
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1609179,
+            "ARBITRE": "F. Zago",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 6636,
+            "NOM": "Stadio Raffaele Guariglia",
+            "VILLE": "Agropoli"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 30,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 943,
+            "NOM": "Serie C - Girone C",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Girone C - 19",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 24701,
+                "NOM": "Scafatese",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 9564,
+                "NOM": "Savoia",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

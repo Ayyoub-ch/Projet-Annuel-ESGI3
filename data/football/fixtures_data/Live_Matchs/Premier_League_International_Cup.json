@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1623303,
+            "ID": 1623301,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-17",
+            "DATE": "2026-12-18",
             "HEURE": "19:00:00",
-            "HORODATAGE": 29958900
+            "HORODATAGE": 29960340
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,13 +14,13 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Elite Football Performance Centre",
-            "VILLE": "Lancing"
+            "NOM": "LCFC Training Ground",
+            "VILLE": "Seagrave"
         },
         "STATUT": {
             "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
-            "EXTRAT": 8
+            "EXTRAT": 2
         },
         "LIGUE": {
             "ID": 1039,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 7191,
-                "NOM": "Brighton U21",
+                "ID": 7195,
+                "NOM": "Leicester City U21",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 28185,
-                "NOM": "FC Porto U21",
+                "ID": 9367,
+                "NOM": "Borussia Dortmund II",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

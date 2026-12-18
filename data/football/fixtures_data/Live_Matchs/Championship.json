@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1556919,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "The City Stadium",
+            "VILLE": "Glasgow"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 32,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 180,
+            "NOM": "Championship",
+            "PAYS": "Scotland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 19",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6778,
+                "NOM": "Queen's Park",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1385,
+                "NOM": "Raith Rovers",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

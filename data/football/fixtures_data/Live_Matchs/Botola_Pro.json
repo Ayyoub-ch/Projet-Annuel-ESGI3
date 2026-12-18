@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651755,
+            "ID": 1657494,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
+            "DATE": "2026-12-18",
+            "HEURE": "20:00:00",
+            "HORODATAGE": 29960400
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1111,
-            "NOM": "Stade El Massira",
-            "VILLE": "Safi"
+            "ID": null,
+            "NOM": "Stade Prince Moulay Hassan",
+            "VILLE": "Rabat"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 75,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 2,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Botola Pro",
             "PAYS": "Morocco",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
+            "TOUR": "Regular Season - 11",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 18753,
-                "NOM": "Amal Tiznit",
-                "VAINQUEUR": false
+                "ID": 977,
+                "NOM": "FUS Rabat",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3449,
-                "NOM": "CR Khemis Zemamra",
-                "VAINQUEUR": true
+                "ID": 964,
+                "NOM": "Difaa EL Jadida",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

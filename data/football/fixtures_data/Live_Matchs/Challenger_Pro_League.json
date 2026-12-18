@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1559213,
-            "ARBITRE": null,
+            "ID": 1559225,
+            "ARBITRE": "Tim De Keyzer",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-18",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29960340
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 20333,
-            "NOM": "Kehrweg Stadium",
-            "VILLE": "Eupen"
+            "ID": 174,
+            "NOM": "Stade Mayor Van De Wiele",
+            "VILLE": "Deinze"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 67,
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,94 @@
             "NOM": "Challenger Pro League",
             "PAYS": "Belgium",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 739,
-                "NOM": "AS Eupen",
-                "VAINQUEUR": false
+                "ID": 19046,
+                "NOM": "RSC Anderlecht II",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
                 "ID": 10244,
                 "NOM": "Seraing United",
-                "VAINQUEUR": true
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 2
+            "LOCAUX": 3,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 3,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1559231,
+            "ARBITRE": "Tom Stevens",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29960340
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 20343,
+            "NOM": "Patrostadion",
+            "VILLE": "Maasmechelen"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 145,
+            "NOM": "Challenger Pro League",
+            "PAYS": "Belgium",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6222,
+                "NOM": "Patro Eisden",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 4715,
+                "NOM": "Excelsior Virton",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {

@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1570861,
-            "ARBITRE": "O. Alvarez Rodriguez",
+            "ID": 1570884,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
-            "NOM": "Cidade Deportiva de Abegondo",
+            "NOM": "Estadio Las Gaunas",
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 66,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 31,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,84 +27,18 @@
             "NOM": "Primera División RFEF - Group 1",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 1 - 15",
+            "TOUR": "Group 1 - 17",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9610,
-                "NOM": "Deportivo La Coruña II",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 9632,
-                "NOM": "Real Avilés",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1570863,
-            "ARBITRE": "A. Juncal Moreira",
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": "Ponferrada"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 64,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 435,
-            "NOM": "Primera División RFEF - Group 1",
-            "PAYS": "Spain",
-            "SAISON": 2026,
-            "TOUR": "Group 1 - 15",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 4907,
-                "NOM": "Ponferradina",
+                "ID": 5280,
+                "NOM": "UD Logroñés",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 5280,
-                "NOM": "UD Logroñés",
+                "ID": 9586,
+                "NOM": "Real Unión",
                 "VAINQUEUR": false
             }
         },

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1552268,
+            "ARBITRE": "Alex Bos",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29960340
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 20187,
+            "NOM": "Sportpark Schoonenberg",
+            "VILLE": "Felsen"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 88,
+            "NOM": "Eredivisie",
+            "PAYS": "Netherlands",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 427,
+                "NOM": "Telstar",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 195,
+                "NOM": "Willem II",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

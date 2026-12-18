@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1649572,
+            "ID": 1557327,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-16",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29957100
+            "DATE": "2026-12-18",
+            "HEURE": "19:00:00",
+            "HORODATAGE": 29960340
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29957100,
-            "DEUXIEME PERIODE": 29957160
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
@@ -18,37 +18,37 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 82,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
         },
         "LIGUE": {
-            "ID": 1243,
+            "ID": 146,
             "NOM": "Super League Women",
-            "PAYS": "South-Africa",
+            "PAYS": "Belgium",
             "SAISON": 2026,
-            "TOUR": "Final",
+            "TOUR": "Regular Season - 12",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 25376,
-                "NOM": "Mamelodi Sundowns W",
+                "ID": 1786,
+                "NOM": "Genk W",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 28362,
-                "NOM": "University of Fort Hare W",
+                "ID": 1791,
+                "NOM": "Standard Liege W",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 3,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

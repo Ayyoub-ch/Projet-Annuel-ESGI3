@@ -1,25 +1,91 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1555099,
-            "ARBITRE": "Luca Schelbli",
+            "ID": 1555102,
+            "ARBITRE": "Nico Gianforte",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "DATE": "2026-12-18",
+            "HEURE": "19:15:00",
+            "HORODATAGE": 29960355
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1547,
-            "NOM": "Stadion Schützenwiese",
-            "VILLE": "Winterthur"
+            "ID": 1531,
+            "NOM": "Stadion Brügglifeld",
+            "VILLE": "Aarau"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 32,
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 208,
+            "NOM": "Challenge League",
+            "PAYS": "Switzerland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2177,
+                "NOM": "FC Aarau",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2180,
+                "NOM": "FC Winterthur",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1555104,
+            "ARBITRE": "Julian Muller",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "18:30:00",
+            "HORODATAGE": 29960310
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 1539,
+            "NOM": "Stadion Grünfeld",
+            "VILLE": "Rapperswil-Jona"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 73,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +93,161 @@
             "NOM": "Challenge League",
             "PAYS": "Switzerland",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2180,
-                "NOM": "FC Winterthur",
+                "ID": 2185,
+                "NOM": "Rapperswil",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 6654,
+                "NOM": "Étoile Carouge",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1555105,
+            "ARBITRE": "Zrinko Prskalo",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "18:30:00",
+            "HORODATAGE": 29960310
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3264,
+            "NOM": "Colovray",
+            "VILLE": "Nyon"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 75,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 208,
+            "NOM": "Challenge League",
+            "PAYS": "Switzerland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6646,
+                "NOM": "Stade Nyonnais",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 6653,
+                "NOM": "Yverdon Sport",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 5
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 4
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1555106,
+            "ARBITRE": "Antonis Konstantinidis",
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "18:30:00",
+            "HORODATAGE": 29960310
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19218,
+            "NOM": "IGP Arena",
+            "VILLE": "Wil"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 74,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 208,
+            "NOM": "Challenge League",
+            "PAYS": "Switzerland",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2179,
+                "NOM": "FC WIL 1900",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2186,
-                "NOM": "SC Kriens",
+                "ID": 4269,
+                "NOM": "Stade Lausanne-Ouchy",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

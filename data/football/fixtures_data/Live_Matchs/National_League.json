@@ -1,176 +1,44 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1634878,
+            "ID": 1585401,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-14",
-            "HEURE": "09:00:00",
-            "HORODATAGE": 29953980
+            "DATE": "2026-12-18",
+            "HEURE": "19:45:00",
+            "HORODATAGE": 29960385
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29953980,
-            "DEUXIEME PERIODE": 29954040
-        },
-        "STADE": {
-            "ID": 22278,
-            "NOM": "Yangon United Sports Complex",
-            "VILLE": "Yangon"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 63,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 588,
-            "NOM": "National League",
-            "PAYS": "Myanmar",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 24091,
-                "NOM": "Thitsar Arman",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 12533,
-                "NOM": "GFA",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1634881,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-14",
-            "HEURE": "09:00:00",
-            "HORODATAGE": 29953980
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29953980,
-            "DEUXIEME PERIODE": 29954040
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "NOM": "Mill Farm",
+            "VILLE": "Wesham"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 66,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 17,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 588,
+            "ID": 43,
             "NOM": "National League",
-            "PAYS": "Myanmar",
+            "PAYS": "England",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
+            "TOUR": "Regular Season - 23",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 19048,
-                "NOM": "Myawady",
+                "ID": 1839,
+                "NOM": "AFC Fylde",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 12526,
-                "NOM": "I.S.P.E",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1634882,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-14",
-            "HEURE": "09:00:00",
-            "HORODATAGE": 29953980
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29953980,
-            "DEUXIEME PERIODE": 29954040
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 63,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 588,
-            "NOM": "National League",
-            "PAYS": "Myanmar",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 8013,
-                "NOM": "Yangon United",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 8015,
-                "NOM": "Shan United",
+                "ID": 1341,
+                "NOM": "Southend",
                 "VAINQUEUR": null
             }
         },

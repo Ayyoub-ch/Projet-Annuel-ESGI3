@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1613441,
+            "ID": 1613458,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 71,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 32,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Tercera División RFEF - Group 3",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 3 - 15",
+            "TOUR": "Group 3 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
+                "ID": 20451,
+                "NOM": "Velarde",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
                 "ID": 9637,
                 "NOM": "Atlético Albericia",
                 "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 9648,
-                "NOM": "Sámano",
-                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
+                "LOCAUX": 0,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

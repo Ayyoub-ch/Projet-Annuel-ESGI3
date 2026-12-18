@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1651647,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3486,
+            "NOM": "Charles Abela Memorial Stadium",
+            "VILLE": "Mosta"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 31,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 821,
+            "NOM": "FA Trophy",
+            "PAYS": "Malta",
+            "SAISON": 2026,
+            "TOUR": "Round of 32",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4627,
+                "NOM": "Mosta",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3651,
+                "NOM": "Santa Lucía",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1654178,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "19:30:00",
+            "HORODATAGE": 29960370
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 26,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 821,
+            "NOM": "FA Trophy",
+            "PAYS": "Malta",
+            "SAISON": 2026,
+            "TOUR": "Round of 32",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 4608,
+                "NOM": "Qormi",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 4620,
+                "NOM": "Melita",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]
