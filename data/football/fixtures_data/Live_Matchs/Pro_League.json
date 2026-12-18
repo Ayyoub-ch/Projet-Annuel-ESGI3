@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1603113,
-            "ARBITRE": "Abdullah Al-Harbi",
+            "ID": 1603115,
+            "ARBITRE": "Abdulsamad Bakri",
             "ZONE": "UTC",
-            "DATE": "2026-12-17",
+            "DATE": "2026-12-18",
             "HEURE": "14:45:00",
-            "HORODATAGE": 29958645
+            "HORODATAGE": 29960085
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1374,
-            "NOM": "Prince Faisal Bin Fahd Stadium",
-            "VILLE": "Riyadh"
+            "ID": 1377,
+            "NOM": "Al-Taawoun Stadium",
+            "VILLE": "Buraidah"
         },
         "STATUT": {
             "RESULTAT": "First Half",
             "TEMPS ECOULE": 45,
-            "EXTRAT": 2
+            "EXTRAT": 1
         },
         "LIGUE": {
             "ID": 307,
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 10511,
-                "NOM": "Al Riyadh",
-                "VAINQUEUR": false
+                "ID": 2936,
+                "NOM": "Al Taawon",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2938,
-                "NOM": "Al-Ittihad FC",
-                "VAINQUEUR": true
+                "ID": 2930,
+                "NOM": "Al-Faisaly FC",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 2
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 2
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

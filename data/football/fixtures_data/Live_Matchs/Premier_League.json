@@ -1,252 +1,54 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1640143,
+            "ID": 1635594,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-18",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
+            "HEURE": "14:25:00",
+            "HORODATAGE": 29960065
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Muktijuddho Sriti Stadium",
-            "VILLE": "Rajshahi"
+            "ID": 2345,
+            "NOM": "Mohammed Al-Hamad Stadium",
+            "VILLE": "Hawally"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 11,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
         },
         "LIGUE": {
-            "ID": 398,
+            "ID": 330,
             "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
+            "PAYS": "Kuwait",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 5",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 5013,
-                "NOM": "Brothers Union",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 5012,
-                "NOM": "Bashundhara Kings",
+                "ID": 3537,
+                "NOM": "Al Qadsia",
                 "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 2
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 2
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1640144,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 13,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 398,
-            "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 28428,
-                "NOM": "Chattogram",
-                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 5017,
-                "NOM": "Rahmatgonj MFS",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1640145,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Muktijuddho Sriti Stadium",
-            "VILLE": "Rajshahi"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 13,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 398,
-            "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 20780,
-                "NOM": "Fortis",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 26882,
-                "NOM": "PWD Sports Club",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1640147,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 16,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 398,
-            "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5011,
-                "NOM": "Arambagh",
+                "ID": 3542,
+                "NOM": "Al Sahel",
                 "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 25416,
-                "NOM": "Fakirerpool",
-                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 2,
             "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 2,
                 "VISITEURS": 1
             },
             "TEMPS PLEIN": {

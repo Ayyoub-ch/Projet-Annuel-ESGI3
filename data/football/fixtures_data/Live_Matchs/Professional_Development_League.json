@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1619207,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-18",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29960040
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29960040,
+            "DEUXIEME PERIODE": 29960100
+        },
+        "STADE": {
+            "ID": 20106,
+            "NOM": "Ashton Gate Stadium",
+            "VILLE": "Bristol"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 69,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 703,
+            "NOM": "Professional Development League",
+            "PAYS": "England",
+            "SAISON": 2026,
+            "TOUR": "Regular Season",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 20080,
+                "NOM": "Bristol City U21",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 20016,
+                "NOM": "Cardiff City U21",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

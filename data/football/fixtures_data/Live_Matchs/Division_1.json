@@ -1,78 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651705,
+            "ID": 1651707,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-17",
+            "DATE": "2026-12-18",
             "HEURE": "14:25:00",
-            "HORODATAGE": 29958625
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29958625,
-            "DEUXIEME PERIODE": 29958685
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 47,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 331,
-            "NOM": "Division 1",
-            "PAYS": "Kuwait",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 7",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 26631,
-                "NOM": "Al Jazira",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 3546,
-                "NOM": "Yarmouk",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1651706,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-17",
-            "HEURE": "14:25:00",
-            "HORODATAGE": 29958625
+            "HORODATAGE": 29960065
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -86,7 +20,7 @@
         "STATUT": {
             "RESULTAT": "Halftime",
             "TEMPS ECOULE": 45,
-            "EXTRAT": 1
+            "EXTRAT": 3
         },
         "LIGUE": {
             "ID": 331,
@@ -98,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 26629,
-                "NOM": "Shamiya",
+                "ID": 28487,
+                "NOM": "Ittihad Al-Shorta",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3545,
-                "NOM": "Khaitan",
+                "ID": 3544,
+                "NOM": "Burgan",
                 "VAINQUEUR": null
             }
         },
