@@ -8,13 +8,13 @@
         "DATE DE FIN": "2026-12-19",
         "HEURE DE FIN": "22:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-        "HEURE DE LA DERNIERE MODIFICATION": "14:29:52",
+        "HEURE DE LA DERNIERE MODIFICATION": "23:59:39",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Quarterfinal 1: INF vs TBD",
+            "NOM": "Quarterfinal 1: INF vs vsters",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -27,7 +27,7 @@
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:07:14",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:59:49",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
@@ -163,6 +163,14 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
             "HEURE DE LA DERNIERE MODIFICATION": "14:29:45",
             "ACRONYME": "INF"
+        },
+        {
+            "ID": 138280,
+            "NOM": "Västerås",
+            "LOCALISATION": "SE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "23:59:39",
+            "ACRONYME": "vsters"
         },
         {
             "ID": 139685,
@@ -410,6 +418,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
                     "HEURE DE LA DERNIERE MODIFICATION": "14:29:44"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138280,
+                "NOM": "Västerås",
+                "LOCALISATION": "SE",
+                "ACRONYME": "vsters",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 69314,
+                    "PSEUDO": "Gabzz",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+                },
+                {
+                    "ID": 69315,
+                    "PSEUDO": "rogue",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+                },
+                {
+                    "ID": 69316,
+                    "PSEUDO": "shiela",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+                },
+                {
+                    "ID": 69317,
+                    "PSEUDO": "ballik",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+                },
+                {
+                    "ID": 69523,
+                    "PSEUDO": "k0bra",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+                    "HEURE DE LA DERNIERE MODIFICATION": "23:59:38"
                 }
             ]
         },
