@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "08:00:00",
         "DATE DE FIN": "2026-12-20",
         "HEURE DE FIN": "12:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-        "HEURE DE LA DERNIERE MODIFICATION": "20:59:48",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+        "HEURE DE LA DERNIERE MODIFICATION": "16:24:03",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Semifinal 1: TBD vs TBD",
+            "NOM": "Semifinal 1: SGP vs Leon Esports TH",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:41:42",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:40",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "mlbb-world-championship-m8-2026-wildcard-playoffs",
             "TIER": "s",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Semifinal 2: TBD vs TBD",
+            "NOM": "Semifinal 2: FUT vs TEC.AR",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:41:42",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:54",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "mlbb-world-championship-m8-2026-wildcard-playoffs",
             "TIER": "s",
@@ -89,8 +89,350 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 138608,
+            "NOM": "Titan Esports Club AR",
+            "LOCALISATION": "EG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:00",
+            "ACRONYME": "TEC.AR"
+        },
+        {
+            "ID": 138876,
+            "NOM": "FUT Esports",
+            "LOCALISATION": "TR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:01",
+            "ACRONYME": "FUT"
+        },
+        {
+            "ID": 139723,
+            "NOM": "Saigon Phantom",
+            "LOCALISATION": "VN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:02",
+            "ACRONYME": "SGP"
+        },
+        {
+            "ID": 139772,
+            "NOM": "Leon Esports TH",
+            "LOCALISATION": "TH",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:03",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 138608,
+                "NOM": "Titan Esports Club AR",
+                "LOCALISATION": "EG",
+                "ACRONYME": "TEC.AR",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 54279,
+                    "PSEUDO": "Carvi",
+                    "ROLE": null,
+                    "PRENOM": "Carl",
+                    "NOM": "Vincent Tinio",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "NO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+                },
+                {
+                    "ID": 57109,
+                    "PSEUDO": "Alphonse",
+                    "ROLE": null,
+                    "PRENOM": "Ahmed Osama Ibrahim",
+                    "NOM": "Aly",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "EG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+                },
+                {
+                    "ID": 58530,
+                    "PSEUDO": "Boro",
+                    "ROLE": null,
+                    "PRENOM": "Meikel",
+                    "NOM": "Busch",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+                },
+                {
+                    "ID": 60897,
+                    "PSEUDO": "Throwboy",
+                    "ROLE": null,
+                    "PRENOM": "Osama",
+                    "NOM": "Saleh",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "EG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+                },
+                {
+                    "ID": 61173,
+                    "PSEUDO": "Quanok",
+                    "ROLE": "mid",
+                    "PRENOM": "Omar Sami ",
+                    "NOM": "Ali",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "EG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:59"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138876,
+                "NOM": "FUT Esports",
+                "LOCALISATION": "TR",
+                "ACRONYME": "FUT",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 54943,
+                    "PSEUDO": "Kazue",
+                    "ROLE": null,
+                    "PRENOM": "Mehmed Akif",
+                    "NOM": "Öztürk",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+                },
+                {
+                    "ID": 58524,
+                    "PSEUDO": "Blotzfet",
+                    "ROLE": null,
+                    "PRENOM": "Görkem",
+                    "NOM": "Altin",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:00"
+                },
+                {
+                    "ID": 58531,
+                    "PSEUDO": "ESKISKIN",
+                    "ROLE": null,
+                    "PRENOM": "Egemen",
+                    "NOM": "Önem",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+                },
+                {
+                    "ID": 63109,
+                    "PSEUDO": "Rx",
+                    "ROLE": null,
+                    "PRENOM": "Necdet Efe",
+                    "NOM": "Arslan",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+                },
+                {
+                    "ID": 66654,
+                    "PSEUDO": "Saiki",
+                    "ROLE": null,
+                    "PRENOM": "Mustafa",
+                    "NOM": "Ege Akın",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139723,
+                "NOM": "Saigon Phantom",
+                "LOCALISATION": "VN",
+                "ACRONYME": "SGP",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 54947,
+                    "PSEUDO": "Hehehehehehe",
+                    "ROLE": null,
+                    "PRENOM": "Lâm Văn",
+                    "NOM": "Đạt",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-10-10",
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 54948,
+                    "PSEUDO": "Jowga",
+                    "ROLE": null,
+                    "PRENOM": "Nguyễn Văn",
+                    "NOM": "Tô Đô",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 54951,
+                    "PSEUDO": "GNART",
+                    "ROLE": null,
+                    "PRENOM": "Phạm Ngọc",
+                    "NOM": "Trạng",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 57177,
+                    "PSEUDO": "Meow",
+                    "ROLE": "top",
+                    "PRENOM": "Nguyễn Đức",
+                    "NOM": "Nam",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 57178,
+                    "PSEUDO": "Daylight.",
+                    "ROLE": "adc",
+                    "PRENOM": "Việt Anh",
+                    "NOM": "Nguyễn",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "VN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139772,
+                "NOM": "Leon Esports TH",
+                "LOCALISATION": "TH",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:24:03"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 65707,
+                    "PSEUDO": "Kairo",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 65708,
+                    "PSEUDO": "xerross",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:03"
+                },
+                {
+                    "ID": 65709,
+                    "PSEUDO": "Karnnz",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 65711,
+                    "PSEUDO": "Sylvie",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+                },
+                {
+                    "ID": 67876,
+                    "PSEUDO": "Lrizz",
+                    "ROLE": null,
+                    "PRENOM": "Anousith",
+                    "NOM": "Apayasan",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "LA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:24:21"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "World Championship",
         "DATE DE LA DERNIERE MODIFICATION": "2024-06-03",
