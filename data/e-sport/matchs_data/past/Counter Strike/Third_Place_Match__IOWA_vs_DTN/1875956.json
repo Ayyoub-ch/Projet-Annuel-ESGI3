@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1875956,
+        "NOM": "Third_Place_Match__IOWA_vs_DTN",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "01:47:08",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "03:02:53",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "08:59:50",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242873,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2537,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "01:47:08",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "02:29:25",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138716,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242874,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1610,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "02:36:03",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "03:02:54",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138716,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138716,
+            "NOM": "Iowa Stormboar",
+            "LOCALISATION": "US",
+            "ACRONYME": "IOWA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:56:24"
+        },
+        {
+            "ID": 129547,
+            "NOM": "Detonate",
+            "LOCALISATION": "US",
+            "ACRONYME": "DTN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:25:15"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138716
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 129547
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22666,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "d",
+        "CASH PRIZE": "2500 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "08:59:50",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5535,
+        "NOM": "NSTLGA League",
+        "DATE DE MODIFICATION": "2026-06-10",
+        "HEURE DE MODIFICATION": "14:39:35"
+    },
+    "SERIE": {
+        "ID": 11297,
+        "NOM": "Black Pearl Cup 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-07",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "04:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "08:59:50"
+    }
+}

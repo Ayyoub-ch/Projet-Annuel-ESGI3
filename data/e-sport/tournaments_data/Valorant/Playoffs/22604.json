@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "18:00:00",
         "DATE DE FIN": "2026-12-18",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-08",
-        "HEURE DE LA DERNIERE MODIFICATION": "09:39:58",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+        "HEURE DE LA DERNIERE MODIFICATION": "02:32:41",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Grand final: TBD vs TBD",
+            "NOM": "Grand final: YFP vs Leones",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:07:23",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:32:52",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-playop",
             "TIER": "c",
@@ -39,8 +39,180 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 129204,
+            "NOM": "YFP Gaming",
+            "LOCALISATION": "CA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:32:41",
+            "ACRONYME": "YFP"
+        },
+        {
+            "ID": 139641,
+            "NOM": "Leones",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:32:41",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 129204,
+                "NOM": "YFP Gaming",
+                "LOCALISATION": "CA",
+                "ACRONYME": "YFP",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 18172,
+                    "PSEUDO": "moose",
+                    "ROLE": null,
+                    "PRENOM": "Kaleb",
+                    "NOM": "Jayne",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-03-19",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:40"
+                },
+                {
+                    "ID": 32489,
+                    "PSEUDO": "Saadhak",
+                    "ROLE": null,
+                    "PRENOM": "Matias",
+                    "NOM": "Delipetro",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-03-08",
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 57299,
+                    "PSEUDO": "notexxd",
+                    "ROLE": null,
+                    "PRENOM": "Jaden",
+                    "NOM": "Anderson",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-07-08",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 57451,
+                    "PSEUDO": "Jerrwin",
+                    "ROLE": null,
+                    "PRENOM": "Gurjiwan",
+                    "NOM": "Gill",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-01-08",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:40"
+                },
+                {
+                    "ID": 58674,
+                    "PSEUDO": "toozy",
+                    "ROLE": null,
+                    "PRENOM": "Anthony",
+                    "NOM": "De Leon",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-07-24",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139641,
+                "NOM": "Leones",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34532,
+                    "PSEUDO": "Virtyy",
+                    "ROLE": null,
+                    "PRENOM": "Leandro",
+                    "NOM": "Moreno",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-03",
+                    "NATIONALITE": "DO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 38214,
+                    "PSEUDO": "Jow",
+                    "ROLE": null,
+                    "PRENOM": "Juan Camilo Preciado",
+                    "NOM": "Ordoñez",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-11-28",
+                    "NATIONALITE": "CO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 42641,
+                    "PSEUDO": "Dragon",
+                    "ROLE": null,
+                    "PRENOM": "Jason",
+                    "NOM": "Carrillo",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 53031,
+                    "PSEUDO": "Mephisto05",
+                    "ROLE": null,
+                    "PRENOM": "Dante Armenta",
+                    "NOM": "Garfias",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-04-20",
+                    "NATIONALITE": "MX",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                },
+                {
+                    "ID": 64029,
+                    "PSEUDO": "Weegle",
+                    "ROLE": null,
+                    "PRENOM": "Brendan",
+                    "NOM": "Taylor",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-08-09",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "02:32:41"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "VCT",
         "DATE DE LA DERNIERE MODIFICATION": "2023-02-13",
