@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1881106,
+        "NOM": "Quarterfinal_4__ROU_vs_Indonesia",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "10:02:58",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "11:16:15",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242986,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1942,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "10:02:58",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "10:35:21",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133524,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242987,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1510,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "10:51:05",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "11:16:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133524,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133524,
+            "NOM": "Romania",
+            "LOCALISATION": "RO",
+            "ACRONYME": "ROU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:52"
+        },
+        {
+            "ID": 132207,
+            "NOM": "Indonesia",
+            "LOCALISATION": "ID",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133524
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 132207
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22684,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "ID",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "100,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "06:59:44",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4648,
+        "NOM": "IESF World Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:46:20"
+    },
+    "SERIE": {
+        "ID": 11295,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46"
+    }
+}

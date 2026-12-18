@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1881104,
+        "NOM": "Quarterfinal_2__Mongolia_vs_IQ",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "07:51:47",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "09:17:16",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242980,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1878,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "07:51:47",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "08:23:05",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133525,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242981,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2330,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "08:38:26",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "09:17:16",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133525,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 133525,
+            "NOM": "Mongolia",
+            "LOCALISATION": "MN",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:49"
+        },
+        {
+            "ID": 139770,
+            "NOM": "Iraq",
+            "LOCALISATION": "IQ",
+            "ACRONYME": "IQ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:49"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133525
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139770
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22684,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "ID",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "100,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "06:59:44",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4648,
+        "NOM": "IESF World Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:46:20"
+    },
+    "SERIE": {
+        "ID": 11295,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46"
+    }
+}
