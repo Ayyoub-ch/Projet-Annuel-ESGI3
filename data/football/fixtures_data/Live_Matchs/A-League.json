@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1593714,
-            "ARBITRE": "Alireza Faghani",
+            "ID": 1593720,
+            "ARBITRE": "Timothy Danaskos",
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
+            "DATE": "2026-12-18",
             "HEURE": "08:40:00",
-            "HORODATAGE": 29949640
+            "HORODATAGE": 29959720
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 123,
-            "NOM": "Coopers Stadium",
-            "VILLE": "Adelaide"
+            "ID": 20808,
+            "NOM": "Allianz Stadium",
+            "VILLE": "Sydney"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "A-League",
             "PAYS": "Australia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 8",
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 948,
-                "NOM": "Adelaide United",
-                "VAINQUEUR": false
+                "ID": 943,
+                "NOM": "Sydney",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 15550,
-                "NOM": "Macarthur",
-                "VAINQUEUR": true
+                "ID": 940,
+                "NOM": "Perth Glory",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

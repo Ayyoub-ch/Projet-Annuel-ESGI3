@@ -1,55 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637746,
+            "ID": 1637750,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-11",
+            "DATE": "2026-12-18",
             "HEURE": "08:30:00",
-            "HORODATAGE": 29949630
+            "HORODATAGE": 29959710
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 3230,
-            "NOM": "Stadion Galuh",
-            "VILLE": "Ciamis"
+            "ID": null,
+            "NOM": "Krakatau Steel Stadium",
+            "VILLE": "Cilegon"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 11
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 15,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 275,
             "NOM": "Liga 2",
             "PAYS": "Indonesia",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4234,
-                "NOM": "PSGC Ciamis",
-                "VAINQUEUR": false
+                "ID": 4229,
+                "NOM": "RANS Nusantara",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 4242,
-                "NOM": "Persiraja Banda Aceh",
-                "VAINQUEUR": true
+                "ID": 4243,
+                "NOM": "Persis Solo",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
