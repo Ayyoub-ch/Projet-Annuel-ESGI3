@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1868408,
+        "NOM": "Winners_match__THE_GRIT_vs_Invicta",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "14:20:51",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "17:45:04",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "20:29:58",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242478,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 4507,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "14:20:51",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "15:35:58",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139699,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242479,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2072,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "15:55:43",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "16:30:16",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137951,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242480,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3525,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "16:46:19",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "17:45:04",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137951,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139699,
+            "NOM": "THE GRIT",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:17:49"
+        },
+        {
+            "ID": 137951,
+            "NOM": "Invicta",
+            "LOCALISATION": "DK",
+            "ACRONYME": "Invicta",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:29:41"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139699
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137951
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22637,
+        "NOM": "Group D",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 137951,
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "14:30:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "17:45:05",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11280,
+        "NOM": "Season 60 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-11",
+        "HEURE DE MODIFICATION": "20:29:58"
+    }
+}

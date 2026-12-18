@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865621,
+        "NOM": "Upper_bracket_final__WBT.A_vs_SAW",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "18:33:23",
+        "DATE DE FIN": "2026-12-18",
+        "HEURE DE FIN": "21:14:38",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "16:44:08",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242304,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1733,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "18:33:25",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "19:02:18",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138976,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242305,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2769,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "19:10:28",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "19:56:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242306,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 4124,
+            "DATE DE DEBUT DE PARTIE": "2026-12-18",
+            "HEURE DE DEBUT DE PARTIE": "20:05:54",
+            "DATE DE FIN DE PARTIE": "2026-12-18",
+            "HEURE DE FIN DE PARTIE": "21:14:39",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126738,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138976,
+            "NOM": "WBT Academy",
+            "LOCALISATION": "UA",
+            "ACRONYME": "WBT.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:18:17"
+        },
+        {
+            "ID": 126738,
+            "NOM": "SAW",
+            "LOCALISATION": "PT",
+            "ACRONYME": "SAW",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:32:12"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138976
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 126738
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22628,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "PT",
+        "REGION": "WEU",
+        "TIER": "c",
+        "CASH PRIZE": "13,884 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "00:18:26",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5471,
+        "NOM": "Roman Imperium Cup",
+        "DATE DE MODIFICATION": "2025-12-17",
+        "HEURE DE MODIFICATION": "18:40:37"
+    },
+    "SERIE": {
+        "ID": 11277,
+        "NOM": "Season 10 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "16:44:08"
+    }
+}

@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-19",
         "HEURE DE FIN": "22:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-        "HEURE DE LA DERNIERE MODIFICATION": "17:01:18",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:55:10",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,7 +16,7 @@
         {
             "NOM": "Quarterfinal 2: MSC vs KOMANDA",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -27,7 +27,7 @@
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:02:32",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:01:17",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
@@ -41,30 +41,30 @@
         {
             "NOM": "Quarterfinal 1: INF vs vsters",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-18",
-            "HEURE PRÉVUE": "19:00:00",
+            "HEURE PRÉVUE": "19:15:00",
             "DATE DE DEBUT": "2026-12-18",
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:38:44",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:51:42",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
+                "MAIN": false,
                 "LANGUE": "en",
-                "LIEN BRUTE": "https://www.twitch.tv/Epicbet1x2"
+                "LIEN BRUTE": "https://kick.com/cryck"
             }
         },
         {
-            "NOM": "Semifinal 1: HAVU vs TBD",
+            "NOM": "Semifinal 1: HAVU vs MSC",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -77,7 +77,7 @@
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:09:06",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:22:16",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Semifinal 2: SPE vs TBD",
+            "NOM": "Semifinal 2: SPE vs INF",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:09:23",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:45:17",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
@@ -128,6 +128,31 @@
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
             "HEURE DE LA DERNIERE MODIFICATION": "15:09:33",
+            "PRIZEPOOL": "10000 United States Dollar",
+            "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.twitch.tv/Epicbet1x2"
+            }
+        },
+        {
+            "NOM": "SPE vs MSC",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-19",
+            "HEURE PRÉVUE": "16:00:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:24:10",
             "PRIZEPOOL": "10000 United States Dollar",
             "SLUG": "cs-go-epicbet-open-2-2026-playoffs",
             "TIER": "d",
@@ -168,8 +193,8 @@
             "ID": 138280,
             "NOM": "Västerås",
             "LOCALISATION": "SE",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:59:39",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:55:10",
             "ACRONYME": "vsters"
         },
         {
@@ -440,10 +465,23 @@
                 "NOM": "Västerås",
                 "LOCALISATION": "SE",
                 "ACRONYME": "vsters",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-                "HEURE DE LA DERNIERE MODIFICATION": "23:59:39"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:55:10"
             },
             "JOUEURS": [
+                {
+                    "ID": 24876,
+                    "PSEUDO": "BOROS",
+                    "ROLE": null,
+                    "PRENOM": "Mohammad",
+                    "NOM": "Malhas",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-05-04",
+                    "NATIONALITE": "JO",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:55:10"
+                },
                 {
                     "ID": 69314,
                     "PSEUDO": "Gabzz",

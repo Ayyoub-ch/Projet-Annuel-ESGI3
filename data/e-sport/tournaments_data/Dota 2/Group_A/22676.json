@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "10:00:00",
         "DATE DE FIN": "2026-12-23",
         "HEURE DE FIN": "16:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:21:14",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+        "HEURE DE LA DERNIERE MODIFICATION": "20:42:02",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -116,7 +116,7 @@
         {
             "NOM": "CH vs HULIGANI",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -127,7 +127,7 @@
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:57:04",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:03:33",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-group-a",
             "TIER": "c",
@@ -141,18 +141,18 @@
         {
             "NOM": "LYNX vs Z10",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-18",
-            "HEURE PRÉVUE": "19:00:00",
+            "HEURE PRÉVUE": "21:00:00",
             "DATE DE DEBUT": "2026-12-18",
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:03:18",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:02:34",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-group-a",
             "TIER": "c",
@@ -410,8 +410,8 @@
             "ID": 138842,
             "NOM": "HULIGANI",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:30:05",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:26:42",
             "ACRONYME": null
         },
         {
@@ -613,10 +613,23 @@
                 "NOM": "HULIGANI",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-                "HEURE DE LA DERNIERE MODIFICATION": "18:30:05"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                "HEURE DE LA DERNIERE MODIFICATION": "18:26:42"
             },
             "JOUEURS": [
+                {
+                    "ID": 10653,
+                    "PSEUDO": "TheChosenOne",
+                    "ROLE": "3",
+                    "PRENOM": "Aliaksei",
+                    "NOM": "Karanevich",
+                    "AGE": 33,
+                    "DATE DE NAISSANCE": "1993-12-12",
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:26:41"
+                },
                 {
                     "ID": 12572,
                     "PSEUDO": "TA2000",
