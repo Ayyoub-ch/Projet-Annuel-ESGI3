@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-22",
         "HEURE DE FIN": "19:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-        "HEURE DE LA DERNIERE MODIFICATION": "15:23:45",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:19:10",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Semifinal 2: gpk Team vs TBD",
+            "NOM": "Upper Bracket Semifinal 2: gpk Team vs Avice Team",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:26:32",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:26",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Lower Bracket Quarterfinal 1: TBD vs TBD",
+            "NOM": "Lower Bracket Quarterfinal 1: TBD vs Lizok_ssk Team",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:26:33",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:19:28",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -224,6 +224,22 @@
             "ACRONYME": "Stray"
         },
         {
+            "ID": 139794,
+            "NOM": "Lizok_ssk Team",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:19:10",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139796,
+            "NOM": "Avice Team",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:12",
+            "ACRONYME": null
+        },
+        {
             "ID": 139797,
             "NOM": "gpk Team",
             "LOCALISATION": "RU",
@@ -307,6 +323,160 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139794,
+                "NOM": "Lizok_ssk Team",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:19:10"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24551,
+                    "PSEUDO": "watson",
+                    "ROLE": "1",
+                    "PRENOM": "Alimzhan",
+                    "NOM": "Islambekov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-04-30",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:19:09"
+                },
+                {
+                    "ID": 42639,
+                    "PSEUDO": "salamat1",
+                    "ROLE": "4",
+                    "PRENOM": "Salamat",
+                    "NOM": "Sadir",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-07-26",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:19:10"
+                },
+                {
+                    "ID": 49545,
+                    "PSEUDO": "mangekyou",
+                    "ROLE": "3",
+                    "PRENOM": "Mark",
+                    "NOM": "Kharlamov",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-07-21",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:19:10"
+                },
+                {
+                    "ID": 69533,
+                    "PSEUDO": "arctraining",
+                    "ROLE": "5",
+                    "PRENOM": "Viktoria",
+                    "NOM": "Godinova",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:19:10"
+                },
+                {
+                    "ID": 69534,
+                    "PSEUDO": "lizok_ssk",
+                    "ROLE": "2",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:19:09"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139796,
+                "NOM": "Avice Team",
+                "LOCALISATION": "RU",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:18:12"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9608,
+                    "PSEUDO": "Cooman",
+                    "ROLE": "1",
+                    "PRENOM": "Zaur",
+                    "NOM": "Shakhmurzaev",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-08-12",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:11"
+                },
+                {
+                    "ID": 59023,
+                    "PSEUDO": "Avice",
+                    "ROLE": "2",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:12"
+                },
+                {
+                    "ID": 59037,
+                    "PSEUDO": "Earthq",
+                    "ROLE": "4",
+                    "PRENOM": "Roman",
+                    "NOM": "Zaitsev",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:12"
+                },
+                {
+                    "ID": 62450,
+                    "PSEUDO": "uglyfacekid",
+                    "ROLE": "5",
+                    "PRENOM": "Rostislav",
+                    "NOM": "Pankov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:12"
+                },
+                {
+                    "ID": 62451,
+                    "PSEUDO": "blindzone",
+                    "ROLE": "3",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:12"
                 }
             ]
         },

@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-21",
         "HEURE DE FIN": "02:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-        "HEURE DE LA DERNIERE MODIFICATION": "21:04:38",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:22:59",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,18 +16,18 @@
         {
             "NOM": "Upper Bracket Semifinal 1: 9z vs LFC",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-19",
-            "HEURE PRÉVUE": "16:00:00",
+            "HEURE PRÉVUE": "16:40:00",
             "DATE DE DEBUT": "2026-12-19",
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:45:05",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:10:45",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -41,18 +41,18 @@
         {
             "NOM": "Upper Bracket Semifinal 2: SHIN vs PPG",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-19",
-            "HEURE PRÉVUE": "19:30:00",
+            "HEURE PRÉVUE": "19:00:00",
             "DATE DE DEBUT": "2026-12-19",
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:45:45",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:03:02",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Final: TBD vs TBD",
+            "NOM": "Upper Bracket Final: 9z vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-19",
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:09:50",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:49:01",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Lower Bracket Semifinal: TBD vs TBD",
+            "NOM": "Lower Bracket Semifinal: LFC vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:55:41",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:49:01",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -169,8 +169,8 @@
             "ID": 126709,
             "NOM": "9z",
             "LOCALISATION": "AR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:12:19",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:22:54",
             "ACRONYME": "9z"
         },
         {
@@ -193,8 +193,8 @@
             "ID": 139754,
             "NOM": "LA FALCONETA",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "13:12:50",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:22:59",
             "ACRONYME": "LFC"
         }
     ],
@@ -205,8 +205,8 @@
                 "NOM": "9z",
                 "LOCALISATION": "AR",
                 "ACRONYME": "9z",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:22:54"
             },
             "JOUEURS": [
                 {
@@ -273,6 +273,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
                     "HEURE DE LA DERNIERE MODIFICATION": "13:12:19"
+                },
+                {
+                    "ID": 59523,
+                    "PSEUDO": "daker",
+                    "ROLE": null,
+                    "PRENOM": "Dante",
+                    "NOM": "Quinteros",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:22:54"
                 }
             ]
         },
@@ -436,8 +449,8 @@
                 "NOM": "LA FALCONETA",
                 "LOCALISATION": "",
                 "ACRONYME": "LFC",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "13:12:50"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:22:59"
             },
             "JOUEURS": [
                 {
@@ -478,6 +491,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
                     "HEURE DE LA DERNIERE MODIFICATION": "13:12:21"
+                },
+                {
+                    "ID": 69367,
+                    "PSEUDO": "L4CER",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:22:59"
                 },
                 {
                     "ID": 69387,

@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1877217,
+        "NOM": "Lower_Bracket_Quarterfinals_2__FF_vs_Snake_Team",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "14:04:10",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "18:05:43",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "03:27:06",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54352,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 6825,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "14:04:10",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "15:57:56",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139782,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54353,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3626,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "15:57:57",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "16:58:24",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129194,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54354,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 4037,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "16:58:26",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "18:05:44",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129194,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129194,
+            "NOM": "Fire Flux Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:46:22"
+        },
+        {
+            "ID": 139782,
+            "NOM": "Snake Team",
+            "LOCALISATION": "TR",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:23:45"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129194
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139782
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22679,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": "TR",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "17:46:22",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5583,
+        "NOM": "Spike Series",
+        "DATE DE MODIFICATION": "2026-11-04",
+        "HEURE DE MODIFICATION": "16:25:32"
+    },
+    "SERIE": {
+        "ID": 11302,
+        "NOM": "Convergence EMEA - Türkiye 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-04",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "03:27:06"
+    }
+}

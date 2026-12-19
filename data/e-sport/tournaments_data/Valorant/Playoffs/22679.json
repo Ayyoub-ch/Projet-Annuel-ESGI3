@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "15:00:00",
         "DATE DE FIN": "2026-12-26",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:43:16",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:46:22",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -41,7 +41,7 @@
         {
             "NOM": "Lower Bracket Quarterfinals 2: FF vs Snake Team",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -52,7 +52,7 @@
             "DATE DE FIN": "2026-12-19",
             "HEURE DE FIN": "2026-12-19",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:57:57",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:31:01",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-spike-series-convergence-emea-turkiye-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Lower Bracket Semifinal : MISA vs TBD",
+            "NOM": "Lower Bracket Semifinal : MISA vs FF",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:38:12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:05:44",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-spike-series-convergence-emea-turkiye-2026-playoffs",
             "TIER": "d",
@@ -169,8 +169,8 @@
             "ID": 129194,
             "NOM": "Fire Flux Esports",
             "LOCALISATION": "TR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "11:32:39",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:46:22",
             "ACRONYME": "FF"
         },
         {
@@ -209,8 +209,8 @@
             "ID": 139782,
             "NOM": "Snake Team",
             "LOCALISATION": "TR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:43:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:23:45",
             "ACRONYME": null
         }
     ],
@@ -221,10 +221,49 @@
                 "NOM": "Fire Flux Esports",
                 "LOCALISATION": "TR",
                 "ACRONYME": "FF",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-                "HEURE DE LA DERNIERE MODIFICATION": "11:32:39"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:46:22"
             },
             "JOUEURS": [
+                {
+                    "ID": 43726,
+                    "PSEUDO": "Crewen",
+                    "ROLE": null,
+                    "PRENOM": "Eren ",
+                    "NOM": "Sargın",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-11-17",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:46:22"
+                },
+                {
+                    "ID": 47831,
+                    "PSEUDO": "antsy",
+                    "ROLE": null,
+                    "PRENOM": "Yağız",
+                    "NOM": "Güngör",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-03-20",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:42"
+                },
+                {
+                    "ID": 50032,
+                    "PSEUDO": "xeus",
+                    "ROLE": null,
+                    "PRENOM": "Doğan",
+                    "NOM": "Gözgen",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-25",
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:46:22"
+                },
                 {
                     "ID": 51790,
                     "PSEUDO": "DRKY",
@@ -265,6 +304,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "03:15:08"
                 },
                 {
+                    "ID": 63995,
+                    "PSEUDO": "b1sqüw1",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:46:21"
+                },
+                {
                     "ID": 69401,
                     "PSEUDO": "Nyanist",
                     "ROLE": null,
@@ -289,6 +341,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
                     "HEURE DE LA DERNIERE MODIFICATION": "03:15:08"
+                },
+                {
+                    "ID": 69565,
+                    "PSEUDO": "portlyyyy",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:42"
                 }
             ]
         },
@@ -645,8 +710,8 @@
                 "NOM": "Snake Team",
                 "LOCALISATION": "TR",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-                "HEURE DE LA DERNIERE MODIFICATION": "19:43:16"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "16:23:45"
             },
             "JOUEURS": [
                 {
@@ -661,6 +726,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
                     "HEURE DE LA DERNIERE MODIFICATION": "03:19:56"
+                },
+                {
+                    "ID": 69404,
+                    "PSEUDO": "panw1d",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:44"
                 },
                 {
                     "ID": 69524,
@@ -713,6 +791,58 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
                     "HEURE DE LA DERNIERE MODIFICATION": "19:43:16"
+                },
+                {
+                    "ID": 69566,
+                    "PSEUDO": "xdwsa",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:43"
+                },
+                {
+                    "ID": 69567,
+                    "PSEUDO": "Ghobes",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:44"
+                },
+                {
+                    "ID": 69568,
+                    "PSEUDO": "Niwsua",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:44"
+                },
+                {
+                    "ID": 69569,
+                    "PSEUDO": "clover",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "16:23:45"
                 }
             ]
         }
