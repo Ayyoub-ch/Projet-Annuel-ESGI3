@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637750,
+            "ID": 1637752,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
+            "DATE": "2026-12-19",
             "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
+            "HORODATAGE": 29961150
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,12 +14,12 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Krakatau Steel Stadium",
-            "VILLE": "Cilegon"
+            "NOM": "Stadion Kera Sakti",
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 15,
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4229,
-                "NOM": "RANS Nusantara",
-                "VAINQUEUR": true
+                "ID": 24994,
+                "NOM": "Dejan",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 4243,
-                "NOM": "Persis Solo",
-                "VAINQUEUR": false
+                "ID": 2450,
+                "NOM": "Persela Lamongan",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 0,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

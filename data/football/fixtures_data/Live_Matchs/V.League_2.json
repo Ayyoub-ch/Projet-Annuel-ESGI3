@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1635046,
+            "ID": 1635049,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
+            "DATE": "2026-12-19",
             "HEURE": "08:30:00",
-            "HORODATAGE": 29959710
+            "HORODATAGE": 29961150
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 6344,
+            "NOM": "Long An Stadium",
+            "VILLE": "Tan An"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
+            "TEMPS ECOULE": 5,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 28215,
-                "NOM": "Lam Dong",
+                "ID": 9165,
+                "NOM": "Long An",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 28216,
-                "NOM": "Thai Nguyen",
+                "ID": 3668,
+                "NOM": "Binh Duong",
                 "VAINQUEUR": null
             }
         },

@@ -1,12 +1,78 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1576036,
-            "ARBITRE": "T. Owen",
+            "ID": 1640146,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29961150
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3801,
+            "NOM": "Bangabandhu National Stadium",
+            "VILLE": "Dhaka"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 4,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 398,
+            "NOM": "Premier League",
+            "PAYS": "Bangladesh",
+            "SAISON": 2027,
+            "TOUR": "Regular Season - 9",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5009,
+                "NOM": "Abahani",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 5014,
+                "NOM": "Mohammedan Dhaka",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1640148,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "08:30:00",
+            "HORODATAGE": 29961150
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,31 +80,31 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "The Hollingsworth Group Stadium",
-            "VILLE": "Broughton"
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 14,
+            "TEMPS ECOULE": 4,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 110,
+            "ID": 398,
             "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
+            "PAYS": "Bangladesh",
+            "SAISON": 2027,
+            "TOUR": "Regular Season - 9",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4909,
-                "NOM": "Airbus UK",
+                "ID": 28429,
+                "NOM": "City Club",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 362,
-                "NOM": "Llandudno",
+                "ID": 25415,
+                "NOM": "Dhaka Wanderers",
                 "VAINQUEUR": null
             }
         },
@@ -67,384 +133,54 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1576037,
-            "ARBITRE": "B. Markham-Jones",
+            "ID": 1607349,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "07:00:00",
+            "HORODATAGE": 29961060
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961060,
+            "DEUXIEME PERIODE": 29961120
         },
         "STADE": {
-            "ID": 19181,
-            "NOM": "Manor Road",
-            "VILLE": "Ammanford"
+            "ID": 3384,
+            "NOM": "Mong Kok Stadium",
+            "VILLE": "Hong Kong"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 80,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 110,
+            "ID": 380,
             "NOM": "Premier League",
-            "PAYS": "Wales",
+            "PAYS": "Hong-Kong",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
+            "TOUR": "Regular Season - 10",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2188,
-                "NOM": "Ammanford AFC",
+                "ID": 4451,
+                "NOM": "Eastern",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 361,
-                "NOM": "Barry Town",
+                "ID": 4207,
+                "NOM": "Warriors",
                 "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1576038,
-            "ARBITRE": "D. Morgan",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 1671,
-            "NOM": "Old road",
-            "VILLE": "Briton Ferry"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 15,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 110,
-            "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 2201,
-                "NOM": "Briton Ferry",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 356,
-                "NOM": "Caernarfon Town",
-                "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1576040,
-            "ARBITRE": "J. Walker",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 1686,
-            "NOM": "Cyncoed Campus",
-            "VILLE": "Cardiff"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 14,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 110,
-            "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 353,
-                "NOM": "Cardiff MET",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 357,
-                "NOM": "GAP Connah S Quay FC",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1576041,
-            "ARBITRE": "A. Jones",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 19231,
-            "NOM": "Llanelian Road",
-            "VILLE": "Colwyn Bay"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 15,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 110,
-            "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5611,
-                "NOM": "Colwyn Bay",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 354,
-                "NOM": "The New Saints",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
             "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1576042,
-            "ARBITRE": "N. Pratt",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 4198,
-            "NOM": "Ground Cae-y-Castell",
-            "VILLE": "Flint"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 15,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 110,
-            "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5614,
-                "NOM": "Flint Town United",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 6479,
-                "NOM": "Trefelin",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1576043,
-            "ARBITRE": "A. D. Livesey",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Bryntirion Park",
-            "VILLE": "Bridgend"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 16,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 110,
-            "NOM": "Premier League",
-            "PAYS": "Wales",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 20",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 2191,
-                "NOM": "Penybont",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 6459,
-                "NOM": "Holywell",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
