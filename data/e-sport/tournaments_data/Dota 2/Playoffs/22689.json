@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "10:00:00",
         "DATE DE FIN": "2026-12-22",
         "HEURE DE FIN": "19:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-        "HEURE DE LA DERNIERE MODIFICATION": "18:28:33",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:23:45",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Upper Bracket Semifinal 1: TBD vs TBD",
+            "NOM": "Upper Bracket Semifinal 1: Stray vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:26:31",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:24:36",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -216,6 +216,14 @@
     ],
     "EQUIPES": [
         {
+            "ID": 136962,
+            "NOM": "Stray Team",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:23:45",
+            "ACRONYME": "Stray"
+        },
+        {
             "ID": 139797,
             "NOM": "gpk Team",
             "LOCALISATION": "RU",
@@ -225,6 +233,83 @@
         }
     ],
     "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 136962,
+                "NOM": "Stray Team",
+                "LOCALISATION": "RU",
+                "ACRONYME": "Stray",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9471,
+                    "PSEUDO": "iLTW",
+                    "ROLE": "1",
+                    "PRENOM": "Igor",
+                    "NOM": "Filatov",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-10-29",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:23:44"
+                },
+                {
+                    "ID": 25359,
+                    "PSEUDO": "DkFogas",
+                    "ROLE": "3",
+                    "PRENOM": "Vladislav",
+                    "NOM": "Frolov",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-07-01",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                },
+                {
+                    "ID": 52671,
+                    "PSEUDO": "Vovapain",
+                    "ROLE": "5",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                },
+                {
+                    "ID": 53503,
+                    "PSEUDO": "waveformn",
+                    "ROLE": "4",
+                    "PRENOM": "Konstantin",
+                    "NOM": "Kovalev",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-07-23",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                },
+                {
+                    "ID": 59030,
+                    "PSEUDO": "Stray",
+                    "ROLE": "2",
+                    "PRENOM": "Oleg",
+                    "NOM": "Bocharov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                }
+            ]
+        },
         {
             "EQUIPE": {
                 "ID": 139797,
