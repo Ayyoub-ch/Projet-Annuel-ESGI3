@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1565337,
-            "ARBITRE": null,
+            "ID": 1565339,
+            "ARBITRE": "Istvan Kovacs, Romania",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29960100
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,12 +14,12 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Central Stadium Hagi Academy",
-            "VILLE": "Ovidiu"
+            "NOM": "Stadionul Ilie Oană",
+            "VILLE": "Ploiesti"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 29,
+            "TEMPS ECOULE": 36,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2596,
-                "NOM": "Farul Constanta",
-                "VAINQUEUR": true
+                "ID": 2598,
+                "NOM": "Petrolul Ploiesti",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2592,
-                "NOM": "Arges Pitesti",
-                "VAINQUEUR": false
+                "ID": 2578,
+                "NOM": "FC Voluntari",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 0
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

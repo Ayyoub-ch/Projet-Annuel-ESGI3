@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1614971,
+            "ID": 1614984,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 28,
+            "TEMPS ECOULE": 8,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Tercera División RFEF - Group 8",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 8 - 15",
+            "TOUR": "Group 8 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9722,
-                "NOM": "Arandina",
+                "ID": 9733,
+                "NOM": "Mirandés II",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 17538,
-                "NOM": "Palencia CF",
+                "ID": 15354,
+                "NOM": "Colegios Diocesanos",
                 "VAINQUEUR": null
             }
         },
@@ -50,72 +50,6 @@
             "MI-TEMPS": {
                 "LOCAUX": 0,
                 "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1614977,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 75,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 446,
-            "NOM": "Tercera División RFEF - Group 8",
-            "PAYS": "Spain",
-            "SAISON": 2026,
-            "TOUR": "Group 8 - 15",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 9728,
-                "NOM": "Cristo Atlético",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 28106,
-                "NOM": "Calasanz de Soria",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 3,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1651647,
+            "ID": 1651646,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
-            "ID": 3486,
-            "NOM": "Charles Abela Memorial Stadium",
-            "VILLE": "Mosta"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 31,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 82,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4627,
-                "NOM": "Mosta",
+                "ID": 17710,
+                "NOM": "Mgarr United",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 3651,
-                "NOM": "Santa Lucía",
+                "ID": 19912,
+                "NOM": "Attard",
                 "VAINQUEUR": false
             }
         },
@@ -48,7 +48,7 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -67,16 +67,16 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1654178,
+            "ID": 1651649,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
             "ID": null,
@@ -84,8 +84,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 26,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 83,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -98,13 +98,79 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4608,
-                "NOM": "Qormi",
+                "ID": 4612,
+                "NOM": "Swieqi United",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 696,
+                "NOM": "Balzan FC",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 6
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 4
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1651650,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 76,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 821,
+            "NOM": "FA Trophy",
+            "PAYS": "Malta",
+            "SAISON": 2026,
+            "TOUR": "Round of 32",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 659,
+                "NOM": "Valletta FC",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 4620,
-                "NOM": "Melita",
+                "ID": 2277,
+                "NOM": "Birkirkara",
                 "VAINQUEUR": null
             }
         },

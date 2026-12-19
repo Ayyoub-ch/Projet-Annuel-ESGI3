@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1550243,
-            "ARBITRE": "Juan Luca Sacchi",
+            "ID": 1550244,
+            "ARBITRE": "Rosario Abisso",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 911,
-            "NOM": "Stadio Via del Mare",
-            "VILLE": "Lecce"
+            "ID": 935,
+            "NOM": "Mapei Stadium – Città del Tricolore",
+            "VILLE": "Reggio Emilia"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 16,
+            "TEMPS ECOULE": 38,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 867,
-                "NOM": "Lecce",
-                "VAINQUEUR": false
+                "ID": 488,
+                "NOM": "Sassuolo",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 505,
-                "NOM": "Inter",
-                "VAINQUEUR": true
+                "ID": 523,
+                "NOM": "Parma",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

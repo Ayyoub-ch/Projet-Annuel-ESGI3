@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1575257,
-            "ARBITRE": "Timo Gerach",
+            "ID": 1575259,
+            "ARBITRE": "Daniel Siebert",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 700,
-            "NOM": "Allianz Arena",
-            "VILLE": "Munich"
+            "ID": 699,
+            "NOM": "BayArena",
+            "VILLE": "Bayer Leverkusen"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 32,
+            "TEMPS ECOULE": 8,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +32,211 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 157,
-                "NOM": "Bayern München",
+                "ID": 168,
+                "NOM": "Bayer Leverkusen",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 169,
+                "NOM": "Eintracht Frankfurt",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1575261,
+            "ARBITRE": "Harm Osmers",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 698,
+            "NOM": "WWK Arena",
+            "VILLE": "Augsburg"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 9,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 78,
+            "NOM": "Bundesliga",
+            "PAYS": "Germany",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 170,
+                "NOM": "FC Augsburg",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 185,
+                "NOM": "SC Paderborn 07",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1575264,
+            "ARBITRE": "Daniel Schlager",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 710,
+            "NOM": "Ursapharm-Arena an der Kaiserlinde",
+            "VILLE": "Spiesen-Elversberg"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 8,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 78,
+            "NOM": "Bundesliga",
+            "PAYS": "Germany",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1660,
+                "NOM": "SV Elversberg",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 175,
+                "NOM": "Hamburger SV",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1575265,
+            "ARBITRE": "Max Burda",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 11899,
+            "NOM": "MEWA Arena",
+            "VILLE": "Mainz"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 9,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 78,
+            "NOM": "Bundesliga",
+            "PAYS": "Germany",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 164,
+                "NOM": "FSV Mainz 05",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 162,
-                "NOM": "Werder Bremen",
+                "ID": 192,
+                "NOM": "1. FC Köln",
                 "VAINQUEUR": false
             }
         },

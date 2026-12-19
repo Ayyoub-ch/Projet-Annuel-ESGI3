@@ -1,21 +1,153 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1611480,
+            "ID": 1607496,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "14:15:00",
-            "HORODATAGE": 29960055
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Metlaoui Municipal stadium",
+            "VILLE": "Metlaoui"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 79,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 202,
+            "NOM": "Ligue 1",
+            "PAYS": "Tunisia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 11",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 984,
+                "NOM": "ES Metlaoui",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 981,
+                "NOM": "CA Bizertin",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1611478,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 21,
-            "NOM": "Stade de l'Unité Maghrébine",
-            "VILLE": "Bejaia"
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 77,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 186,
+            "NOM": "Ligue 1",
+            "PAYS": "Algeria",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 13",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 20699,
+                "NOM": "JS El Biar",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 909,
+                "NOM": "US Biskra",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1611479,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 11109,
+            "NOM": "Stade Amar Hamam",
+            "VILLE": "Khenchela"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
@@ -32,23 +164,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 10780,
-                "NOM": "Olympique Akbou",
-                "VAINQUEUR": null
+                "ID": 10752,
+                "NOM": "Khenchela",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 905,
-                "NOM": "ES Setif",
-                "VAINQUEUR": null
+                "ID": 10777,
+                "NOM": "MB Rouisset",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

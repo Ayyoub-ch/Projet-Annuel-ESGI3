@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637006,
+            "ID": 1637022,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
+            "DATE": "2026-12-19",
             "HEURE": "13:00:00",
-            "HORODATAGE": 29944140
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29944140,
-            "DEUXIEME PERIODE": 29944200
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
             "ID": null,
@@ -19,7 +19,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 53,
+            "TEMPS ECOULE": 78,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "Super League 2",
             "PAYS": "Greece",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 12367,
-                "NOM": "Nestos Chrisoupolis",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
                 "ID": 2102,
                 "NOM": "Apollon Pontou",
                 "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 22244,
+                "NOM": "Ellas Syros",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
@@ -67,16 +67,16 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1637011,
+            "ID": 1637024,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-07",
+            "DATE": "2026-12-19",
             "HEURE": "13:00:00",
-            "HORODATAGE": 29944140
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29944140,
-            "DEUXIEME PERIODE": 29944200
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
             "ID": null,
@@ -85,7 +85,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 56,
+            "TEMPS ECOULE": 79,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,13 +93,13 @@
             "NOM": "Super League 2",
             "PAYS": "Greece",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 26587,
-                "NOM": "Pyrgos 1968",
+                "ID": 5056,
+                "NOM": "Niki Volos",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
@@ -109,7 +109,7 @@
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
+            "LOCAUX": 2,
             "VISITEURS": 0
         },
         "SCORES": {

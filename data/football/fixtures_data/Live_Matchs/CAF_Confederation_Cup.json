@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653769,
+            "ID": 1647738,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Stade du 20 Août 1955",
-            "VILLE": "Algiers"
+            "ID": 3943,
+            "NOM": "Nkoloma Stadium",
+            "VILLE": "Lusaka"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 81,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 904,
-                "NOM": "CR Belouizdad",
-                "VAINQUEUR": true
+                "ID": 5213,
+                "NOM": "Red Arrows",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 8064,
-                "NOM": "Maniema Union",
-                "VAINQUEUR": false
+                "ID": 24353,
+                "NOM": "Singida Black Stars",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 0
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

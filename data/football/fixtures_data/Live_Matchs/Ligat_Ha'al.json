@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1555575,
+            "ID": 1555578,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -18,74 +18,8 @@
             "VILLE": "Tel Aviv"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 32,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 383,
-            "NOM": "Ligat Ha'al",
-            "PAYS": "Israel",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 604,
-                "NOM": "Maccabi Tel Aviv",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 4486,
-                "NOM": "Hapoel Katamon",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1555574,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 3420,
-            "NOM": "Kiryat Shmona Municipal Stadium",
-            "VILLE": "Kiryat Shmona"
-        },
-        "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 71,
+            "TEMPS ECOULE": 79,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,24 +27,24 @@
             "NOM": "Ligat Ha'al",
             "PAYS": "Israel",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4510,
-                "NOM": "Ironi Kiryat Shmona",
+                "ID": 4501,
+                "NOM": "Hapoel Tel Aviv",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 4495,
-                "NOM": "Maccabi Petah Tikva",
+                "ID": 2253,
+                "NOM": "Hapoel Haifa",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {

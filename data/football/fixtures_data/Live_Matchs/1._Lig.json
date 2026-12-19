@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1585857,
-            "ARBITRE": "Burak Pakkan",
+            "ID": 1585871,
+            "ARBITRE": "Burak Demirkiran",
             "ZONE": "UTC",
-            "DATE": "2026-12-17",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29958600
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 8397,
-            "NOM": "21 Kasım Stadium",
-            "VILLE": "Mardin"
+            "ID": 12125,
+            "NOM": "Esenler Stadium",
+            "VILLE": "Istanbul"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 68,
+            "TEMPS ECOULE": 80,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,84 @@
             "NOM": "1. Lig",
             "PAYS": "Turkey",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 19",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 6533,
-                "NOM": "Mardin 1969",
+                "ID": 7402,
+                "NOM": "Esenler Erokspor",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 3584,
+                "NOM": "Bandırmaspor",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 7,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 4,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1585875,
+            "ARBITRE": "Melih Aldemir",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 19613,
+            "NOM": "RHG Enertürk Enerji Stadium",
+            "VILLE": "Kayseri"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 75,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 204,
+            "NOM": "1. Lig",
+            "PAYS": "Turkey",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 19",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1001,
+                "NOM": "Kayserispor",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3605,
-                "NOM": "Sarıyer",
+                "ID": 3569,
+                "NOM": "Boluspor",
                 "VAINQUEUR": null
             }
         },

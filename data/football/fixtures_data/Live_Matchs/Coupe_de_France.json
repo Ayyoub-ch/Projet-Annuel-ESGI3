@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653649,
-            "ARBITRE": "P. Gaillouste",
+            "ID": 1653651,
+            "ARBITRE": "T. Leprodhomme",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,12 +14,78 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade Didier-Deschamps",
+            "NOM": "Stade Pierre Brisson",
+            "VILLE": "Beauvais"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 8,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 66,
+            "NOM": "Coupe de France",
+            "PAYS": "France",
+            "SAISON": 2026,
+            "TOUR": "Round of 64",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1291,
+                "NOM": "Chambly Thelle FC",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1309,
+                "NOM": "Epinal",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653658,
+            "ARBITRE": "B. Millot",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stade Courtois Fillot",
             "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 14,
+            "TEMPS ECOULE": 9,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +98,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 10166,
-                "NOM": "Bayonne",
+                "ID": 3071,
+                "NOM": "Limonest",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 77,
-                "NOM": "Angers",
+                "ID": 3012,
+                "NOM": "Annecy",
                 "VAINQUEUR": null
             }
         },
@@ -67,144 +133,12 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653653,
-            "ARBITRE": "H. Ben El Hadj Salem",
+            "ID": 1653674,
+            "ARBITRE": "J. Brisard",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 21429,
-            "NOM": "Stade Gabriel Montpied",
-            "VILLE": "Clermont-Ferrand"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 66,
-            "NOM": "Coupe de France",
-            "PAYS": "France",
-            "SAISON": 2026,
-            "TOUR": "Round of 64",
-            "CLASSEMENT EXISTANT": false
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 99,
-                "NOM": "Clermont Foot",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 104,
-                "NOM": "RED Star FC 93",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1653664,
-            "ARBITRE": "T. Vincent",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 681,
-            "NOM": "Stade de la Meinau",
-            "VILLE": "Strasbourg"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 66,
-            "NOM": "Coupe de France",
-            "PAYS": "France",
-            "SAISON": 2026,
-            "TOUR": "Round of 64",
-            "CLASSEMENT EXISTANT": false
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 3279,
-                "NOM": "Oberlauterbach",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 95,
-                "NOM": "Strasbourg",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1653666,
-            "ARBITRE": "B. Roffet",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "20:00:00",
-            "HORODATAGE": 29960400
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -212,12 +146,12 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade Paul Robbe",
-            "VILLE": "Pontarlier"
+            "NOM": "Stade du Grand Clos",
+            "VILLE": null
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 2,
+            "TEMPS ECOULE": 6,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -230,13 +164,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3214,
-                "NOM": "Pontarlier",
+                "ID": 3117,
+                "NOM": "St-Pryvé St-Hilaire",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 1063,
-                "NOM": "Saint Etienne",
+                "ID": 103,
+                "NOM": "Orleans",
                 "VAINQUEUR": null
             }
         },
@@ -265,78 +199,12 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653675,
-            "ARBITRE": "P. Retail",
+            "ID": 1653676,
+            "ARBITRE": "M. Leleu",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 2117,
-            "NOM": "Stade Sainte-Germaine",
-            "VILLE": "Le-Bouscat"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 66,
-            "NOM": "Coupe de France",
-            "PAYS": "France",
-            "SAISON": 2026,
-            "TOUR": "Round of 64",
-            "CLASSEMENT EXISTANT": false
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 3228,
-                "NOM": "Stade Bordelais",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 97,
-                "NOM": "Lorient",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1653680,
-            "ARBITRE": "M. Vernice",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -344,12 +212,12 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": null,
-            "VILLE": "Saint-Germain-en-Laye"
+            "NOM": "Stade de la Mosson",
+            "VILLE": "Montpellier"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
+            "TEMPS ECOULE": 6,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -362,24 +230,90 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3131,
-                "NOM": "Versailles",
-                "VAINQUEUR": true
+                "ID": 82,
+                "NOM": "Montpellier",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 83,
-                "NOM": "Nantes",
-                "VAINQUEUR": false
+                "ID": 20573,
+                "NOM": "La Tamponnaise",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653677,
+            "ARBITRE": "A. Valnet",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Stade Robert Sayer",
+            "VILLE": "Capavenir Vosges"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 8,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 66,
+            "NOM": "Coupe de France",
+            "PAYS": "France",
+            "SAISON": 2026,
+            "TOUR": "Round of 64",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 3123,
+                "NOM": "Thaon",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 431,
+                "NOM": "Quevilly",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

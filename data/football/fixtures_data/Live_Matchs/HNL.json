@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1548586,
+            "ARBITRE": "Antonio Melnjak",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 428,
+            "NOM": "Stadion Anđelko Herjavec",
+            "VILLE": "Varazdin"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 36,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 210,
+            "NOM": "HNL",
+            "PAYS": "Croatia",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1483,
+                "NOM": "NK Varazdin",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1017,
+                "NOM": "NK Lokomotiva Zagreb",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1608792,
-            "ARBITRE": "A. Palmieri",
+            "ID": 1608797,
+            "ARBITRE": "G. M. Manzo",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "13:30:00",
+            "HORODATAGE": 29961450
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961450,
+            "DEUXIEME PERIODE": 29961510
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Stadio Carlo Zecchini",
-            "VILLE": "Grosseto"
+            "ID": 12423,
+            "NOM": "Stadio Comunale",
+            "VILLE": "Piancastagnaio"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 32,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 46,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9499,
-                "NOM": "Grosseto",
-                "VAINQUEUR": false
+                "ID": 6381,
+                "NOM": "Pianese",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 1688,
-                "NOM": "Forli",
-                "VAINQUEUR": true
+                "ID": 515,
+                "NOM": "Spezia",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
+                "LOCAUX": 1,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -67,25 +67,25 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1608798,
-            "ARBITRE": "G. Bozzetto",
+            "ID": 1608799,
+            "ARBITRE": "A. Pizzi",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "13:30:00",
+            "HORODATAGE": 29961450
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961450,
+            "DEUXIEME PERIODE": 29961510
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stadio Comunale Riviera delle Palme",
-            "VILLE": "San Benedetto del Tronto"
+            "NOM": "Vanni Sanna",
+            "VILLE": "Sassari"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 31,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 52,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -98,13 +98,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 871,
-                "NOM": "Sambenedettese",
+                "ID": 9534,
+                "NOM": "Torres",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 9530,
-                "NOM": "Ostia Mare",
+                "ID": 1708,
+                "NOM": "Vis Pesaro",
                 "VAINQUEUR": null
             }
         },

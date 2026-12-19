@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1614669,
+            "ID": 1614678,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
+            "DATE": "2026-12-19",
+            "HEURE": "14:30:00",
+            "HORODATAGE": 29961510
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 72,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 8,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "Tercera División RFEF - Group 7",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 7 - 15",
+            "TOUR": "Group 7 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9705,
-                "NOM": "Alcobendas Sport",
+                "ID": 9710,
+                "NOM": "Leganés II",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 26545,
-                "NOM": "SS Reyes II",
+                "ID": 25035,
+                "NOM": "Parla Escuela",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1625402,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 38,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 429,
+            "NOM": "Serie D - Girone D",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Group D - 17",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28201,
+                "NOM": "Solbiatese",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 18177,
+                "NOM": "Varesina",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

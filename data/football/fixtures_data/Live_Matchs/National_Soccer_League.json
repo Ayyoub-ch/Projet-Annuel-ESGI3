@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1632575,
+            "ID": 1632579,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:30:00",
-            "HORODATAGE": 29951550
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
             "ID": null,
@@ -18,27 +18,93 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 4
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 79,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 405,
             "NOM": "National Soccer League",
             "PAYS": "Rwanda",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 14",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 5310,
-                "NOM": "AS Kigali",
+                "ID": 5312,
+                "NOM": "Bugesera",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 15560,
+                "NOM": "Gorilla",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1632581,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 80,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 405,
+            "NOM": "National Soccer League",
+            "PAYS": "Rwanda",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5317,
+                "NOM": "Kiyovu Sports",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 5323,
-                "NOM": "Rayon Sports",
+                "ID": 5315,
+                "NOM": "Gicumbi",
                 "VAINQUEUR": null
             }
         },
@@ -50,6 +116,138 @@
             "MI-TEMPS": {
                 "LOCAUX": 0,
                 "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1632582,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 78,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 405,
+            "NOM": "National Soccer League",
+            "PAYS": "Rwanda",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5318,
+                "NOM": "Marines",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 5324,
+                "NOM": "Sunrise",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 3,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1632583,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 82,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 405,
+            "NOM": "National Soccer League",
+            "PAYS": "Rwanda",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 14",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5321,
+                "NOM": "Musanze",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 5310,
+                "NOM": "AS Kigali",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

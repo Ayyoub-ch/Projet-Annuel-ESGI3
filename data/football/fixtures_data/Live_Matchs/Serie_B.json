@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1601672,
-            "ARBITRE": "Simone Galipo",
+            "ID": 1601664,
+            "ARBITRE": "Mattia Drigo",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:30:00",
-            "HORODATAGE": 29960370
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 890,
-            "NOM": "Marc'Antonio Bentegodi",
-            "VILLE": "Verona"
+            "ID": 880,
+            "NOM": "Stadio Ciro Vigorito",
+            "VILLE": "Benevento"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 31,
+            "TEMPS ECOULE": 36,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,288 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 504,
-                "NOM": "Hellas Verona",
-                "VAINQUEUR": false
+                "ID": 506,
+                "NOM": "Benevento",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 520,
-                "NOM": "Cremonese",
+                "ID": 801,
+                "NOM": "Pisa",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601665,
+            "ARBITRE": "Maria Sole Ferrieri Caputi",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 885,
+            "NOM": "Stadio dei Marmi",
+            "VILLE": "Carrara"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 36,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1581,
+                "NOM": "Carrarese",
                 "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 528,
+                "NOM": "Avellino",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601668,
+            "ARBITRE": "Niccolo Turrini",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 908,
+            "NOM": "Stadio Romeo Menti",
+            "VILLE": "Castellammare di Stabia"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 37,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 863,
+                "NOM": "Juve Stabia",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 1693,
+                "NOM": "Mantova",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601669,
+            "ARBITRE": "Valerio Crezzini",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 2767,
+            "NOM": "Stadio Romeo Menti",
+            "VILLE": "Vicenza"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 35,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 1584,
+                "NOM": "Vicenza Virtus",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 1578,
+                "NOM": "Sudtirol",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1601670,
+            "ARBITRE": "Kevin Bonacina",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 2764,
+            "NOM": "Stadio Comunale Euganeo",
+            "VILLE": "Padua"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 37,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 136,
+            "NOM": "Serie B",
+            "PAYS": "Italy",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 18",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 870,
+                "NOM": "Padova",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 509,
+                "NOM": "Cesena",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 2,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 2,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

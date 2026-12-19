@@ -1,0 +1,134 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1639149,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 74,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 677,
+            "NOM": "QSL Cup",
+            "PAYS": "Qatar",
+            "SAISON": 2026,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2925,
+                "NOM": "Al Bidda SC",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 2898,
+                "NOM": "Al-Sailiya",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1639150,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Abdullah bin Khalifa Stadium",
+            "VILLE": "Doha"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 77,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 677,
+            "NOM": "QSL Cup",
+            "PAYS": "Qatar",
+            "SAISON": 2026,
+            "TOUR": "Group Stage - 3",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 2904,
+                "NOM": "Al-Duhail SC",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 2908,
+                "NOM": "Al-Markhiya",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

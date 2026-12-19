@@ -1,21 +1,21 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1648206,
-            "ARBITRE": "P. Gryckiewicz",
+            "ID": 1653779,
+            "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-09",
-            "HEURE": "11:00:00",
-            "HORODATAGE": 29946900
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29946900,
-            "DEUXIEME PERIODE": 29946960
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
         },
         "STADE": {
-            "ID": 5073,
-            "NOM": "Hala OSiR",
-            "VILLE": "Tarnobrzeg"
+            "ID": null,
+            "NOM": "King Abdullah Stadium",
+            "VILLE": "Amman"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
@@ -23,28 +23,28 @@
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 108,
+            "ID": 863,
             "NOM": "Cup",
-            "PAYS": "Poland",
+            "PAYS": "Jordan",
             "SAISON": 2026,
-            "TOUR": "Round of 16",
+            "TOUR": "Quarter-finals",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 6955,
-                "NOM": "Siarka Tarnobrzeg",
+                "ID": 4537,
+                "NOM": "Al Wihdat",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 6957,
-                "NOM": "Stal Rzeszów",
+                "ID": 11471,
+                "NOM": "Ittihad Al Ramtha",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 2,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {

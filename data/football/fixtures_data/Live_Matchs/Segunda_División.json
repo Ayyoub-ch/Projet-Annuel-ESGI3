@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1570067,
-            "ARBITRE": "Salvador Lax",
+            "ID": 1570078,
+            "ARBITRE": "Manuel Angel Perez Hernandez",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29951610
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1490,
-            "NOM": "Nuevo Carlos Tartiere",
-            "VILLE": "Oviedo"
+            "ID": 6686,
+            "NOM": "Nova Creu Alta",
+            "VILLE": "Sabadell"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 4,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 77,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,24 +27,24 @@
             "NOM": "Segunda División",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 18",
+            "TOUR": "Regular Season - 19",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 718,
-                "NOM": "Oviedo",
-                "VAINQUEUR": null
+                "ID": 9593,
+                "NOM": "Sabadell",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 9585,
-                "NOM": "Real Sociedad II",
-                "VAINQUEUR": null
+                "ID": 534,
+                "NOM": "Las Palmas",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {

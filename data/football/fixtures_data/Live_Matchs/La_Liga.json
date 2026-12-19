@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1570489,
-            "ARBITRE": "Miguel Sesma Espinosa",
+            "ID": 1570501,
+            "ARBITRE": "Cesar Soto Grado",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29951610
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1483,
-            "NOM": "La Rosaleda",
-            "VILLE": "Malaga"
+            "ID": 1494,
+            "NOM": "Estadio Ramón Sánchez-Pizjuán",
+            "VILLE": "Seville"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 1,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 77,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "La Liga",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 17",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 535,
-                "NOM": "Malaga",
-                "VAINQUEUR": null
+                "ID": 536,
+                "NOM": "Sevilla",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 529,
-                "NOM": "Barcelona",
-                "VAINQUEUR": null
+                "ID": 4665,
+                "NOM": "Racing Santander",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 2,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 2,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

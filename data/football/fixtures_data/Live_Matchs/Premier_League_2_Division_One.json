@@ -1,12 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1621118,
-            "ARBITRE": "A. Miller",
+            "ID": 1621125,
+            "ARBITRE": "R. Massey-Ellis",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
+            "DATE": "2026-12-19",
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -14,13 +14,13 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": "Lancashire County Ground",
-            "VILLE": "Leyland"
+            "NOM": "Wheatsheaf Park",
+            "VILLE": "Staines"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 5
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 38,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 702,
@@ -32,288 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 20081,
-                "NOM": "Burnley U21",
-                "VAINQUEUR": false
+                "ID": 20079,
+                "NOM": "Brentford U21",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 11910,
-                "NOM": "Middlesbrough U21",
-                "VAINQUEUR": true
+                "ID": 17000,
+                "NOM": "Crystal Palace U21",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 3
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 3
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1621119,
-            "ARBITRE": "D. Blades",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Silverlake Stadium",
-            "VILLE": "Eastleigh"
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 4
-        },
-        "LIGUE": {
-            "ID": 702,
-            "NOM": "Premier League 2 Division One",
-            "PAYS": "England",
-            "SAISON": 2026,
-            "TOUR": "Regular Season",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 7201,
-                "NOM": "Southampton U21",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 7198,
-                "NOM": "Manchester United U21",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 3
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 3
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1621120,
-            "ARBITRE": "R. Aspinall",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "The Fitzjohn Stadium",
-            "VILLE": "Stoke on Trent"
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 11
-        },
-        "LIGUE": {
-            "ID": 702,
-            "NOM": "Premier League 2 Division One",
-            "PAYS": "England",
-            "SAISON": 2026,
-            "TOUR": "Regular Season",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 11911,
-                "NOM": "Stoke City U21",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 19744,
-                "NOM": "Blackburn Rovers U21",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
             "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1621121,
-            "ARBITRE": "A. Dale",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Rush Green Stadium",
-            "VILLE": "London"
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 5
-        },
-        "LIGUE": {
-            "ID": 702,
-            "NOM": "Premier League 2 Division One",
-            "PAYS": "England",
-            "SAISON": 2026,
-            "TOUR": "Regular Season",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 7203,
-                "NOM": "West Ham United U21",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 14430,
-                "NOM": "Leeds United U21",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1621124,
-            "ARBITRE": "A. Young",
-            "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Meadow Park",
-            "VILLE": "Borehamwood"
-        },
-        "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 5
-        },
-        "LIGUE": {
-            "ID": 702,
-            "NOM": "Premier League 2 Division One",
-            "PAYS": "England",
-            "SAISON": 2026,
-            "TOUR": "Regular Season",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 7189,
-                "NOM": "Arsenal U21",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 7197,
-                "NOM": "Manchester City U21",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 2
-        },
-        "SCORES": {
-            "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 2
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

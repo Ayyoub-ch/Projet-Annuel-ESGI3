@@ -1,78 +1,12 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1640146,
+            "ID": 1642055,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29961150
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": 3801,
-            "NOM": "Bangabandhu National Stadium",
-            "VILLE": "Dhaka"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 4,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 398,
-            "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5009,
-                "NOM": "Abahani",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 5014,
-                "NOM": "Mohammedan Dhaka",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1640148,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "08:30:00",
-            "HORODATAGE": 29961150
+            "HEURE": "14:00:00",
+            "HORODATAGE": 29961480
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
@@ -80,42 +14,42 @@
         },
         "STADE": {
             "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "NOM": "Beirut Municipal Stadium",
+            "VILLE": "Beirut"
         },
         "STATUT": {
             "RESULTAT": "First Half",
-            "TEMPS ECOULE": 4,
+            "TEMPS ECOULE": 38,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 398,
+            "ID": 390,
             "NOM": "Premier League",
-            "PAYS": "Bangladesh",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 9",
+            "PAYS": "Lebanon",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 4",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 28429,
-                "NOM": "City Club",
-                "VAINQUEUR": null
+                "ID": 4569,
+                "NOM": "Al Ansar",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 25415,
-                "NOM": "Dhaka Wanderers",
-                "VAINQUEUR": null
+                "ID": 4570,
+                "NOM": "Al Nejmeh",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 0
+            "VISITEURS": 4
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 0
+                "VISITEURS": 4
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -133,44 +67,110 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1607349,
-            "ARBITRE": null,
+            "ID": 1576039,
+            "ARBITRE": "R. Kenny",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "07:00:00",
-            "HORODATAGE": 29961060
+            "HEURE": "12:45:00",
+            "HORODATAGE": 29961405
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29961060,
-            "DEUXIEME PERIODE": 29961120
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 3384,
-            "NOM": "Mong Kok Stadium",
-            "VILLE": "Hong Kong"
+            "ID": 1673,
+            "NOM": "King George V New Field",
+            "VILLE": "Clydach Vale"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 80,
-            "EXTRAT": null
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 4
         },
         "LIGUE": {
-            "ID": 380,
+            "ID": 110,
             "NOM": "Premier League",
-            "PAYS": "Hong-Kong",
+            "PAYS": "Wales",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 10",
+            "TOUR": "Regular Season - 20",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4451,
-                "NOM": "Eastern",
+                "ID": 2202,
+                "NOM": "Cambrian & Clydach",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 2194,
+                "NOM": "Haverfordwest County AFC",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 3
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1635374,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "13:00:00",
+            "HORODATAGE": 29961420
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961420,
+            "DEUXIEME PERIODE": 29961480
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": "Rwamwanja stadium",
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 82,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 585,
+            "NOM": "Premier League",
+            "PAYS": "Uganda",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15562,
+                "NOM": "Kitara",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 4207,
-                "NOM": "Warriors",
+                "ID": 8114,
+                "NOM": "Vipers",
                 "VAINQUEUR": null
             }
         },
@@ -180,8 +180,8 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
