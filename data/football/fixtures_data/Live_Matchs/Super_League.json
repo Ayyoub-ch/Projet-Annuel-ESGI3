@@ -1,253 +1,55 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1538760,
-            "ARBITRE": null,
+            "ID": 1555450,
+            "ARBITRE": "J. von Mandach",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "12:30:00",
-            "HORODATAGE": 29961390
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29961390,
-            "DEUXIEME PERIODE": 29961450
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 1537,
+            "NOM": "Thermoplan Arena",
+            "VILLE": "Lucerne"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 90,
+            "TEMPS ECOULE": 89,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 391,
+            "ID": 207,
             "NOM": "Super League",
-            "PAYS": "Malawi",
+            "PAYS": "Switzerland",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 24",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 25893,
-                "NOM": "Ekhaya",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 27656,
-                "NOM": "Mitundu Baptist",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1538761,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "12:30:00",
-            "HORODATAGE": 29961390
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29961390,
-            "DEUXIEME PERIODE": 29961450
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 78,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 391,
-            "NOM": "Super League",
-            "PAYS": "Malawi",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 24",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 4588,
-                "NOM": "Kamuzu Barracks",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 27655,
-                "NOM": "Masters FC",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1630687,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29961420
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29961420,
-            "DEUXIEME PERIODE": 29961480
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 58,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 400,
-            "NOM": "Super League",
-            "PAYS": "Zambia",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5206,
-                "NOM": "Mufulira Wanderers",
-                "VAINQUEUR": false
-            },
-            "VISITEURS": {
-                "ID": 5214,
-                "NOM": "ZESCO United",
-                "VAINQUEUR": true
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1630689,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29961420
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29961420,
-            "DEUXIEME PERIODE": 29961480
-        },
-        "STADE": {
-            "ID": 4141,
-            "NOM": "Nchanga Stadium",
-            "VILLE": "Chingola"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 77,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 400,
-            "NOM": "Super League",
-            "PAYS": "Zambia",
-            "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5511,
-                "NOM": "Nchanga Rangers",
+                "ID": 1013,
+                "NOM": "Grasshoppers",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 5209,
-                "NOM": "Nkana",
+                "ID": 644,
+                "NOM": "FC Luzern",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
+            "LOCAUX": 3,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 0
+                "VISITEURS": 2
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -265,55 +67,55 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1630691,
-            "ARBITRE": null,
+            "ID": 1555451,
+            "ARBITRE": "A. Dudic",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29961420
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29961420,
-            "DEUXIEME PERIODE": 29961480
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 1543,
+            "NOM": "Berit Sitterstadion",
+            "VILLE": "St Gallen"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 71,
+            "TEMPS ECOULE": 88,
             "EXTRAT": null
         },
         "LIGUE": {
-            "ID": 400,
+            "ID": 207,
             "NOM": "Super League",
-            "PAYS": "Zambia",
+            "PAYS": "Switzerland",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 13",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 11273,
-                "NOM": "Roan United",
-                "VAINQUEUR": false
+                "ID": 1014,
+                "NOM": "Lausanne",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 5200,
-                "NOM": "Green Eagles",
-                "VAINQUEUR": true
+                "ID": 1011,
+                "NOM": "FC ST. Gallen",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 2,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

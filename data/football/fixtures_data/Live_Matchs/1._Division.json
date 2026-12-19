@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1603635,
-            "ARBITRE": null,
+            "ID": 1603643,
+            "ARBITRE": "Konstantinos Photiou, Cyprus",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
+            "DATE": "2026-12-19",
             "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
-            "ID": null,
-            "NOM": "GSP Stadium",
-            "VILLE": "Nicosia"
+            "ID": 431,
+            "NOM": "Antonis Papadopoulos",
+            "VILLE": "Larnaca"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 32,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 88,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "1. Division",
             "PAYS": "Cyprus",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2247,
-                "NOM": "Apoel Nicosia",
-                "VAINQUEUR": null
+                "ID": 2269,
+                "NOM": "Anorthosis",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 614,
-                "NOM": "AEK Larnaca",
-                "VAINQUEUR": null
+                "ID": 602,
+                "NOM": "Apollon Limassol",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

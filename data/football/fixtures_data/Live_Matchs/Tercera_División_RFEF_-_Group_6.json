@@ -1,16 +1,82 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1614361,
+            "ID": 1614375,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
+            "DATE": "2026-12-19",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29961720
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29951520,
-            "DEUXIEME PERIODE": 29951580
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 11014,
+            "NOM": "Estadio Municipal San Gregorio",
+            "VILLE": "Torrent"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
+        },
+        "LIGUE": {
+            "ID": 444,
+            "NOM": "Tercera División RFEF - Group 6",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 6 - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 15348,
+                "NOM": "Torrent",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 22141,
+                "NOM": "Utiel",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1614370,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
@@ -19,7 +85,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 68,
+            "TEMPS ECOULE": 83,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +93,28 @@
             "NOM": "Tercera División RFEF - Group 6",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 6 - 15",
+            "TOUR": "Group 6 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9694,
-                "NOM": "Jove Español",
-                "VAINQUEUR": true
+                "ID": 15524,
+                "NOM": "Buñol",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
                 "ID": 17559,
                 "NOM": "Torrellano",
-                "VAINQUEUR": false
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

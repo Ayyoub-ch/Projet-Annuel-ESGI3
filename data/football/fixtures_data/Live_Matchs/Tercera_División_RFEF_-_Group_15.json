@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1617125,
+            "ID": 1617126,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 8,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 17609,
-                "NOM": "Avance Ezcabarte",
-                "VAINQUEUR": true
+                "ID": 28121,
+                "NOM": "Gazte Berriak",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 9849,
-                "NOM": "Cortes",
-                "VAINQUEUR": false
+                "ID": 9857,
+                "NOM": "Txantrea",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1617726,
+            "ID": 1617737,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961690,
+            "DEUXIEME PERIODE": 29961750
         },
         "STADE": {
             "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "NOM": "Campo Municipal de Caspe",
+            "VILLE": "Zaragoza"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 26,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 54,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,28 +27,28 @@
             "NOM": "Tercera División RFEF - Group 17",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 17 - 15",
+            "TOUR": "Group 17 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9878,
-                "NOM": "Atlético Monzón",
-                "VAINQUEUR": true
+                "ID": 17615,
+                "NOM": "Caspe",
+                "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 17498,
-                "NOM": "Andorra CF",
-                "VAINQUEUR": false
+                "ID": 9888,
+                "NOM": "Robres",
+                "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
+            "LOCAUX": 0,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

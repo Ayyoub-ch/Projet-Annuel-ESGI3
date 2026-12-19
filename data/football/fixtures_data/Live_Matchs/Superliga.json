@@ -1,54 +1,54 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1590118,
+            "ID": 1590120,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
+            "DATE": "2026-12-19",
             "HEURE": "17:30:00",
-            "HORODATAGE": 29951610
+            "HORODATAGE": 29961690
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Stadiumi Niko Dovana",
-            "VILLE": null
+            "ID": 2,
+            "NOM": "Elbasan Arena",
+            "VILLE": "Elbasan"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 3,
-            "EXTRAT": null
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
         },
         "LIGUE": {
             "ID": 310,
             "NOM": "Superliga",
             "PAYS": "Albania",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 17",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3320,
-                "NOM": "Teuta Durrës",
-                "VAINQUEUR": null
+                "ID": 20406,
+                "NOM": "AF Elbasani",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 3326,
-                "NOM": "Dinamo Tirana",
-                "VAINQUEUR": null
+                "ID": 3320,
+                "NOM": "Teuta Durrës",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

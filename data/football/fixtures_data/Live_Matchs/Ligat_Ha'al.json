@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1555578,
+            "ID": 1555583,
             "ARBITRE": null,
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29961420
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 10592,
-            "NOM": "Bloomfield Stadium",
-            "VILLE": "Tel Aviv"
+            "ID": 11941,
+            "NOM": "Miriam Stadium",
+            "VILLE": "Netanya"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 79,
+            "TEMPS ECOULE": 54,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 4501,
-                "NOM": "Hapoel Tel Aviv",
+                "ID": 4505,
+                "NOM": "Maccabi Netanya",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2253,
-                "NOM": "Hapoel Haifa",
+                "ID": 657,
+                "NOM": "Beitar Jerusalem",
                 "VAINQUEUR": null
             }
         },
@@ -48,8 +48,8 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

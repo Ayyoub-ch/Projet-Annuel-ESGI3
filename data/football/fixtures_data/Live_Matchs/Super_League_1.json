@@ -1,25 +1,91 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1593385,
-            "ARBITRE": "Angelos Evangelou",
+            "ID": 1593389,
+            "ARBITRE": "Georgios Kokkinos",
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:30:00",
-            "HORODATAGE": 29951550
+            "DATE": "2026-12-19",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29961720
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 773,
-            "NOM": "Levadia Municipal Stadium",
-            "VILLE": "Levaja"
+            "ID": 19929,
+            "NOM": "Apostolos Nikolaidis Stadium",
+            "VILLE": "Athens"
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 3
+        },
+        "LIGUE": {
+            "ID": 197,
+            "NOM": "Super League 1",
+            "PAYS": "Greece",
+            "SAISON": 2026,
+            "TOUR": "Regular Season - 15",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 5050,
+                "NOM": "Kifisia",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 12260,
+                "NOM": "Atromitos",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 1
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 1
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1593388,
+            "ARBITRE": "Fotios Polychronis",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 766,
+            "NOM": "Theodoros Kolokotronis Stadium",
+            "VILLE": "Tripolis"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 46,
+            "TEMPS ECOULE": 61,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +93,18 @@
             "NOM": "Super League 1",
             "PAYS": "Greece",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 14",
+            "TOUR": "Regular Season - 15",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 957,
-                "NOM": "Levadiakos",
+                "ID": 955,
+                "NOM": "Asteras Tripolis",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 955,
-                "NOM": "Asteras Tripolis",
+                "ID": 619,
+                "NOM": "PAOK",
                 "VAINQUEUR": true
             }
         },

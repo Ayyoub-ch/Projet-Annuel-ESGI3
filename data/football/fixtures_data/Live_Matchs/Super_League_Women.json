@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1557327,
+            "ID": 1557329,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
+            "DATE": "2026-12-19",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
@@ -18,9 +18,9 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
-            "EXTRAT": 1
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": null
         },
         "LIGUE": {
             "ID": 146,
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1786,
-                "NOM": "Genk W",
-                "VAINQUEUR": true
+                "ID": 27853,
+                "NOM": "RAAL La Louviere W",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 1791,
-                "NOM": "Standard Liege W",
-                "VAINQUEUR": false
+                "ID": 1792,
+                "NOM": "Anderlecht W",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 1,
-            "VISITEURS": 0
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

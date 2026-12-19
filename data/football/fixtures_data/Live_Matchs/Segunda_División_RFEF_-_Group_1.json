@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1572148,
+            "ID": 1572173,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29942880
+            "DATE": "2026-12-19",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
+            "ID": 6513,
+            "NOM": "Estadio Las Llanas",
+            "VILLE": "Sestao"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 25,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,23 +27,23 @@
             "NOM": "Segunda División RFEF - Group 1",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 1 - 14",
+            "TOUR": "Group 1 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 9385,
-                "NOM": "Coruxo",
-                "VAINQUEUR": null
+                "ID": 9413,
+                "NOM": "Sestao River",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 24572,
-                "NOM": "Eibar II",
-                "VAINQUEUR": null
+                "ID": 9408,
+                "NOM": "Portugalete",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
+            "LOCAUX": 2,
             "VISITEURS": 0
         },
         "SCORES": {

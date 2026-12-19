@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1550244,
-            "ARBITRE": "Rosario Abisso",
+            "ID": 1550237,
+            "ARBITRE": "Livio Marinelli",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29961480
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 935,
-            "NOM": "Mapei Stadium – Città del Tricolore",
-            "VILLE": "Reggio Emilia"
+            "ID": 907,
+            "NOM": "San Siro/Giuseppe Meazza",
+            "VILLE": "Milan"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 38,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 86,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 488,
-                "NOM": "Sassuolo",
+                "ID": 489,
+                "NOM": "AC Milan",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 523,
-                "NOM": "Parma",
+                "ID": 895,
+                "NOM": "Como",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1616197,
+            "ID": 1616204,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
+            "DATE": "2026-12-19",
             "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 28,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 83,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Tercera División RFEF - Group 12",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 12 - 15",
+            "TOUR": "Group 12 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 22143,
-                "NOM": "Laguna de Duero",
+                "ID": 28113,
+                "NOM": "Anaza",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 27623,
-                "NOM": "San Miguel",
+                "ID": 17605,
+                "NOM": "Unión Sur Yaiza",
                 "VAINQUEUR": null
             }
         },
@@ -67,16 +67,16 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1616199,
+            "ID": 1616208,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
+            "DATE": "2026-12-19",
             "HEURE": "17:00:00",
-            "HORODATAGE": 29951580
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
@@ -84,8 +84,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 22,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 84,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,18 +93,18 @@
             "NOM": "Tercera División RFEF - Group 12",
             "PAYS": "Spain",
             "SAISON": 2026,
-            "TOUR": "Group 12 - 15",
+            "TOUR": "Group 12 - 16",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 24611,
-                "NOM": "Los Llanos",
+                "ID": 22148,
+                "NOM": "San Bartolomé",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 9798,
-                "NOM": "Las Palmas III",
+                "ID": 20375,
+                "NOM": "Real Unión de Tenerife",
                 "VAINQUEUR": null
             }
         },
@@ -115,6 +115,72 @@
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1616212,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961690,
+            "DEUXIEME PERIODE": 29961750
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 54,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 450,
+            "NOM": "Tercera División RFEF - Group 12",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 12 - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 28114,
+                "NOM": "Villaverde Norte",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 22143,
+                "NOM": "Laguna de Duero",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

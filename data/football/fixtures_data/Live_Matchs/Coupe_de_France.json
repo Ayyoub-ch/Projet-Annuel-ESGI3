@@ -1,91 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653651,
-            "ARBITRE": "T. Leprodhomme",
+            "ID": 1653652,
+            "ARBITRE": "F. Benchabane",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade Pierre Brisson",
-            "VILLE": "Beauvais"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 8,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 66,
-            "NOM": "Coupe de France",
-            "PAYS": "France",
-            "SAISON": 2026,
-            "TOUR": "Round of 64",
-            "CLASSEMENT EXISTANT": false
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 1291,
-                "NOM": "Chambly Thelle FC",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 1309,
-                "NOM": "Epinal",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1653658,
-            "ARBITRE": "B. Millot",
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Stade Courtois Fillot",
+            "NOM": "Stade de la Ville en Bois",
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 9,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 89,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -98,13 +32,13 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3071,
-                "NOM": "Limonest",
+                "ID": 9272,
+                "NOM": "Châteaubriant",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 3012,
-                "NOM": "Annecy",
+                "ID": 106,
+                "NOM": "Stade Brestois 29",
                 "VAINQUEUR": null
             }
         },
@@ -133,26 +67,92 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653674,
-            "ARBITRE": "J. Brisard",
+            "ID": 1653654,
+            "ARBITRE": "A. Kherradji",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade du Grand Clos",
+            "NOM": null,
+            "VILLE": "Auxerre"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 3
+        },
+        "LIGUE": {
+            "ID": 66,
+            "NOM": "Coupe de France",
+            "PAYS": "France",
+            "SAISON": 2026,
+            "TOUR": "Round of 64",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 16417,
+                "NOM": "Union Cosnoise",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 108,
+                "NOM": "Auxerre",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1653656,
+            "ARBITRE": "G. Henry",
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 6,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 1
         },
         "LIGUE": {
             "ID": 66,
@@ -164,90 +164,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3117,
-                "NOM": "St-Pryvé St-Hilaire",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 103,
-                "NOM": "Orleans",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1653676,
-            "ARBITRE": "M. Leleu",
-            "ZONE": "UTC",
-            "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": "Stade de la Mosson",
-            "VILLE": "Montpellier"
-        },
-        "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 6,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 66,
-            "NOM": "Coupe de France",
-            "PAYS": "France",
-            "SAISON": 2026,
-            "TOUR": "Round of 64",
-            "CLASSEMENT EXISTANT": false
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 82,
-                "NOM": "Montpellier",
+                "ID": 3067,
+                "NOM": "Lannion",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 20573,
-                "NOM": "La Tamponnaise",
+                "ID": 1298,
+                "NOM": "Le Mans",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
             "LOCAUX": 0,
-            "VISITEURS": 1
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -265,26 +199,26 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653677,
-            "ARBITRE": "A. Valnet",
+            "ID": 1653667,
+            "ARBITRE": "F. Letexier",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:30:00",
-            "HORODATAGE": 29961510
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
-            "NOM": "Stade Robert Sayer",
-            "VILLE": "Capavenir Vosges"
+            "NOM": "Stade Alphonse Le Gallo",
+            "VILLE": "Paris - Colombes"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 8,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 1
         },
         "LIGUE": {
             "ID": 66,
@@ -296,24 +230,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 3123,
-                "NOM": "Thaon",
+                "ID": 3218,
+                "NOM": "Racing Colombes 92",
                 "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 431,
-                "NOM": "Quevilly",
+                "ID": 111,
+                "NOM": "Le Havre",
                 "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 1
+            "LOCAUX": 1,
+            "VISITEURS": 2
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 0,
-                "VISITEURS": 1
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

@@ -1,91 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1628622,
+            "ID": 1628641,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
+            "DATE": "2026-12-19",
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": 3908,
-            "NOM": "Umuahia Township Stadium",
-            "VILLE": "Umuahia"
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 63,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 399,
-            "NOM": "NPFL",
-            "PAYS": "Nigeria",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 16",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 5171,
-                "NOM": "Abia Warriors",
-                "VAINQUEUR": true
-            },
-            "VISITEURS": {
-                "ID": 5190,
-                "NOM": "Plateau United",
-                "VAINQUEUR": false
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 3,
-            "VISITEURS": 1
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 3,
-                "VISITEURS": 1
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1628624,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
             "ID": null,
-            "NOM": "Samuel Ogbemudia Stadium",
-            "VILLE": "Benin City"
+            "NOM": "Mobolaji Johnson Arena",
+            "VILLE": "Lagos"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 60,
+            "TEMPS ECOULE": 84,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,84 +27,18 @@
             "NOM": "NPFL",
             "PAYS": "Nigeria",
             "SAISON": 2027,
-            "TOUR": "Regular Season - 16",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 5173,
-                "NOM": "Bendel Insurance",
-                "VAINQUEUR": null
-            },
-            "VISITEURS": {
-                "ID": 5177,
-                "NOM": "Enyimba",
-                "VAINQUEUR": null
-            }
-        },
-        "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
-        },
-        "SCORES": {
-            "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
-            },
-            "TEMPS PLEIN": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "EXTRA": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            },
-            "PENALTY": {
-                "LOCAUX": null,
-                "VISITEURS": null
-            }
-        }
-    },
-    {
-        "DONNEES GENERALES DU MATCH": {
-            "ID": 1628628,
-            "ARBITRE": null,
-            "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "15:00:00",
-            "HORODATAGE": 29942820
-        },
-        "PERIODES": {
-            "PREMIERE PERIODE": 29942820,
-            "DEUXIEME PERIODE": 29942880
-        },
-        "STADE": {
-            "ID": null,
-            "NOM": null,
-            "VILLE": null
-        },
-        "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 63,
-            "EXTRAT": null
-        },
-        "LIGUE": {
-            "ID": 399,
-            "NOM": "NPFL",
-            "PAYS": "Nigeria",
-            "SAISON": 2027,
-            "TOUR": "Regular Season - 16",
-            "CLASSEMENT EXISTANT": true
-        },
-        "EQUIPES": {
-            "LOCAUX": {
-                "ID": 28169,
-                "NOM": "Ranchers Bees",
+                "ID": 24512,
+                "NOM": "Ikorodu City",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 5508,
-                "NOM": "Warri Wolves",
+                "ID": 5188,
+                "NOM": "Nasarawa United",
                 "VAINQUEUR": false
             }
         },
@@ -180,7 +48,7 @@
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
+                "LOCAUX": 0,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

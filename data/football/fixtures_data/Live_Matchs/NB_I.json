@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1560298,
+            "ID": 1560308,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "16:00:00",
-            "HORODATAGE": 29951520
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 801,
-            "NOM": "Gyori Eto",
-            "VILLE": "Gyor"
+            "ID": 814,
+            "NOM": "Szusza Ferenc Stadion",
+            "VILLE": "Budapest"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 72,
+            "TEMPS ECOULE": 59,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "NB I",
             "PAYS": "Hungary",
             "SAISON": 2026,
-            "TOUR": "Regular Season - 17",
+            "TOUR": "Regular Season - 18",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2402,
-                "NOM": "Gyori ETO FC",
-                "VAINQUEUR": true
+                "ID": 2255,
+                "NOM": "Ujpest",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 2394,
-                "NOM": "Kisvarda FC",
-                "VAINQUEUR": false
+                "ID": 651,
+                "NOM": "Ferencvarosi TC",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
+            "LOCAUX": 0,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 0
+                "LOCAUX": 0,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

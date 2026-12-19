@@ -1,16 +1,16 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1621696,
+            "ID": 1621425,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-10",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29948730
+            "DATE": "2026-12-19",
+            "HEURE": "18:15:00",
+            "HORODATAGE": 29961735
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29948730,
-            "DEUXIEME PERIODE": 29948790
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
         },
         "STADE": {
             "ID": null,
@@ -18,8 +18,8 @@
             "VILLE": null
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 69,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 33,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Liga Alef",
             "PAYS": "Israel",
             "SAISON": 2026,
-            "TOUR": "South - 13",
+            "TOUR": "North - 15",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 6153,
-                "NOM": "Hapoel Herzliya",
-                "VAINQUEUR": null
+                "ID": 6330,
+                "NOM": "Hapoel Beit Shean",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 4500,
-                "NOM": "Hapoel Hadera",
-                "VAINQUEUR": null
+                "ID": 6197,
+                "NOM": "Maccabi Neve Sha'anan",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 2
+            "LOCAUX": 1,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
                 "LOCAUX": 1,
-                "VISITEURS": 2
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
@@ -67,16 +67,148 @@
     },
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1621701,
+            "ID": 1621427,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-10",
-            "HEURE": "17:30:00",
-            "HORODATAGE": 29948730
+            "DATE": "2026-12-19",
+            "HEURE": "18:30:00",
+            "HORODATAGE": 29961750
         },
         "PERIODES": {
-            "PREMIERE PERIODE": 29948730,
-            "DEUXIEME PERIODE": 29948790
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 19,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 496,
+            "NOM": "Liga Alef",
+            "PAYS": "Israel",
+            "SAISON": 2026,
+            "TOUR": "North - 15",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6169,
+                "NOM": "Hapoel Tirat HaCarmel",
+                "VAINQUEUR": true
+            },
+            "VISITEURS": {
+                "ID": 4502,
+                "NOM": "Ironi Nesher",
+                "VAINQUEUR": false
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 1,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 1,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1621712,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29961720
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": null,
+            "NOM": null,
+            "VILLE": null
+        },
+        "STATUT": {
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 1
+        },
+        "LIGUE": {
+            "ID": 496,
+            "NOM": "Liga Alef",
+            "PAYS": "Israel",
+            "SAISON": 2026,
+            "TOUR": "South - 15",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6163,
+                "NOM": "Hapoel Mahane Yehuda",
+                "VAINQUEUR": null
+            },
+            "VISITEURS": {
+                "ID": 6201,
+                "NOM": "Nordia Jerusalem",
+                "VAINQUEUR": null
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 0
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 0
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1621719,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961690,
+            "DEUXIEME PERIODE": 29961750
         },
         "STADE": {
             "ID": null,
@@ -85,7 +217,7 @@
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 70,
+            "TEMPS ECOULE": 59,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -93,18 +225,84 @@
             "NOM": "Liga Alef",
             "PAYS": "Israel",
             "SAISON": 2026,
-            "TOUR": "South - 13",
+            "TOUR": "South - 15",
             "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
                 "ID": 7609,
                 "NOM": "Tzeirey Tira",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 4490,
+                "NOM": "Hapoel Ramat HaSharon",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 4
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 3
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    },
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1621716,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "18:00:00",
+            "HORODATAGE": 29961720
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": null,
+            "DEUXIEME PERIODE": null
+        },
+        "STADE": {
+            "ID": 3417,
+            "NOM": "Herzliya Municipal Stadium",
+            "VILLE": "Herzliya"
+        },
+        "STATUT": {
+            "RESULTAT": "Halftime",
+            "TEMPS ECOULE": 45,
+            "EXTRAT": 2
+        },
+        "LIGUE": {
+            "ID": 496,
+            "NOM": "Liga Alef",
+            "PAYS": "Israel",
+            "SAISON": 2026,
+            "TOUR": "South - 15",
+            "CLASSEMENT EXISTANT": false
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 6153,
+                "NOM": "Hapoel Herzliya",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 6201,
-                "NOM": "Nordia Jerusalem",
+                "ID": 4498,
+                "NOM": "Hapoel Marmorek",
                 "VAINQUEUR": false
             }
         },

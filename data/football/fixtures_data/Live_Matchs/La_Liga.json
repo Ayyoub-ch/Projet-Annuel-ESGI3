@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1570501,
-            "ARBITRE": "Cesar Soto Grado",
+            "ID": 1570499,
+            "ARBITRE": "Manuel Jesus Orellana Cid",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "13:00:00",
-            "HORODATAGE": 29961420
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1494,
-            "NOM": "Estadio Ramón Sánchez-Pizjuán",
-            "VILLE": "Seville"
+            "ID": 1486,
+            "NOM": "Estadio El Sadar",
+            "VILLE": "Pamplona"
         },
         "STATUT": {
             "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 77,
+            "TEMPS ECOULE": 55,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 536,
-                "NOM": "Sevilla",
-                "VAINQUEUR": true
+                "ID": 727,
+                "NOM": "Osasuna",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 4665,
-                "NOM": "Racing Santander",
-                "VAINQUEUR": false
+                "ID": 533,
+                "NOM": "Villarreal",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
-            "VISITEURS": 0
+            "LOCAUX": 1,
+            "VISITEURS": 3
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 3
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

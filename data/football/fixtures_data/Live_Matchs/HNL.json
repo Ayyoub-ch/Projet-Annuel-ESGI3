@@ -1,26 +1,26 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1548586,
-            "ARBITRE": "Antonio Melnjak",
+            "ID": 1548584,
+            "ARBITRE": "Ante Culina",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29961480
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 428,
-            "NOM": "Stadion Anđelko Herjavec",
-            "VILLE": "Varazdin"
+            "ID": 423,
+            "NOM": "Stadion Rujevica",
+            "VILLE": "Rijeka"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 36,
-            "EXTRAT": null
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 90,
+            "EXTRAT": 2
         },
         "LIGUE": {
             "ID": 210,
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1483,
-                "NOM": "NK Varazdin",
-                "VAINQUEUR": null
+                "ID": 561,
+                "NOM": "HNK Rijeka",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 1017,
-                "NOM": "NK Lokomotiva Zagreb",
-                "VAINQUEUR": null
+                "ID": 1018,
+                "NOM": "NK Slaven Belupo",
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 2,
+            "VISITEURS": 1
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
+                "LOCAUX": 2,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {

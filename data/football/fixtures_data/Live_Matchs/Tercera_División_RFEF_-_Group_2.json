@@ -1,0 +1,68 @@
+[
+    {
+        "DONNEES GENERALES DU MATCH": {
+            "ID": 1613148,
+            "ARBITRE": null,
+            "ZONE": "UTC",
+            "DATE": "2026-12-19",
+            "HEURE": "17:30:00",
+            "HORODATAGE": 29961690
+        },
+        "PERIODES": {
+            "PREMIERE PERIODE": 29961690,
+            "DEUXIEME PERIODE": 29961750
+        },
+        "STADE": {
+            "ID": 6716,
+            "NOM": "Santa Cruz",
+            "VILLE": "Gijon"
+        },
+        "STATUT": {
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 62,
+            "EXTRAT": null
+        },
+        "LIGUE": {
+            "ID": 440,
+            "NOM": "Tercera División RFEF - Group 2",
+            "PAYS": "Spain",
+            "SAISON": 2026,
+            "TOUR": "Group 2 - 16",
+            "CLASSEMENT EXISTANT": true
+        },
+        "EQUIPES": {
+            "LOCAUX": {
+                "ID": 9624,
+                "NOM": "Gijón Industrial",
+                "VAINQUEUR": false
+            },
+            "VISITEURS": {
+                "ID": 9621,
+                "NOM": "Colunga",
+                "VAINQUEUR": true
+            }
+        },
+        "BUTS": {
+            "LOCAUX": 0,
+            "VISITEURS": 2
+        },
+        "SCORES": {
+            "MI-TEMPS": {
+                "LOCAUX": 0,
+                "VISITEURS": 2
+            },
+            "TEMPS PLEIN": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "EXTRA": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            },
+            "PENALTY": {
+                "LOCAUX": null,
+                "VISITEURS": null
+            }
+        }
+    }
+]

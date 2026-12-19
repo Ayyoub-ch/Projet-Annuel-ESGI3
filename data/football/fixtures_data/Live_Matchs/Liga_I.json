@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1565339,
-            "ARBITRE": "Istvan Kovacs, Romania",
+            "ID": 1565338,
+            "ARBITRE": "Szabolcs Kovacs, Romania",
             "ZONE": "UTC",
             "DATE": "2026-12-19",
-            "HEURE": "14:00:00",
-            "HORODATAGE": 29961480
+            "HEURE": "17:00:00",
+            "HORODATAGE": 29961660
         },
         "PERIODES": {
-            "PREMIERE PERIODE": null,
-            "DEUXIEME PERIODE": null
+            "PREMIERE PERIODE": 29961660,
+            "DEUXIEME PERIODE": 29961720
         },
         "STADE": {
-            "ID": null,
-            "NOM": "Stadionul Ilie Oană",
-            "VILLE": "Ploiesti"
+            "ID": 12593,
+            "NOM": "Stadionul Municipal",
+            "VILLE": "Sfântu Gheorghe"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 36,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 88,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 2598,
-                "NOM": "Petrolul Ploiesti",
+                "ID": 2581,
+                "NOM": "FC Botosani",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 2578,
-                "NOM": "FC Voluntari",
+                "ID": 559,
+                "NOM": "FCSB",
                 "VAINQUEUR": null
             }
         },
         "BUTS": {
-            "LOCAUX": 1,
-            "VISITEURS": 1
+            "LOCAUX": 0,
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 0,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

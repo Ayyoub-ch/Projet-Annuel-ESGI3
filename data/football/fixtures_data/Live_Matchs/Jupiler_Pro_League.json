@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1558707,
-            "ARBITRE": "Lothar D'Hondt",
+            "ID": 1558709,
+            "ARBITRE": "Bert Verbeke",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:45:00",
-            "HORODATAGE": 29960385
+            "DATE": "2026-12-19",
+            "HEURE": "17:15:00",
+            "HORODATAGE": 29961675
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 175,
-            "NOM": "Bosuilstadion",
-            "VILLE": "Antwerp"
+            "ID": 176,
+            "NOM": "Jan Breydel Stadium",
+            "VILLE": "Bruges"
         },
         "STATUT": {
-            "RESULTAT": "First Half",
-            "TEMPS ECOULE": 17,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 75,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,24 +32,24 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 740,
-                "NOM": "Antwerp",
-                "VAINQUEUR": null
+                "ID": 741,
+                "NOM": "Cercle Brugge",
+                "VAINQUEUR": false
             },
             "VISITEURS": {
-                "ID": 260,
-                "NOM": "OH Leuven",
-                "VAINQUEUR": null
+                "ID": 600,
+                "NOM": "Zulte Waregem",
+                "VAINQUEUR": true
             }
         },
         "BUTS": {
-            "LOCAUX": 0,
-            "VISITEURS": 0
+            "LOCAUX": 2,
+            "VISITEURS": 3
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 0,
-                "VISITEURS": 0
+                "LOCAUX": 1,
+                "VISITEURS": 1
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,

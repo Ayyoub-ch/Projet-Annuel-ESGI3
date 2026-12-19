@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1552268,
-            "ARBITRE": "Alex Bos",
+            "ID": 1552267,
+            "ARBITRE": "Richard Martens",
             "ZONE": "UTC",
-            "DATE": "2026-12-18",
-            "HEURE": "19:00:00",
-            "HORODATAGE": 29960340
+            "DATE": "2026-12-19",
+            "HEURE": "17:45:00",
+            "HORODATAGE": 29961705
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 20187,
-            "NOM": "Sportpark Schoonenberg",
-            "VILLE": "Felsen"
+            "ID": 1129,
+            "NOM": "Fortuna Sittard Stadion",
+            "VILLE": "Sitard"
         },
         "STATUT": {
-            "RESULTAT": "Halftime",
-            "TEMPS ECOULE": 45,
+            "RESULTAT": "Second Half",
+            "TEMPS ECOULE": 46,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -32,23 +32,23 @@
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 427,
-                "NOM": "Telstar",
+                "ID": 205,
+                "NOM": "Fortuna Sittard",
                 "VAINQUEUR": true
             },
             "VISITEURS": {
-                "ID": 195,
-                "NOM": "Willem II",
+                "ID": 426,
+                "NOM": "Sparta Rotterdam",
                 "VAINQUEUR": false
             }
         },
         "BUTS": {
-            "LOCAUX": 2,
+            "LOCAUX": 1,
             "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 2,
+                "LOCAUX": 1,
                 "VISITEURS": 0
             },
             "TEMPS PLEIN": {
