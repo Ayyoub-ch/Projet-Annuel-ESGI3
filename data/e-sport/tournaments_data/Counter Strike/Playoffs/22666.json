@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "23:00:00",
         "DATE DE FIN": "2026-12-19",
         "HEURE DE FIN": "04:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
-        "HEURE DE LA DERNIERE MODIFICATION": "08:59:50",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "00:39:50",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -441,18 +441,18 @@
         {
             "NOM": "Grand Final: WaR vs MARS",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-18",
-            "HEURE PRÉVUE": "23:45:00",
+            "HEURE PRÉVUE": "23:40:00",
             "DATE DE DEBUT": "2026-12-18",
             "HEURE DE DEBUT": "2026-12-18",
             "DATE DE FIN": "2026-12-18",
             "HEURE DE FIN": "2026-12-18",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:44:07",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:41:23",
             "PRIZEPOOL": "2500 United States Dollar",
             "SLUG": "cs-go-nstlga-league-black-pearl-cup-2026-playoffs",
             "TIER": "d",
@@ -541,8 +541,8 @@
             "ID": 139158,
             "NOM": "Without a Roof",
             "LOCALISATION": "US",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:57:13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "00:39:50",
             "ACRONYME": "WaR"
         },
         {
@@ -1294,10 +1294,23 @@
                 "NOM": "Without a Roof",
                 "LOCALISATION": "US",
                 "ACRONYME": "WaR",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
-                "HEURE DE LA DERNIERE MODIFICATION": "10:57:13"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "00:39:50"
             },
             "JOUEURS": [
+                {
+                    "ID": 17605,
+                    "PSEUDO": "steel",
+                    "ROLE": null,
+                    "PRENOM": "Joshua",
+                    "NOM": "Nissan",
+                    "AGE": 36,
+                    "DATE DE NAISSANCE": "1989-12-28",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "00:39:49"
+                },
                 {
                     "ID": 17656,
                     "PSEUDO": "autimatic",
