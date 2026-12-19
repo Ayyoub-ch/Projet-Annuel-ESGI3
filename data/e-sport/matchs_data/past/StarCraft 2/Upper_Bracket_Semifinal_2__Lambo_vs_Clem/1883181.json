@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1883181,
+        "NOM": "Upper_Bracket_Semifinal_2__Lambo_vs_Clem",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "19:49:27",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "20:40:18",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:52:46",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20106,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 533,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "19:49:27",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "19:58:20",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43051,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20107,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 626,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "19:58:54",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "20:09:20",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43051,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20108,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 625,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "20:10:16",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "20:20:42",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43042,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20109,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 667,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "20:20:50",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "20:31:58",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43042,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20110,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 464,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "20:32:34",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "20:40:18",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43042,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 43051,
+            "NOM": "Lambo",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:33:02"
+        },
+        {
+            "ID": 43042,
+            "NOM": "Clem",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:38:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22693,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "CA",
+        "REGION": "NA",
+        "TIER": "a",
+        "CASH PRIZE": "30000 Canadian Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "17:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "01:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:52:46",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5594,
+        "NOM": "Stellar Fest 2",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:40:24"
+    },
+    "SERIE": {
+        "ID": 11307,
+        "NOM": "Lunar Cup 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "17:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "01:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:52:46"
+    }
+}

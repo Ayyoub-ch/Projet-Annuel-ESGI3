@@ -8,13 +8,13 @@
         "DATE DE FIN": "2026-12-22",
         "HEURE DE FIN": "19:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:19:10",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:12:02",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Upper Bracket Semifinal 1: Stray vs TBD",
+            "NOM": "Upper Bracket Semifinal 1: Stray vs SBT",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -27,7 +27,7 @@
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:24:36",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:12:15",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -52,7 +52,7 @@
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:18:26",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:06:24",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -77,7 +77,7 @@
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:19:28",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:06:53",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Lower Bracket Quarterfinal 2: TBD vs TBD",
+            "NOM": "Lower Bracket Quarterfinal 2: TBD vs Gorgc",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-21",
             "DATE DE FIN": "2026-12-21",
             "HEURE DE FIN": "2026-12-21",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:26:34",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:12:31",
             "PRIZEPOOL": "60,000 United States Dollar",
             "SLUG": "dota-2-1win-streamers-league-4-2026-playoffs",
             "TIER": "d",
@@ -216,12 +216,28 @@
     ],
     "EQUIPES": [
         {
+            "ID": 136959,
+            "NOM": "Stariy bog Team",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:11:24",
+            "ACRONYME": "SBT"
+        },
+        {
             "ID": 136962,
             "NOM": "Stray Team",
             "LOCALISATION": "RU",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
             "HEURE DE LA DERNIERE MODIFICATION": "15:23:45",
             "ACRONYME": "Stray"
+        },
+        {
+            "ID": 139424,
+            "NOM": "Gorgc Team",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:12:02",
+            "ACRONYME": "Gorgc"
         },
         {
             "ID": 139794,
@@ -249,6 +265,83 @@
         }
     ],
     "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 136959,
+                "NOM": "Stariy bog Team",
+                "LOCALISATION": "RU",
+                "ACRONYME": "SBT",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 26727,
+                    "PSEUDO": "Collapse",
+                    "ROLE": "3",
+                    "PRENOM": "Magomed",
+                    "NOM": "Khalilov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-02-25",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+                },
+                {
+                    "ID": 51832,
+                    "PSEUDO": "Shishak",
+                    "ROLE": "4",
+                    "PRENOM": "Aleksey",
+                    "NOM": "Ustinov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+                },
+                {
+                    "ID": 59039,
+                    "PSEUDO": "Stariy_bog",
+                    "ROLE": "2",
+                    "PRENOM": "Ivan",
+                    "NOM": "Moshkovsky",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+                },
+                {
+                    "ID": 60434,
+                    "PSEUDO": "Cake",
+                    "ROLE": "5",
+                    "PRENOM": "Kirill",
+                    "NOM": "Zabryan",
+                    "AGE": 35,
+                    "DATE DE NAISSANCE": "1991-06-13",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+                },
+                {
+                    "ID": 68480,
+                    "PSEUDO": "Evelone",
+                    "ROLE": "1",
+                    "PRENOM": "Vadim",
+                    "NOM": "Kozakov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:11:24"
+                }
+            ]
+        },
         {
             "EQUIPE": {
                 "ID": 136962,
@@ -323,6 +416,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:23:45"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139424,
+                "NOM": "Gorgc Team",
+                "LOCALISATION": "",
+                "ACRONYME": "Gorgc",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:12:02"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9548,
+                    "PSEUDO": "Gunnar",
+                    "ROLE": "2",
+                    "PRENOM": "Nicolas",
+                    "NOM": "Lopez",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-01-14",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:12:02"
+                },
+                {
+                    "ID": 9620,
+                    "PSEUDO": "Pablo",
+                    "ROLE": "4",
+                    "PRENOM": "Axel",
+                    "NOM": "Källman",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-08-31",
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:12:02"
+                },
+                {
+                    "ID": 10704,
+                    "PSEUDO": "Gorgc",
+                    "ROLE": "1",
+                    "PRENOM": "Janne",
+                    "NOM": "Stefanovski",
+                    "AGE": 33,
+                    "DATE DE NAISSANCE": "1993-10-28",
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:12:01"
+                },
+                {
+                    "ID": 15502,
+                    "PSEUDO": "Xibbe",
+                    "ROLE": "3",
+                    "PRENOM": "Andreas Per",
+                    "NOM": "Ragnemalm",
+                    "AGE": 32,
+                    "DATE DE NAISSANCE": "1994-10-15",
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:12:02"
+                },
+                {
+                    "ID": 68443,
+                    "PSEUDO": "Marcus Time",
+                    "ROLE": "5",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:12:02"
                 }
             ]
         },
