@@ -1,0 +1,229 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22700,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "18:00:00",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "11:09:07",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Grand Final: KVX vs GRG",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-19",
+            "HEURE PRÉVUE": "18:00:00",
+            "DATE DE DEBUT": "2026-12-19",
+            "HEURE DE DEBUT": "2026-12-19",
+            "DATE DE FIN": "2026-12-19",
+            "HEURE DE FIN": "2026-12-19",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:10:20",
+            "PRIZEPOOL": "5000 Euro",
+            "SLUG": "cs-go-spanish-circuit-winter-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "es",
+                "LIEN BRUTE": "https://www.twitch.tv/x9nium"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 137876,
+            "NOM": "GRINGOS",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:08:27",
+            "ACRONYME": "GRG"
+        },
+        {
+            "ID": 139806,
+            "NOM": "KORVAX",
+            "LOCALISATION": "ES",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:09:54",
+            "ACRONYME": "KVX"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 137876,
+                "NOM": "GRINGOS",
+                "LOCALISATION": "",
+                "ACRONYME": "GRG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "11:08:27"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 63058,
+                    "PSEUDO": "Hanuman",
+                    "ROLE": null,
+                    "PRENOM": "Vsevolod",
+                    "NOM": "Yampolskiy",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 63470,
+                    "PSEUDO": "EgorMercedes",
+                    "ROLE": null,
+                    "PRENOM": "Yehor",
+                    "NOM": "Dobrodomov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 63472,
+                    "PSEUDO": "frakenzor",
+                    "ROLE": null,
+                    "PRENOM": "Rostyslav",
+                    "NOM": "Bielov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 63473,
+                    "PSEUDO": "MagaPriora",
+                    "ROLE": null,
+                    "PRENOM": "Magomed",
+                    "NOM": "Magomedov",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 69561,
+                    "PSEUDO": "wARTHUNDER",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:08:26"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139806,
+                "NOM": "KORVAX",
+                "LOCALISATION": "ES",
+                "ACRONYME": "KVX",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                "HEURE DE LA DERNIERE MODIFICATION": "11:09:54"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 34931,
+                    "PSEUDO": "Ag3NTK",
+                    "ROLE": null,
+                    "PRENOM": "Javier",
+                    "NOM": "Pedrajas Mendoza",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 34935,
+                    "PSEUDO": "Rafex",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 37604,
+                    "PSEUDO": "GOYO007",
+                    "ROLE": null,
+                    "PRENOM": "Guillermo ",
+                    "NOM": "Castilla",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-11-25",
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 65141,
+                    "PSEUDO": "MiguiHalo",
+                    "ROLE": null,
+                    "PRENOM": "Miguel Ángel",
+                    "NOM": "Iglesias Rodríguez",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:07:37"
+                },
+                {
+                    "ID": 69560,
+                    "PSEUDO": "Asier",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "ES",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:08:27"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Spanish Circuit",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "11:04:56"
+    },
+    "SERIE": {
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "SAISON": "Winter",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+        "HEURE DE LA DERNIERE MODIFICATION": "11:09:07",
+        "ID DU VAINQUEUR": null
+    }
+}

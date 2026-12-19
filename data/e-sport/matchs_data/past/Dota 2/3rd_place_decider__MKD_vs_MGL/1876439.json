@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1876439,
+        "NOM": "3rd_place_decider__MKD_vs_MGL",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "08:17:41",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "10:22:45",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "17:35:08",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742837,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2185,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "08:17:41",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "09:09:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133548,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742838,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2564,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "09:20:59",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "10:22:46",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133548,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135262,
+            "NOM": "North Macedonia",
+            "LOCALISATION": "MK",
+            "ACRONYME": "MKD",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:35:14"
+        },
+        {
+            "ID": 133548,
+            "NOM": "Mongolia",
+            "LOCALISATION": "MN",
+            "ACRONYME": "MGL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:35:14"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 135262
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 133548
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22669,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "ID",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "100000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "06:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "12:54:36",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4652,
+        "NOM": "IESF World Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:46:00"
+    },
+    "SERIE": {
+        "ID": 11298,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "03:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "06:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "17:35:08"
+    }
+}

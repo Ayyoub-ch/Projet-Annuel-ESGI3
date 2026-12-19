@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1881108,
+        "NOM": "Semifinal_2__LTU_vs_ROU",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "06:00:47",
+        "DATE DE FIN": "2026-12-19",
+        "HEURE DE FIN": "08:23:57",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242992,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1946,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "06:00:47",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "06:33:14",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137154,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242993,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2372,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "06:45:58",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "07:25:30",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133524,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242994,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2604,
+            "DATE DE DEBUT DE PARTIE": "2026-12-19",
+            "HEURE DE DEBUT DE PARTIE": "07:40:33",
+            "DATE DE FIN DE PARTIE": "2026-12-19",
+            "HEURE DE FIN DE PARTIE": "08:23:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137154,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137154,
+            "NOM": "Lithuania",
+            "LOCALISATION": "LT",
+            "ACRONYME": "LTU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:50"
+        },
+        {
+            "ID": 133524,
+            "NOM": "Romania",
+            "LOCALISATION": "RO",
+            "ACRONYME": "ROU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:57:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137154
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 133524
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22684,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "ID",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "100,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "06:59:44",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4648,
+        "NOM": "IESF World Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:46:20"
+    },
+    "SERIE": {
+        "ID": 11295,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "10:25:46"
+    }
+}
