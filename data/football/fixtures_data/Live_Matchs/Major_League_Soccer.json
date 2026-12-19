@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1653975,
-            "ARBITRE": "Drew Fischer",
+            "ID": 1657004,
+            "ARBITRE": "Rosendo Mendoza",
             "ZONE": "UTC",
-            "DATE": "2026-12-06",
-            "HEURE": "20:45:00",
-            "HORODATAGE": 29943165
+            "DATE": "2026-12-19",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 29960760
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1612,
-            "NOM": "Toyota Stadium(Texas)",
-            "VILLE": "Frisco"
+            "ID": 19445,
+            "NOM": "BC Place",
+            "VILLE": "Vancouver"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 67,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 22,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,18 +27,18 @@
             "NOM": "Major League Soccer",
             "PAYS": "USA",
             "SAISON": 2026,
-            "TOUR": "Quarter-finals",
+            "TOUR": "Final",
             "CLASSEMENT EXISTANT": true
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 1597,
-                "NOM": "FC Dallas",
+                "ID": 1603,
+                "NOM": "Vancouver Whitecaps",
                 "VAINQUEUR": null
             },
             "VISITEURS": {
-                "ID": 20787,
-                "NOM": "St. Louis City",
+                "ID": 1609,
+                "NOM": "New England Revolution",
                 "VAINQUEUR": null
             }
         },

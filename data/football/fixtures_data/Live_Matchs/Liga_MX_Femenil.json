@@ -1,25 +1,25 @@
 [
     {
         "DONNEES GENERALES DU MATCH": {
-            "ID": 1650225,
+            "ID": 1657652,
             "ARBITRE": null,
             "ZONE": "UTC",
-            "DATE": "2026-12-12",
-            "HEURE": "01:00:00",
-            "HORODATAGE": 29950620
+            "DATE": "2026-12-19",
+            "HEURE": "02:00:00",
+            "HORODATAGE": 29960760
         },
         "PERIODES": {
             "PREMIERE PERIODE": null,
             "DEUXIEME PERIODE": null
         },
         "STADE": {
-            "ID": 1083,
-            "NOM": "Estadio Olímpico Universitario",
-            "VILLE": "Mexico City"
+            "ID": 11905,
+            "NOM": "Estadio BBVA",
+            "VILLE": "Monterrey"
         },
         "STATUT": {
-            "RESULTAT": "Second Half",
-            "TEMPS ECOULE": 86,
+            "RESULTAT": "First Half",
+            "TEMPS ECOULE": 31,
             "EXTRAT": null
         },
         "LIGUE": {
@@ -27,29 +27,29 @@
             "NOM": "Liga MX Femenil",
             "PAYS": "Mexico",
             "SAISON": 2026,
-            "TOUR": "Semi-finals",
-            "CLASSEMENT EXISTANT": true
+            "TOUR": "Apertura - Final",
+            "CLASSEMENT EXISTANT": false
         },
         "EQUIPES": {
             "LOCAUX": {
-                "ID": 14870,
-                "NOM": "Pumas UNAM W",
-                "VAINQUEUR": null
+                "ID": 14879,
+                "NOM": "Monterrey W",
+                "VAINQUEUR": true
             },
             "VISITEURS": {
                 "ID": 14868,
                 "NOM": "América W",
-                "VAINQUEUR": null
+                "VAINQUEUR": false
             }
         },
         "BUTS": {
             "LOCAUX": 2,
-            "VISITEURS": 2
+            "VISITEURS": 0
         },
         "SCORES": {
             "MI-TEMPS": {
-                "LOCAUX": 1,
-                "VISITEURS": 1
+                "LOCAUX": 2,
+                "VISITEURS": 0
             },
             "TEMPS PLEIN": {
                 "LOCAUX": null,
