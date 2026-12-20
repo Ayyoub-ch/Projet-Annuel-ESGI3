@@ -573,11 +573,11 @@ router_choice = st.sidebar.radio(
 
 
 if router_choice =="Accueil":
-    st.header("Bienvenue sur l'interface SportSphere pour les données E-Sports")
+    st.header("Bienvenue sur SportSphere !")
     
     st.markdown("""
     Cette interface permet d'intéragir avec les APIs Open Data pour récupérer des données en lien
-    avec le Sport. Cette version de l'interface se concentrera sur l'E-Sport
+    avec le Sport.
     
     ### Services disponibles
     
