@@ -1,0 +1,136 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1881139,
+        "NOM": "SEN_vs_FNC",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "00:00:27",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "03:15:17",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "04:48:05",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54378,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3157,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "00:00:27",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "00:53:04",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128537,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54379,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2400,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "01:10:42",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "01:50:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128472,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54380,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3894,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "02:10:23",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "03:15:18",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128472,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128472,
+            "NOM": "Sentinels",
+            "LOCALISATION": "US",
+            "ACRONYME": "SEN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:42:39"
+        },
+        {
+            "ID": 128537,
+            "NOM": "Fnatic",
+            "LOCALISATION": "GB",
+            "ACRONYME": "FNC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "04:42:41"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 128472
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 128537
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22685,
+        "NOM": "Group  Stage",
+        "TYPE": "offline",
+        "PAYS": "US",
+        "REGION": "NA",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "08:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "05:45:20",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5313,
+        "NOM": "SEN City Classic",
+        "DATE DE MODIFICATION": "2024-10-30",
+        "HEURE DE MODIFICATION": "20:00:42"
+    },
+    "SERIE": {
+        "ID": 11304,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "07:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "04:48:05"
+    }
+}
