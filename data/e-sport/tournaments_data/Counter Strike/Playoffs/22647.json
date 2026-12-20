@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-21",
         "HEURE DE FIN": "02:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-        "HEURE DE LA DERNIERE MODIFICATION": "17:22:59",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+        "HEURE DE LA DERNIERE MODIFICATION": "21:06:34",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -91,7 +91,7 @@
         {
             "NOM": "Lower Bracket Semifinal: LFC vs PPG",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:55:24",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:00",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -114,20 +114,20 @@
             }
         },
         {
-            "NOM": "Lower Bracket Final: 9z vs TBD",
+            "NOM": "Lower Bracket Final: 9z vs PPG",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-20",
-            "HEURE PRÉVUE": "19:30:00",
+            "HEURE PRÉVUE": "20:10:00",
             "DATE DE DEBUT": "2026-12-20",
             "HEURE DE DEBUT": "2026-12-20",
             "DATE DE FIN": "2026-12-20",
             "HEURE DE FIN": "2026-12-20",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:45:24",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:12:47",
             "PRIZEPOOL": "5000 United States Dollar",
             "SLUG": "cs-go-punto-gamers-cup-2026-playoffs",
             "TIER": "d",
@@ -169,8 +169,8 @@
             "ID": 126709,
             "NOM": "9z",
             "LOCALISATION": "AR",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:22:54",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:06:29",
             "ACRONYME": "9z"
         },
         {
@@ -205,10 +205,23 @@
                 "NOM": "9z",
                 "LOCALISATION": "AR",
                 "ACRONYME": "9z",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
-                "HEURE DE LA DERNIERE MODIFICATION": "17:22:54"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                "HEURE DE LA DERNIERE MODIFICATION": "21:06:29"
             },
             "JOUEURS": [
+                {
+                    "ID": 18184,
+                    "PSEUDO": "bit",
+                    "ROLE": null,
+                    "PRENOM": "Bruno",
+                    "NOM": "Lima",
+                    "AGE": 36,
+                    "DATE DE NAISSANCE": "1990-07-16",
+                    "NATIONALITE": "BR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "21:06:29"
+                },
                 {
                     "ID": 28854,
                     "PSEUDO": "max",
