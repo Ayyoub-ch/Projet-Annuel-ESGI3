@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872189,
+        "NOM": "Lower_Bracket_Quarterfinal_1__CR_vs_Yakult_Brothers.QuestionMark",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "08:52:06",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "10:44:53",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "14:23:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742593,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3173,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "08:52:06",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "09:45:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137428,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742594,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2857,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "09:57:16",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "10:44:54",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137428,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137428,
+            "NOM": "Cloud Rising",
+            "LOCALISATION": "CN",
+            "ACRONYME": "CR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:15:29"
+        },
+        {
+            "ID": 139694,
+            "NOM": "Yakult Brothers.QuestionMark",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:26:11"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137428
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139694
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22648,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "c",
+        "CASH PRIZE": "150000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "20:15:30",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5477,
+        "NOM": "ESL Challenger China",
+        "DATE DE MODIFICATION": "2026-01-02",
+        "HEURE DE MODIFICATION": "12:48:17"
+    },
+    "SERIE": {
+        "ID": 11288,
+        "NOM": "Season 4 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "14:23:59"
+    }
+}

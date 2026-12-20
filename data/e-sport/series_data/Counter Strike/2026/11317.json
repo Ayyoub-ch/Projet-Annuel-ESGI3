@@ -1,0 +1,74 @@
+{
+    "DONNEES GENERALES DE LA SERIE": {
+        "ID": 11317,
+        "NOM": "2026",
+        "JEU VIDEO": "Counter Strike",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:09:03",
+        "ANNEE": 2026,
+        "SAISON": null
+    },
+    "LIGUE": {
+        "ID": 5597,
+        "NOM": "LG UltraGear Cup",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+        "HEURE DE LA DERNIERE MODIFICATION": "12:02:19"
+    },
+    "TOURNOIS": [
+        {
+            "NOM": "Group A",
+            "TYPE": "offline",
+            "PAYS": "KZ",
+            "REGION": "ASIA",
+            "DATE DE DEBUT": "2026-12-23",
+            "HEURE DE DEBUT": "06:00:00",
+            "DATE DE FIN": "2026-12-23",
+            "HEURE DE FIN": "14:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:10:50",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Group B",
+            "TYPE": "offline",
+            "PAYS": "KZ",
+            "REGION": "ASIA",
+            "DATE DE DEBUT": "2026-12-23",
+            "HEURE DE DEBUT": "06:00:00",
+            "DATE DE FIN": "2026-12-23",
+            "HEURE DE FIN": "14:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:13:33",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-group-b",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        },
+        {
+            "NOM": "Playoffs",
+            "TYPE": "offline",
+            "PAYS": "KZ",
+            "REGION": "ASIA",
+            "DATE DE DEBUT": "2026-12-23",
+            "HEURE DE DEBUT": "13:00:00",
+            "DATE DE FIN": "2026-12-24",
+            "HEURE DE FIN": "19:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:09:03",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        }
+    ]
+}

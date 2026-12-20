@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1876567,
+        "NOM": "Semifinal_2__FLY_vs_BCG",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "07:07:18",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "08:57:58",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:56:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242926,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2518,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "07:07:18",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "07:49:16",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135177,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242927,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3084,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "08:06:34",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "08:57:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135177,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 134746,
+            "NOM": "FlyQuest",
+            "LOCALISATION": "US",
+            "ACRONYME": "FLY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:15:56"
+        },
+        {
+            "ID": 135177,
+            "NOM": "BC.Game Esports",
+            "LOCALISATION": "",
+            "ACRONYME": "BCG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:14:56"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 134746
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135177
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22675,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "150000 United States Dollar",
+        "VAINQUEUR": 135177,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "11:55:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:56:39",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4253,
+        "NOM": "eXTREMESLAND",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "10:52:29"
+    },
+    "SERIE": {
+        "ID": 11300,
+        "NOM": "Stage 2 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": 135177,
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "11:55:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:56:30"
+    }
+}

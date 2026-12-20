@@ -3,31 +3,31 @@
         "ID": 22686,
         "NOM": "Playoffs",
         "JEU VIDEO": "Valorant",
-        "DATE DE DEBUT": "2026-12-21",
-        "HEURE DE DEBUT": "00:00:00",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "20:00:00",
         "DATE DE FIN": "2026-12-21",
         "HEURE DE FIN": "05:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-        "HEURE DE LA DERNIERE MODIFICATION": "09:52:54",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:13:40",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Semifinals: TBD vs TBD",
+            "NOM": "Semifinals: SEN vs FNC",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-21",
-            "HEURE PRÉVUE": "00:00:00",
-            "DATE DE DEBUT": "2026-12-21",
-            "HEURE DE DEBUT": "2026-12-21",
-            "DATE DE FIN": "2026-12-21",
-            "HEURE DE FIN": "2026-12-21",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "08:23:41",
+            "DATE PRÉVUE": "2026-12-20",
+            "HEURE PRÉVUE": "20:00:00",
+            "DATE DE DEBUT": "2026-12-20",
+            "HEURE DE DEBUT": "2026-12-20",
+            "DATE DE FIN": "2026-12-20",
+            "HEURE DE FIN": "2026-12-20",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:30:49",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-sen-city-classic-2026-playoffs",
             "TIER": "c",
@@ -39,20 +39,20 @@
             }
         },
         {
-            "NOM": "Grand Final: TBD vs TBD",
+            "NOM": "Grand Final: 100T vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-21",
-            "HEURE PRÉVUE": "02:30:00",
-            "DATE DE DEBUT": "2026-12-21",
-            "HEURE DE DEBUT": "2026-12-21",
-            "DATE DE FIN": "2026-12-21",
-            "HEURE DE FIN": "2026-12-21",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:52:54",
+            "DATE PRÉVUE": "2026-12-20",
+            "HEURE PRÉVUE": "22:30:00",
+            "DATE DE DEBUT": "2026-12-20",
+            "HEURE DE DEBUT": "2026-12-20",
+            "DATE DE FIN": "2026-12-20",
+            "HEURE DE FIN": "2026-12-20",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:38:50",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "valorant-sen-city-classic-2026-playoffs",
             "TIER": "c",
@@ -64,8 +64,265 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 128472,
+            "NOM": "Sentinels",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:40:46",
+            "ACRONYME": "SEN"
+        },
+        {
+            "ID": 128537,
+            "NOM": "Fnatic",
+            "LOCALISATION": "GB",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:37:33",
+            "ACRONYME": "FNC"
+        },
+        {
+            "ID": 128605,
+            "NOM": "100 Thieves",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:40:48",
+            "ACRONYME": "100T"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 128472,
+                "NOM": "Sentinels",
+                "LOCALISATION": "US",
+                "ACRONYME": "SEN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:40:46"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24766,
+                    "PSEUDO": "johnqt",
+                    "ROLE": null,
+                    "PRENOM": "Mouhamed",
+                    "NOM": "Amine Ouarid",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-09-21",
+                    "NATIONALITE": "MA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:45"
+                },
+                {
+                    "ID": 36074,
+                    "PSEUDO": "brawk",
+                    "ROLE": null,
+                    "PRENOM": "Brock ",
+                    "NOM": "Somerhalder",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-05-06",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:45"
+                },
+                {
+                    "ID": 39375,
+                    "PSEUDO": "OXY",
+                    "ROLE": null,
+                    "PRENOM": "Francis",
+                    "NOM": "Hoang",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-04-30",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:45"
+                },
+                {
+                    "ID": 41613,
+                    "PSEUDO": "Keiko",
+                    "ROLE": null,
+                    "PRENOM": "Georgio",
+                    "NOM": "Sanassy",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-12",
+                    "NATIONALITE": "GB",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:45"
+                },
+                {
+                    "ID": 51082,
+                    "PSEUDO": "canezera",
+                    "ROLE": null,
+                    "PRENOM": "Alex",
+                    "NOM": "Banyasz",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": "2008-06-04",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:45"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128537,
+                "NOM": "Fnatic",
+                "LOCALISATION": "GB",
+                "ACRONYME": "FNC",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:37:33"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 32854,
+                    "PSEUDO": "Cloud",
+                    "ROLE": null,
+                    "PRENOM": "Kirill",
+                    "NOM": "Nehozhin",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-10",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:37:32"
+                },
+                {
+                    "ID": 34520,
+                    "PSEUDO": "valyn",
+                    "ROLE": null,
+                    "PRENOM": "Jacob",
+                    "NOM": "Batio",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-01-04",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:37:33"
+                },
+                {
+                    "ID": 36065,
+                    "PSEUDO": "marteen",
+                    "ROLE": null,
+                    "PRENOM": "Martin",
+                    "NOM": "Pátek",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-10-21",
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:37:33"
+                },
+                {
+                    "ID": 41718,
+                    "PSEUDO": "Minny",
+                    "ROLE": null,
+                    "PRENOM": "Patrik",
+                    "NOM": "Hušek",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-05-14",
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:37:33"
+                },
+                {
+                    "ID": 50633,
+                    "PSEUDO": "kaajak",
+                    "ROLE": null,
+                    "PRENOM": "Kajetan",
+                    "NOM": "Haremski",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-08",
+                    "NATIONALITE": "PL",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:37:33"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 128605,
+                "NOM": "100 Thieves",
+                "LOCALISATION": "US",
+                "ACRONYME": "100T",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:40:48"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 25292,
+                    "PSEUDO": "Asuna",
+                    "ROLE": null,
+                    "PRENOM": "Peter",
+                    "NOM": "Mazuryk",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-07-26",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:47"
+                },
+                {
+                    "ID": 35608,
+                    "PSEUDO": "bang",
+                    "ROLE": null,
+                    "PRENOM": "Sean",
+                    "NOM": "Bezerra",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-03-13",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:47"
+                },
+                {
+                    "ID": 35612,
+                    "PSEUDO": "Cryo",
+                    "ROLE": null,
+                    "PRENOM": "Matthew",
+                    "NOM": "Panganiban",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2002-12-22",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:48"
+                },
+                {
+                    "ID": 43816,
+                    "PSEUDO": "vora",
+                    "ROLE": null,
+                    "PRENOM": "Jordan",
+                    "NOM": "Pulwer",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-01",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:48"
+                },
+                {
+                    "ID": 58641,
+                    "PSEUDO": "Timotino",
+                    "ROLE": null,
+                    "PRENOM": "Timothée Lavigne",
+                    "NOM": "Dupont",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-07-18",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:40:48"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "SEN City Classic",
         "DATE DE LA DERNIERE MODIFICATION": "2024-10-30",

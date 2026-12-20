@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1875344,
+        "NOM": "Grand_Final__SGP_vs_FUT",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "08:28:11",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "09:53:54",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:27:03",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8668,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1024,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "08:28:11",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "08:45:15",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138876,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8669,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1261,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "09:00:13",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "09:21:15",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138876,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8670,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1154,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "09:34:40",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "09:53:54",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138876,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139723,
+            "NOM": "Saigon Phantom",
+            "LOCALISATION": "VN",
+            "ACRONYME": "SGP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:02"
+        },
+        {
+            "ID": 138876,
+            "NOM": "FUT Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FUT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:24:01"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139723
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 138876
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22662,
+        "NOM": "Wildcard Playoffs",
+        "TYPE": "offline",
+        "PAYS": "TH",
+        "REGION": "ASIA",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 138876,
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "12:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:27:03",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5249,
+        "NOM": "World Championship",
+        "DATE DE MODIFICATION": "2024-06-03",
+        "HEURE DE MODIFICATION": "20:46:18"
+    },
+    "SERIE": {
+        "ID": 11294,
+        "NOM": "M8 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": 138876,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-23",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "11:27:03"
+    }
+}
