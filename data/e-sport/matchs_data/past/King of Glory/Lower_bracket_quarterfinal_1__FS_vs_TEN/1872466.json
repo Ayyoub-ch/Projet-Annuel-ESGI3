@@ -1,0 +1,193 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872466,
+        "NOM": "Lower_bracket_quarterfinal_1__FS_vs_TEN",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "10:17:50",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "14:56:35",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19930,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1553,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "10:17:50",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "10:43:43",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19931,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1479,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "10:53:29",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "11:18:09",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19932,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1259,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "11:35:01",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "11:56:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135989,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19933,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2441,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "12:05:59",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "12:46:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135989,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19934,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1555,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "12:58:05",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "13:24:01",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135989,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19935,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 6,
+            "STATUT": "finished",
+            "LONGUEUR": 2004,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "13:39:48",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "14:13:12",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19936,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 7,
+            "STATUT": "finished",
+            "LONGUEUR": 2012,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "14:23:03",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "14:56:36",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135989,
+            "NOM": "FULL SENSE",
+            "LOCALISATION": "TH",
+            "ACRONYME": "FS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:41:58"
+        },
+        {
+            "ID": 138017,
+            "NOM": "Tenacity",
+            "LOCALISATION": "TH",
+            "ACRONYME": "TEN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:41:55"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 135989
+        },
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 138017
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22652,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "VN",
+        "REGION": "ASIA",
+        "TIER": "b",
+        "CASH PRIZE": "500000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "13:30:44",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5168,
+        "NOM": "Arena of Valor International Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:04:27"
+    },
+    "SERIE": {
+        "ID": 11242,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00"
+    }
+}

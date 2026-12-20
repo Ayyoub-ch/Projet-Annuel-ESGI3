@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1883231,
+        "NOM": "Zoun_vs_Rogue",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "14:10:13",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "15:04:03",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20234,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1413,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "14:10:13",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "14:33:47",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43088,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20235,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1038,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "14:35:26",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "14:52:44",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43094,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20236,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 580,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "14:54:23",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "15:04:04",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43088,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 43088,
+            "NOM": "Zoun",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:42:04"
+        },
+        {
+            "ID": 43094,
+            "NOM": "Rogue",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:42:04"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22699,
+        "NOM": "Seeding Group 2",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4840,
+        "NOM": "WardiTV",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:06:28"
+    },
+    "SERIE": {
+        "ID": 11308,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2027-02-01",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15"
+    }
+}

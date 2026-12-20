@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1865432,
+        "NOM": "Lower_Bracket_Final__ICE_vs_B8",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "14:02:09",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "16:55:42",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242255,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3260,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "14:02:11",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "14:56:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136497,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242256,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3058,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "15:12:30",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "16:03:28",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129381,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242257,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2484,
+            "DATE DE DEBUT DE PARTIE": "2026-12-20",
+            "HEURE DE DEBUT DE PARTIE": "16:14:18",
+            "DATE DE FIN DE PARTIE": "2026-12-20",
+            "HEURE DE FIN DE PARTIE": "16:55:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129381,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136497,
+            "NOM": "Inner Circle Esports",
+            "LOCALISATION": "",
+            "ACRONYME": "ICE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:00:07"
+        },
+        {
+            "ID": 129381,
+            "NOM": "B8",
+            "LOCALISATION": "UA",
+            "ACRONYME": "B8",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:45:20"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 136497
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129381
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22625,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "RO",
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "39,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "19:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "18:30:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5427,
+        "NOM": "DraculaN",
+        "DATE DE MODIFICATION": "2025-08-17",
+        "HEURE DE MODIFICATION": "17:49:28"
+    },
+    "SERIE": {
+        "ID": 11276,
+        "NOM": "Season 8 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-20",
+        "HEURE DE FIN": "18:30:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:48:59"
+    }
+}
