@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1877807,
+        "NOM": "Grand_Final__MARS_vs_FV",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "01:46:59",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "03:14:47",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "13:35:09",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 242974,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2565,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "01:46:59",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "02:29:44",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136318,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 242975,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1911,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "02:42:56",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "03:14:47",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136318,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136318,
+            "NOM": "Marsborne",
+            "LOCALISATION": "US",
+            "ACRONYME": "MARS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:44:10"
+        },
+        {
+            "ID": 138044,
+            "NOM": "FarmVille",
+            "LOCALISATION": "",
+            "ACRONYME": "FV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:13:07"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 136318
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 138044
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22680,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "NA",
+        "TIER": "d",
+        "CASH PRIZE": "33500 United States Dollar",
+        "VAINQUEUR": 136318,
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "05:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "03:14:47",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4243,
+        "NOM": "ESEA",
+        "DATE DE MODIFICATION": "2020-11-12",
+        "HEURE DE MODIFICATION": "15:51:24"
+    },
+    "SERIE": {
+        "ID": 11303,
+        "NOM": "North American Finals season 59 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "01:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "05:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "13:35:09"
+    }
+}
