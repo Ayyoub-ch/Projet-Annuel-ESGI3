@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1887250,
+        "NOM": "Grand_final__FX_vs_SZ",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "11:15:15",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "13:03:36",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "09:00:10",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 14745,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3879,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "11:15:15",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "12:19:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129774,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14746,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2160,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "12:27:36",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "13:03:36",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129774,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129774,
+            "NOM": "FearX",
+            "LOCALISATION": "KR",
+            "ACRONYME": "FX",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:59:43"
+        },
+        {
+            "ID": 127218,
+            "NOM": "SCARZ",
+            "LOCALISATION": "JP",
+            "ACRONYME": "SZ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:59:45"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129774
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 127218
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22715,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 129774,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "13:03:37",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4311,
+        "NOM": "Six Invitational",
+        "DATE DE MODIFICATION": "2020-02-06",
+        "HEURE DE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "ID": 11320,
+        "NOM": "APAC North Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "09:00:10"
+    }
+}

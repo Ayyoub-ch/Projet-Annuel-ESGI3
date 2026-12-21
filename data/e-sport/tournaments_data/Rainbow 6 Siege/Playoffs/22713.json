@@ -1,0 +1,229 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22713,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:35:46",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Grand final: ELV vs The 5 ",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "finished",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-21",
+            "HEURE PRÉVUE": "13:00:00",
+            "DATE DE DEBUT": "2026-12-21",
+            "HEURE DE DEBUT": "2026-12-21",
+            "DATE DE FIN": "2026-12-21",
+            "HEURE DE FIN": "2026-12-21",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:35:46",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "r6-siege-six-invitational-asia-closed-qualifier-2027-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.twitch.tv/tiakycasts"
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 126988,
+            "NOM": "Elevate",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:56:01",
+            "ACRONYME": "ELV"
+        },
+        {
+            "ID": 139816,
+            "NOM": "The 5 ",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:56:02",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126988,
+                "NOM": "Elevate",
+                "LOCALISATION": "US",
+                "ACRONYME": "ELV",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 26287,
+                    "PSEUDO": "SpeakEasy",
+                    "ROLE": null,
+                    "PRENOM": "Mohamed Matin",
+                    "NOM": "Yunos",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-09-17",
+                    "NATIONALITE": "SG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+                },
+                {
+                    "ID": 27196,
+                    "PSEUDO": "Sapper",
+                    "ROLE": null,
+                    "PRENOM": "Atibordee",
+                    "NOM": "Noichan",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-10-01",
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+                },
+                {
+                    "ID": 39576,
+                    "PSEUDO": "Ape",
+                    "ROLE": null,
+                    "PRENOM": "Razaan",
+                    "NOM": "Adiprakasa",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-01",
+                    "NATIONALITE": "ID",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:55:59"
+                },
+                {
+                    "ID": 40747,
+                    "PSEUDO": "MrPuncH",
+                    "ROLE": null,
+                    "PRENOM": "Phuriphat",
+                    "NOM": "Kessaneeyabut",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-12-11",
+                    "NATIONALITE": "TH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+                },
+                {
+                    "ID": 53634,
+                    "PSEUDO": "Nhaiqal",
+                    "ROLE": null,
+                    "PRENOM": "Nor Haiqal",
+                    "NOM": "Redzuan",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-01-15",
+                    "NATIONALITE": "SG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139816,
+                "NOM": "The 5 ",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 29477,
+                    "PSEUDO": "HasibWantsPeace",
+                    "ROLE": null,
+                    "PRENOM": "Hasib",
+                    "NOM": "Arman",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BD",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+                },
+                {
+                    "ID": 29480,
+                    "PSEUDO": "Taha",
+                    "ROLE": null,
+                    "PRENOM": "Md",
+                    "NOM": "Ahnaf Khaled",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BD",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+                },
+                {
+                    "ID": 64786,
+                    "PSEUDO": "Skywalker",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+                },
+                {
+                    "ID": 64787,
+                    "PSEUDO": "notyAshritB",
+                    "ROLE": null,
+                    "PRENOM": "Ashrit",
+                    "NOM": "Goyal",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "IN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+                },
+                {
+                    "ID": 64803,
+                    "PSEUDO": " I0Nzera",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "IN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "Six Invitational",
+        "DATE DE LA DERNIERE MODIFICATION": "2020-02-06",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "NOM": "Asia Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "SAISON": null,
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+        "HEURE DE LA DERNIERE MODIFICATION": "08:58:40",
+        "ID DU VAINQUEUR": null
+    }
+}

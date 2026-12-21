@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1887248,
+        "NOM": "Grand_final__ELV_vs_The_5_",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "13:08:20",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "14:35:45",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "08:58:40",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 14742,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2808,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "13:08:20",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "13:55:08",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126988,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14743,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1987,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "14:02:38",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "14:35:46",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 126988,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 126988,
+            "NOM": "Elevate",
+            "LOCALISATION": "US",
+            "ACRONYME": "ELV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:56:01"
+        },
+        {
+            "ID": 139816,
+            "NOM": "The 5 ",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:56:02"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 126988
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139816
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22713,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 126988,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:35:46",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4311,
+        "NOM": "Six Invitational",
+        "DATE DE MODIFICATION": "2020-02-06",
+        "HEURE DE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "ID": 11318,
+        "NOM": "Asia Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "08:58:40"
+    }
+}

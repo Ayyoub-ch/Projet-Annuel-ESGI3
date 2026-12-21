@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1887244,
+        "NOM": "Grand_final__Demon_King_Academy_vs_MAN",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:09:46",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "10:49:12",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "11:03:28",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 14739,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3246,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "09:09:46",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "10:03:53",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139817,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14740,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2101,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "10:14:11",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "10:49:13",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139817,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139817,
+            "NOM": "Demon King Academy",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:57:26"
+        },
+        {
+            "ID": 134731,
+            "NOM": "Man eSports LFO",
+            "LOCALISATION": "AU",
+            "ACRONYME": "MAN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "08:57:26"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139817
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 134731
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22714,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "OCE",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 139817,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "10:49:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "11:03:28",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4311,
+        "NOM": "Six Invitational",
+        "DATE DE MODIFICATION": "2020-02-06",
+        "HEURE DE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "ID": 11319,
+        "NOM": "Oceania Closed Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "10:49:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "11:03:28"
+    }
+}

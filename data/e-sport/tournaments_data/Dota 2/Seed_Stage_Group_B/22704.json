@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-25",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-        "HEURE DE LA DERNIERE MODIFICATION": "14:23:14",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:01:30",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -41,7 +41,7 @@
         {
             "NOM": "Z10 vs ECP",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -52,7 +52,7 @@
             "DATE DE FIN": "2026-12-21",
             "HEURE DE FIN": "2026-12-21",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "04:29:02",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:23:47",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-5-2026-group-b",
             "TIER": "d",
@@ -66,18 +66,18 @@
         {
             "NOM": "Troll Division vs V",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-21",
-            "HEURE PRÉVUE": "15:00:00",
+            "HEURE PRÉVUE": "15:15:00",
             "DATE DE DEBUT": "2026-12-21",
             "HEURE DE DEBUT": "2026-12-21",
             "DATE DE FIN": "2026-12-21",
             "HEURE DE FIN": "2026-12-21",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:41:08",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:20:22",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-5-2026-group-b",
             "TIER": "d",
@@ -301,8 +301,8 @@
             "ID": 139814,
             "NOM": "Eclipse",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:22:59",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:15:13",
             "ACRONYME": "ECP"
         }
     ],
@@ -634,8 +634,8 @@
                 "NOM": "Eclipse",
                 "LOCALISATION": "",
                 "ACRONYME": "ECP",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-                "HEURE DE LA DERNIERE MODIFICATION": "14:22:59"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:15:13"
             },
             "JOUEURS": [
                 {
@@ -650,6 +650,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
                     "HEURE DE LA DERNIERE MODIFICATION": "14:23:30"
+                },
+                {
+                    "ID": 64513,
+                    "PSEUDO": "egoisto",
+                    "ROLE": null,
+                    "PRENOM": " ",
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:15:13"
                 },
                 {
                     "ID": 68351,
@@ -702,6 +715,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
                     "HEURE DE LA DERNIERE MODIFICATION": "14:22:59"
+                },
+                {
+                    "ID": 69598,
+                    "PSEUDO": "aragotto-",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:15:13"
                 }
             ]
         }
