@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872349,
+        "NOM": "Z10_vs_TS.A",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "17:03:55",
+        "DATE DE FIN": "2026-12-21",
+        "HEURE DE FIN": "19:06:34",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742703,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2334,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "17:03:56",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "17:58:43",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742704,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2586,
+            "DATE DE DEBUT DE PARTIE": "2026-12-21",
+            "HEURE DE DEBUT DE PARTIE": "18:09:28",
+            "DATE DE FIN DE PARTIE": "2026-12-21",
+            "HEURE DE FIN DE PARTIE": "19:06:34",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135854,
+            "NOM": "Zero Tenacity",
+            "LOCALISATION": "RS",
+            "ACRONYME": "Z10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:29:22"
+        },
+        {
+            "ID": 137540,
+            "NOM": "Spirit Academy",
+            "LOCALISATION": "RU",
+            "ACRONYME": "TS.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:26:14"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135854
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 137540
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22650,
+        "NOM": "Group Stage",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-25",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "19:08:12",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5425,
+        "NOM": "CIS Battle",
+        "DATE DE MODIFICATION": "2025-07-30",
+        "HEURE DE MODIFICATION": "08:04:34"
+    },
+    "SERIE": {
+        "ID": 11290,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30"
+    }
+}
