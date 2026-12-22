@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885175,
+        "NOM": "NS_Club_vs_Rostik999_Club",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "16:06:39",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "19:33:13",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 743144,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2970,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "16:06:39",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "17:25:01",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138725,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743145,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2048,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "17:32:53",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "18:24:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138720,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743146,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2693,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "18:39:41",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "19:33:13",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138725,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138725,
+            "NOM": "NS Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:09:12"
+        },
+        {
+            "ID": 138720,
+            "NOM": "Rostik999 Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:11:21"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138725
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138720
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22708,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-22",
+        "HEURE DE MODIFICATION": "19:34:28",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5490,
+        "NOM": "Winline Star Series",
+        "DATE DE MODIFICATION": "2026-01-21",
+        "HEURE DE MODIFICATION": "17:10:47"
+    },
+    "SERIE": {
+        "ID": 11315,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06"
+    }
+}

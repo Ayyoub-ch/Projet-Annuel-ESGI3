@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885049,
+        "NOM": "P-_vs_V",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "16:02:49",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "18:49:29",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "07:45:19",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 743084,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2701,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "16:02:49",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "17:00:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139662,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743085,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2315,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "17:12:30",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "17:59:26",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129222,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743086,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 31,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "18:48:58",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "18:49:30",
+            "DETAIL STAT": true,
+            "FORFAIT": true,
+            "ID DU VAINQUEUR": 129222,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129222,
+            "NOM": "potn9ki",
+            "LOCALISATION": "UA",
+            "ACRONYME": "P-",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:13:21"
+        },
+        {
+            "ID": 139662,
+            "NOM": "V",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:55:48"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 129222
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139662
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22704,
+        "NOM": "Seed Stage Group B",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-25",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-22",
+        "HEURE DE MODIFICATION": "18:51:12",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5576,
+        "NOM": "Esports Pro Circuit ",
+        "DATE DE MODIFICATION": "2026-10-26",
+        "HEURE DE MODIFICATION": "11:23:08"
+    },
+    "SERIE": {
+        "ID": 11314,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-14",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "07:45:19"
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1874463,
+        "NOM": "Lower_Bracket_Final__BBL_vs_EF",
+        "JEU VIDEO": "Valorant",
+        "VERSION ACTUELLE DU JEU": {
+            "name": "13.11",
+            "current": true
+        },
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "15:11:28",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "20:04:21",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "22:36:45",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 54314,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3231,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "15:11:30",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "16:05:21",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129662,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54315,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2649,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "16:22:20",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "17:06:30",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128577,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54316,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2676,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "17:20:00",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "18:04:37",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 128577,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54317,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1803,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "18:23:18",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "18:53:22",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129662,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 54318,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 3404,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "19:07:37",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "20:04:21",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129662,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 128577,
+            "NOM": "BBL Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "BBL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:37:36"
+        },
+        {
+            "ID": 129662,
+            "NOM": "Eternal Fire",
+            "LOCALISATION": "TR",
+            "ACRONYME": "EF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:50:04"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 128577
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 129662
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22656,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "TR",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "300,000 Turkish Lira",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "14:30:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "19:32:27",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5202,
+        "NOM": "TESFED Turkish Cup",
+        "DATE DE MODIFICATION": "2024-04-18",
+        "HEURE DE MODIFICATION": "07:33:38"
+    },
+    "SERIE": {
+        "ID": 11292,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "15:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-14",
+        "HEURE DE MODIFICATION": "22:36:45"
+    }
+}

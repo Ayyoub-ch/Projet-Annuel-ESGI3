@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1882378,
+        "NOM": "Upper_Bracket_Semifinal_1__Solo_vs_AUNK",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "18:21:08",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "20:31:35",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "20:58:34",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243046,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1899,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "18:21:08",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "18:52:48",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139798,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243047,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2241,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "19:03:52",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "19:41:14",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138880,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243048,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2072,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "19:57:03",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "20:31:35",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138880,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139798,
+            "NOM": "Team Solo",
+            "LOCALISATION": "RU",
+            "ACRONYME": "Solo",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:03:38"
+        },
+        {
+            "ID": 138880,
+            "NOM": "Team Aunkere",
+            "LOCALISATION": "RU",
+            "ACRONYME": "AUNK",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139798
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138880
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22692,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "4,000,000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "11:30:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-22",
+        "HEURE DE MODIFICATION": "11:32:41",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5472,
+        "NOM": "BetBoom Streamers Battle",
+        "DATE DE MODIFICATION": "2025-12-18",
+        "HEURE DE MODIFICATION": "09:49:17"
+    },
+    "SERIE": {
+        "ID": 11306,
+        "NOM": "Season 7 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "20:58:34"
+    }
+}
