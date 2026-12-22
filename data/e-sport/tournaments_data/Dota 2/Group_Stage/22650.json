@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "08:00:00",
         "DATE DE FIN": "2026-12-25",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:08:12",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+        "HEURE DE LA DERNIERE MODIFICATION": "10:08:28",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -741,7 +741,7 @@
         {
             "NOM": "Mnsp vs 4P",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -751,16 +751,16 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:40:40",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:33:34",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-cis-battle-5-2026-group-stage",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
+                "MAIN": false,
                 "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/cisdota2"
+                "LIEN BRUTE": "https://www.twitch.tv/bolt_ru"
             }
         },
         {
@@ -771,13 +771,13 @@
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-22",
-            "HEURE PRÉVUE": "14:00:00",
+            "HEURE PRÉVUE": "13:00:00",
             "DATE DE DEBUT": "2026-12-22",
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:41:12",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:28:29",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-cis-battle-5-2026-group-stage",
             "TIER": "c",
@@ -796,13 +796,13 @@
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-22",
-            "HEURE PRÉVUE": "17:00:00",
+            "HEURE PRÉVUE": "16:00:00",
             "DATE DE DEBUT": "2026-12-22",
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:42:09",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:28:33",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-cis-battle-5-2026-group-stage",
             "TIER": "c",
@@ -1201,8 +1201,8 @@
             "ID": 135855,
             "NOM": "4Pirates",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:30:24",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:22:58",
             "ACRONYME": "4P"
         },
         {
@@ -1233,8 +1233,8 @@
             "ID": 139664,
             "NOM": "Legends Gaming",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:09:38",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:33:22",
             "ACRONYME": null
         },
         {
@@ -1660,10 +1660,23 @@
                 "NOM": "4Pirates",
                 "LOCALISATION": "RU",
                 "ACRONYME": "4P",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-14",
-                "HEURE DE LA DERNIERE MODIFICATION": "09:30:24"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "09:22:58"
             },
             "JOUEURS": [
+                {
+                    "ID": 46579,
+                    "PSEUDO": "JANTER",
+                    "ROLE": "5",
+                    "PRENOM": "Dmitry",
+                    "NOM": "Nikulin",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-03-30",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "09:22:58"
+                },
                 {
                     "ID": 51657,
                     "PSEUDO": "Manem",
@@ -1970,8 +1983,8 @@
                     "DATE DE NAISSANCE": "2003-02-13",
                     "NATIONALITE": "KZ",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-                    "HEURE DE LA DERNIERE MODIFICATION": "09:26:14"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:30:51"
                 },
                 {
                     "ID": 44185,
@@ -2033,8 +2046,8 @@
                 "NOM": "Legends Gaming",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-                "HEURE DE LA DERNIERE MODIFICATION": "16:09:38"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "07:33:22"
             },
             "JOUEURS": [
                 {
@@ -2112,8 +2125,8 @@
                     "DATE DE NAISSANCE": "2004-05-28",
                     "NATIONALITE": "RU",
                     "EN ACTVITE": true,
-                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-                    "HEURE DE LA DERNIERE MODIFICATION": "09:24:50"
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:33:22"
                 },
                 {
                     "ID": 55723,
