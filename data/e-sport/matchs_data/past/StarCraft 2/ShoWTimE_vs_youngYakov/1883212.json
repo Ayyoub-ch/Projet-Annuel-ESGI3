@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1883212,
+        "NOM": "ShoWTimE_vs_youngYakov",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "12:57:53",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "13:25:38",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20177,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 209,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "12:57:53",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "13:01:22",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20178,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 420,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "13:03:32",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "13:10:32",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43040,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20179,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 815,
+            "DATE DE DEBUT DE PARTIE": "2026-12-22",
+            "HEURE DE DEBUT DE PARTIE": "13:12:03",
+            "DATE DE FIN DE PARTIE": "2026-12-22",
+            "HEURE DE FIN DE PARTIE": "13:25:39",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43040,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 43040,
+            "NOM": "ShoWTimE",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:35:53"
+        },
+        {
+            "ID": 44791,
+            "NOM": "youngYakov",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:35:53"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22697,
+        "NOM": "Group D",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-22",
+        "HEURE DE FIN": "17:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4840,
+        "NOM": "WardiTV",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:06:28"
+    },
+    "SERIE": {
+        "ID": 11308,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2027-02-01",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15"
+    }
+}

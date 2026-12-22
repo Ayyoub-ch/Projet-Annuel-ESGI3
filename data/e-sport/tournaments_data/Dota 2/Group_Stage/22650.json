@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-25",
         "HEURE DE FIN": "22:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-        "HEURE DE LA DERNIERE MODIFICATION": "10:08:28",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:32:42",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -766,7 +766,7 @@
         {
             "NOM": "YeS vs TS.A",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -777,7 +777,7 @@
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:28:29",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:56:13",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-cis-battle-5-2026-group-stage",
             "TIER": "c",
@@ -791,7 +791,7 @@
         {
             "NOM": "Z10 vs LVLUP",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -802,7 +802,7 @@
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:28:33",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:03:34",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-cis-battle-5-2026-group-stage",
             "TIER": "c",
@@ -1177,8 +1177,8 @@
             "ID": 1948,
             "NOM": "Level UP",
             "LOCALISATION": "RS",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:18:33",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:13:14",
             "ACRONYME": "LVLUP"
         },
         {
@@ -1209,8 +1209,8 @@
             "ID": 137540,
             "NOM": "Spirit Academy",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:26:14",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:23:15",
             "ACRONYME": "TS.A"
         },
         {
@@ -1338,8 +1338,8 @@
                 "NOM": "Level UP",
                 "LOCALISATION": "RS",
                 "ACRONYME": "LVLUP",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-                "HEURE DE LA DERNIERE MODIFICATION": "09:18:33"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:13:14"
             },
             "JOUEURS": [
                 {
@@ -1484,6 +1484,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
                     "HEURE DE LA DERNIERE MODIFICATION": "09:18:30"
+                },
+                {
+                    "ID": 69606,
+                    "PSEUDO": "Mascot",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:13:14"
                 }
             ]
         },
@@ -1763,8 +1776,8 @@
                 "NOM": "Spirit Academy",
                 "LOCALISATION": "RU",
                 "ACRONYME": "TS.A",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-                "HEURE DE LA DERNIERE MODIFICATION": "09:26:14"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:23:15"
             },
             "JOUEURS": [
                 {
@@ -1857,6 +1870,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
                     "HEURE DE LA DERNIERE MODIFICATION": "09:26:41"
+                },
+                {
+                    "ID": 69605,
+                    "PSEUDO": "(savior) МОГНУЛ ВСЕХ",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:23:15"
                 }
             ]
         },

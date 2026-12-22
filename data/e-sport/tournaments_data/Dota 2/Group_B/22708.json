@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "16:00:00",
         "DATE DE FIN": "2026-12-24",
         "HEURE DE FIN": "19:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-        "HEURE DE LA DERNIERE MODIFICATION": "19:59:28",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+        "HEURE DE LA DERNIERE MODIFICATION": "18:09:12",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -116,7 +116,7 @@
         {
             "NOM": "NS Club vs KC",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -126,8 +126,8 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:41:10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:06:01",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-winline-star-series-5-2026-group-b",
             "TIER": "d",
@@ -141,7 +141,7 @@
         {
             "NOM": "NS Club vs Rostik999 Club",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -151,8 +151,8 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:42:05",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:30:07",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-winline-star-series-5-2026-group-b",
             "TIER": "d",
@@ -170,22 +170,22 @@
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-22",
-            "HEURE PRÉVUE": "16:00:00",
-            "DATE DE DEBUT": "2026-12-22",
-            "HEURE DE DEBUT": "2026-12-22",
-            "DATE DE FIN": "2026-12-22",
-            "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:42:08",
+            "DATE PRÉVUE": "2026-12-23",
+            "HEURE PRÉVUE": "10:00:00",
+            "DATE DE DEBUT": "2026-12-23",
+            "HEURE DE DEBUT": "2026-12-23",
+            "DATE DE FIN": "2026-12-23",
+            "HEURE DE FIN": "2026-12-23",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:21:08",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-winline-star-series-5-2026-group-b",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/winlinestarseries"
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
             }
         },
         {
@@ -285,8 +285,8 @@
             "ID": 138725,
             "NOM": "NS Club",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:22:54",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:09:12",
             "ACRONYME": null
         },
         {
@@ -480,8 +480,8 @@
                 "NOM": "NS Club",
                 "LOCALISATION": "RU",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
-                "HEURE DE LA DERNIERE MODIFICATION": "09:22:54"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "18:09:12"
             },
             "JOUEURS": [
                 {
@@ -548,6 +548,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:53:38"
+                },
+                {
+                    "ID": 69604,
+                    "PSEUDO": "ihuntnoobs",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:02:48"
+                },
+                {
+                    "ID": 69607,
+                    "PSEUDO": "ГОРОХ",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "18:09:12"
                 }
             ]
         },
