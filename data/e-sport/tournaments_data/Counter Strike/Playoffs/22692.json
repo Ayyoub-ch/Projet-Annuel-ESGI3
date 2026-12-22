@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "12:00:00",
         "DATE DE FIN": "2026-12-27",
         "HEURE DE FIN": "23:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-        "HEURE DE LA DERNIERE MODIFICATION": "15:04:35",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+        "HEURE DE LA DERNIERE MODIFICATION": "01:21:47",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Upper Bracket Quarterfinal 1: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinal 1: CHO vs AUNK",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:41:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:28:41",
             "PRIZEPOOL": "4,000,000 Russian Ruble",
             "SLUG": "cs-go-betboom-streamers-battle-7-2026-playoffs",
             "TIER": "d",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Quarterfinal 2: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinal 2: OverDrive vs Shadowkek",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:41:42",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:28:51",
             "PRIZEPOOL": "4,000,000 Russian Ruble",
             "SLUG": "cs-go-betboom-streamers-battle-7-2026-playoffs",
             "TIER": "d",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Semifinal 1: TBD vs TBD",
+            "NOM": "Upper Bracket Semifinal 1: Solo vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-22",
             "DATE DE FIN": "2026-12-22",
             "HEURE DE FIN": "2026-12-22",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:42:13",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:29:04",
             "PRIZEPOOL": "4,000,000 Russian Ruble",
             "SLUG": "cs-go-betboom-streamers-battle-7-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Semifinal 2: TBD vs TBD",
+            "NOM": "Upper Bracket Semifinal 2: Team VladRagovsky vs TBD",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-23",
             "DATE DE FIN": "2026-12-23",
             "HEURE DE FIN": "2026-12-23",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-18",
-            "HEURE DE LA DERNIERE MODIFICATION": "21:12:44",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:29:18",
             "PRIZEPOOL": "4,000,000 Russian Ruble",
             "SLUG": "cs-go-betboom-streamers-battle-7-2026-playoffs",
             "TIER": "d",
@@ -266,6 +266,30 @@
     ],
     "EQUIPES": [
         {
+            "ID": 137745,
+            "NOM": "Team OverDrive",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:45",
+            "ACRONYME": "OverDrive"
+        },
+        {
+            "ID": 137747,
+            "NOM": "Team Shadowkek",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:46",
+            "ACRONYME": "Shadowkek"
+        },
+        {
+            "ID": 138880,
+            "NOM": "Team Aunkere",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:46",
+            "ACRONYME": "AUNK"
+        },
+        {
             "ID": 139798,
             "NOM": "Team Solo",
             "LOCALISATION": "RU",
@@ -280,9 +304,248 @@
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
             "HEURE DE LA DERNIERE MODIFICATION": "15:04:35",
             "ACRONYME": null
+        },
+        {
+            "ID": 139800,
+            "NOM": "Team chopper",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:47",
+            "ACRONYME": "CHO"
         }
     ],
     "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 137745,
+                "NOM": "Team OverDrive",
+                "LOCALISATION": "RU",
+                "ACRONYME": "OverDrive",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17930,
+                    "PSEUDO": "OverDrive",
+                    "ROLE": null,
+                    "PRENOM": "Alexey",
+                    "NOM": "Birukov",
+                    "AGE": 40,
+                    "DATE DE NAISSANCE": "1986-01-26",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:44"
+                },
+                {
+                    "ID": 19648,
+                    "PSEUDO": "Perfecto",
+                    "ROLE": null,
+                    "PRENOM": "Ilya",
+                    "NOM": "Zalutskiy",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-11-24",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 56714,
+                    "PSEUDO": "flouzer",
+                    "ROLE": null,
+                    "PRENOM": "Ilya",
+                    "NOM": "Selifonov",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-12-13",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:44"
+                },
+                {
+                    "ID": 69537,
+                    "PSEUDO": "Gr0mjkeee",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 69538,
+                    "PSEUDO": "CAWABAW",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 137747,
+                "NOM": "Team Shadowkek",
+                "LOCALISATION": "RU",
+                "ACRONYME": "Shadowkek",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 29712,
+                    "PSEUDO": "deko",
+                    "ROLE": null,
+                    "PRENOM": " Denis ",
+                    "NOM": "Zhukov",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-07-10",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 43389,
+                    "PSEUDO": "ct0m",
+                    "ROLE": null,
+                    "PRENOM": "Artem ",
+                    "NOM": "Maximov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 63073,
+                    "PSEUDO": "Shadowkek",
+                    "ROLE": null,
+                    "PRENOM": "Maksim",
+                    "NOM": "Pavlov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 64335,
+                    "PSEUDO": "Morphilina",
+                    "ROLE": null,
+                    "PRENOM": "Arina",
+                    "NOM": "Lopatinskaia",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:45"
+                },
+                {
+                    "ID": 69542,
+                    "PSEUDO": "by_Owl",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138880,
+                "NOM": "Team Aunkere",
+                "LOCALISATION": "RU",
+                "ACRONYME": "AUNK",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24658,
+                    "PSEUDO": "Aunkere",
+                    "ROLE": null,
+                    "PRENOM": "Eugene",
+                    "NOM": "Karyat",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-08-21",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                },
+                {
+                    "ID": 44710,
+                    "PSEUDO": "IRBITka",
+                    "ROLE": null,
+                    "PRENOM": "Mila",
+                    "NOM": "Irbitova",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "AZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                },
+                {
+                    "ID": 63067,
+                    "PSEUDO": "relaxcis",
+                    "ROLE": null,
+                    "PRENOM": "Denis ",
+                    "NOM": "Shulaev",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                },
+                {
+                    "ID": 64329,
+                    "PSEUDO": "sanyaxakep",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                },
+                {
+                    "ID": 69539,
+                    "PSEUDO": "Альфредо139",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                }
+            ]
+        },
         {
             "EQUIPE": {
                 "ID": 139798,
@@ -434,6 +697,83 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
                     "HEURE DE LA DERNIERE MODIFICATION": "15:04:35"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139800,
+                "NOM": "Team chopper",
+                "LOCALISATION": "RU",
+                "ACRONYME": "CHO",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17832,
+                    "PSEUDO": "chopper",
+                    "ROLE": null,
+                    "PRENOM": "Leonid",
+                    "NOM": "Vishnyakov",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-02-04",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": false,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+                },
+                {
+                    "ID": 23700,
+                    "PSEUDO": "degster",
+                    "ROLE": null,
+                    "PRENOM": "Abdul",
+                    "NOM": "Gasanov",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-07-21",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
+                },
+                {
+                    "ID": 69543,
+                    "PSEUDO": "uraniumrr",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
+                },
+                {
+                    "ID": 69544,
+                    "PSEUDO": "clean_killl",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
+                },
+                {
+                    "ID": 69545,
+                    "PSEUDO": "forz9r",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+                    "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
                 }
             ]
         }
