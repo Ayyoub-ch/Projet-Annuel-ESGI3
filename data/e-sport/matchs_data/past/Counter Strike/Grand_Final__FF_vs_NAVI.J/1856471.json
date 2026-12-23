@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1856471,
+        "NOM": "Grand_Final__FF_vs_NAVI.J",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "09:07:45",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "12:34:05",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "12:37:31",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 241972,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3985,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "09:07:46",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "10:14:11",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135474,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241973,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2862,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "10:35:49",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "11:23:32",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135474,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 241974,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2987,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "11:44:18",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "12:34:05",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135474,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135474,
+            "NOM": "Fire Flux Esports",
+            "LOCALISATION": "TR",
+            "ACRONYME": "FF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:16"
+        },
+        {
+            "ID": 126491,
+            "NOM": "NAVI Junior",
+            "LOCALISATION": "UA",
+            "ACRONYME": "NAVI.J",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "02:42:19"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 135474
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 126491
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22581,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": 135474,
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "12:37:31",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4854,
+        "NOM": "European Pro League",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:34:11"
+    },
+    "SERIE": {
+        "ID": 11260,
+        "NOM": "Season 11 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": 135474,
+        "DATE DE DEBUT": "2026-12-05",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "12:37:31"
+    }
+}

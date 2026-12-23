@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885240,
+        "NOM": "Lower_Bracket_Round_1_Match_1__TCF_vs_FOR",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "09:09:34",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "11:57:32",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:49:21",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243132,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2347,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "09:09:34",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "09:48:42",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 131552,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243133,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3444,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "10:06:46",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "11:04:11",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137953,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243134,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1265,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "11:36:27",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "11:57:32",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137953,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 131552,
+            "NOM": "The Chosen Few",
+            "LOCALISATION": "TR",
+            "ACRONYME": "TCF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:36:54"
+        },
+        {
+            "ID": 137953,
+            "NOM": "Fortress",
+            "LOCALISATION": "DK",
+            "ACRONYME": "FOR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:20"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 131552
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137953
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22709,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "10000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "15:33:47",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11280,
+        "NOM": "Season 60 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:49:21"
+    }
+}

@@ -7,64 +7,64 @@
         "HEURE DE DEBUT": "13:00:00",
         "DATE DE FIN": "2026-12-24",
         "HEURE DE FIN": "19:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-        "HEURE DE LA DERNIERE MODIFICATION": "07:37:17",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+        "HEURE DE LA DERNIERE MODIFICATION": "14:47:18",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Semifinal 1: TBD vs TBD",
+            "NOM": "Semifinal 2: Y27 vs ELI",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-23",
-            "HEURE PRÉVUE": "13:00:00",
+            "HEURE PRÉVUE": "14:15:00",
             "DATE DE DEBUT": "2026-12-23",
             "HEURE DE DEBUT": "2026-12-23",
             "DATE DE FIN": "2026-12-23",
             "HEURE DE FIN": "2026-12-23",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:14:42",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "16:32:34",
             "PRIZEPOOL": "4,000,000 Kazakhstani Tenge",
             "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/myskill_top"
+                "MAIN": false,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://www.twitch.tv/flubytv"
             }
         },
         {
-            "NOM": "Semifinal 1: TBD vs TBD",
+            "NOM": "Semifinal 1: LUN vs WW",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-23",
-            "HEURE PRÉVUE": "13:00:00",
+            "HEURE PRÉVUE": "14:45:00",
             "DATE DE DEBUT": "2026-12-23",
             "HEURE DE DEBUT": "2026-12-23",
             "DATE DE FIN": "2026-12-23",
             "HEURE DE FIN": "2026-12-23",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-            "HEURE DE LA DERNIERE MODIFICATION": "22:14:43",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:11:04",
             "PRIZEPOOL": "4,000,000 Kazakhstani Tenge",
             "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/myskill_top"
+                "MAIN": false,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/shadowgrind"
             }
         },
         {
-            "NOM": "3rd Place Decider: TBD vs TBD",
+            "NOM": "3rd Place Decider: ELI vs WW",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:13:43",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:06:15",
             "PRIZEPOOL": "4,000,000 Kazakhstani Tenge",
             "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
             "TIER": "d",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Grand Final: TBD vs TBD",
+            "NOM": "Grand Final: LUN vs Y27",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:13:47",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:19:22",
             "PRIZEPOOL": "4,000,000 Kazakhstani Tenge",
             "SLUG": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
             "TIER": "d",
@@ -114,8 +114,376 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 135497,
+            "NOM": "WW Team",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:34:41",
+            "ACRONYME": "WW"
+        },
+        {
+            "ID": 139245,
+            "NOM": "Young27",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:47:18",
+            "ACRONYME": "Y27"
+        },
+        {
+            "ID": 139594,
+            "NOM": "LUNTIKI",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:39:28",
+            "ACRONYME": "LUN"
+        },
+        {
+            "ID": 139812,
+            "NOM": "Elimai Esports",
+            "LOCALISATION": "KZ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:38:13",
+            "ACRONYME": "ELI"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 135497,
+                "NOM": "WW Team",
+                "LOCALISATION": "",
+                "ACRONYME": "WW",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:34:41"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 39790,
+                    "PSEUDO": "Ryujin",
+                    "ROLE": null,
+                    "PRENOM": "Boris",
+                    "NOM": "Kim",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-08-10",
+                    "NATIONALITE": "UZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:34:41"
+                },
+                {
+                    "ID": 44661,
+                    "PSEUDO": "kelieN",
+                    "ROLE": null,
+                    "PRENOM": "Vladimir",
+                    "NOM": "Boldyrev",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-02-25",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:34:41"
+                },
+                {
+                    "ID": 46774,
+                    "PSEUDO": "tried",
+                    "ROLE": null,
+                    "PRENOM": "Gleb",
+                    "NOM": "Kholmogorov ",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:34:40"
+                },
+                {
+                    "ID": 50011,
+                    "PSEUDO": "m3wsu",
+                    "ROLE": null,
+                    "PRENOM": "Timur",
+                    "NOM": "Korenev",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:34:41"
+                },
+                {
+                    "ID": 55701,
+                    "PSEUDO": "StRoGo",
+                    "ROLE": null,
+                    "PRENOM": "Ivan",
+                    "NOM": "Shurpatov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "TJ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:34:41"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139245,
+                "NOM": "Young27",
+                "LOCALISATION": "RU",
+                "ACRONYME": "Y27",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 37577,
+                    "PSEUDO": "riskyb0b",
+                    "ROLE": null,
+                    "PRENOM": "Maksim",
+                    "NOM": "Churikov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-09-10",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+                },
+                {
+                    "ID": 51153,
+                    "PSEUDO": "Aliot",
+                    "ROLE": null,
+                    "PRENOM": "Nikita ",
+                    "NOM": "Kovalev",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 51157,
+                    "PSEUDO": "relaxxie",
+                    "ROLE": null,
+                    "PRENOM": "Karim",
+                    "NOM": "Miftakhov",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+                },
+                {
+                    "ID": 61760,
+                    "PSEUDO": "seberya",
+                    "ROLE": null,
+                    "PRENOM": "Egor",
+                    "NOM": "Kornev",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:29"
+                },
+                {
+                    "ID": 67883,
+                    "PSEUDO": "desway",
+                    "ROLE": null,
+                    "PRENOM": "Ivan",
+                    "NOM": "Krochak",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 67884,
+                    "PSEUDO": "Larlo",
+                    "ROLE": null,
+                    "PRENOM": "Abdul-Khalim",
+                    "NOM": "Dukuzov",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 67885,
+                    "PSEUDO": "mero",
+                    "ROLE": null,
+                    "PRENOM": "Aleksandr",
+                    "NOM": "Isaev",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:29"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139594,
+                "NOM": "LUNTIKI",
+                "LOCALISATION": "",
+                "ACRONYME": "LUN",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 28433,
+                    "PSEUDO": "SynyX",
+                    "ROLE": null,
+                    "PRENOM": "Daniil ",
+                    "NOM": "Mazur",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-12",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 59652,
+                    "PSEUDO": "SquEzxc",
+                    "ROLE": null,
+                    "PRENOM": "Maxim",
+                    "NOM": "Grebenko",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 62185,
+                    "PSEUDO": "tw1sterzaza",
+                    "ROLE": null,
+                    "PRENOM": "Aliaksei",
+                    "NOM": "Mukhin",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 62187,
+                    "PSEUDO": "pleynnn",
+                    "ROLE": null,
+                    "PRENOM": "Artur",
+                    "NOM": "Syzdykov",
+                    "AGE": 16,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+                },
+                {
+                    "ID": 64142,
+                    "PSEUDO": "DAN9ARMATURA",
+                    "ROLE": null,
+                    "PRENOM": "Daniil",
+                    "NOM": "Glotov",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "12:39:27"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139812,
+                "NOM": "Elimai Esports",
+                "LOCALISATION": "KZ",
+                "ACRONYME": "ELI",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24074,
+                    "PSEUDO": "dolphy",
+                    "ROLE": null,
+                    "PRENOM": "Quintin ",
+                    "NOM": "Madsen",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+                },
+                {
+                    "ID": 63134,
+                    "PSEUDO": "areokk",
+                    "ROLE": null,
+                    "PRENOM": "Sanat",
+                    "NOM": "Kabazov",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+                },
+                {
+                    "ID": 63192,
+                    "PSEUDO": "ualigod",
+                    "ROLE": null,
+                    "PRENOM": "Ualizhan",
+                    "NOM": "Kunikin",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+                },
+                {
+                    "ID": 63663,
+                    "PSEUDO": "kiytsu",
+                    "ROLE": null,
+                    "PRENOM": "Kirill",
+                    "NOM": "Ilyasov",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+                },
+                {
+                    "ID": 63921,
+                    "PSEUDO": "xperience",
+                    "ROLE": null,
+                    "PRENOM": "Madiyar",
+                    "NOM": "Tokhtiev",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "LG UltraGear Cup",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",

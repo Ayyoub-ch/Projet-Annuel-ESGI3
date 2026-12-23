@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1892151,
+        "NOM": "Upper_Bracket_Quarterfinal_1__herO_vs_Lambo",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:10:00",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "13:38:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:10:50",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20312,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "13:10:00",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "13:18:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43057,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20313,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "13:20:00",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "13:30:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43057,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20314,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "13:31:00",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "13:38:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43057,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 43057,
+            "NOM": "herO",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:59:05"
+        },
+        {
+            "ID": 43051,
+            "NOM": "Lambo",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:59:05"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22717,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "c",
+        "CASH PRIZE": "5,000 Australian Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:10:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "16:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:10:50",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5598,
+        "NOM": "OSC 5000",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:51:55"
+    },
+    "SERIE": {
+        "ID": 11322,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:10:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "16:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:10:50"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885403,
+        "NOM": "Semifinal_2__Y27_vs_ELI",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "14:18:18",
+        "DATE DE FIN": "2026-12-23",
+        "HEURE DE FIN": "16:29:10",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "12:09:03",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243160,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1473,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "14:18:20",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "14:42:53",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139245,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243161,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2526,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "14:53:54",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "15:36:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139812,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243162,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2271,
+            "DATE DE DEBUT DE PARTIE": "2026-12-23",
+            "HEURE DE DEBUT DE PARTIE": "15:51:19",
+            "DATE DE FIN DE PARTIE": "2026-12-23",
+            "HEURE DE FIN DE PARTIE": "16:29:10",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139245,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139245,
+            "NOM": "Young27",
+            "LOCALISATION": "RU",
+            "ACRONYME": "Y27",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+        },
+        {
+            "ID": 139812,
+            "NOM": "Elimai Esports",
+            "LOCALISATION": "KZ",
+            "ACRONYME": "ELI",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:38:13"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139245
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139812
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22712,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "KZ",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "4,000,000 Kazakhstani Tenge",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "14:47:18",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5597,
+        "NOM": "LG UltraGear Cup",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "12:02:19"
+    },
+    "SERIE": {
+        "ID": 11317,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "12:09:03"
+    }
+}

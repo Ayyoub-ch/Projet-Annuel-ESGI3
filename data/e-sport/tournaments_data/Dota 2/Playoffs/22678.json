@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "10:00:00",
         "DATE DE FIN": "2026-12-28",
         "HEURE DE FIN": "20:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-        "HEURE DE LA DERNIERE MODIFICATION": "23:30:42",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+        "HEURE DE LA DERNIERE MODIFICATION": "17:27:07",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Upper Bracket Quarterfinals 1: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinals 1: RISE vs V",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:38:53",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:33",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-playoffs",
             "TIER": "c",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Quarterfinals 2: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinals 2: LEGION vs YeS",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:38:55",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:41",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-playoffs",
             "TIER": "c",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Quarterfinals 3: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinals 3: Froglings vs KALMY",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -76,8 +76,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:38:57",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:51",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-playoffs",
             "TIER": "c",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Quarterfinals 4: TBD vs TBD",
+            "NOM": "Upper Bracket Quarterfinals 4: Na`Vi vs CH",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -101,8 +101,8 @@
             "HEURE DE DEBUT": "2026-12-24",
             "DATE DE FIN": "2026-12-24",
             "HEURE DE FIN": "2026-12-24",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-15",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:38:58",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:28:00",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-epl-masters-4-2026-playoffs",
             "TIER": "c",
@@ -364,8 +364,690 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 1699,
+            "NOM": "Natus Vincere",
+            "LOCALISATION": "UA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:07",
+            "ACRONYME": "Na`Vi"
+        },
+        {
+            "ID": 1931,
+            "NOM": "Yellow Submarine",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:26:58",
+            "ACRONYME": "YeS"
+        },
+        {
+            "ID": 134208,
+            "NOM": "Kalmychata",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:00",
+            "ACRONYME": "KALMY"
+        },
+        {
+            "ID": 139339,
+            "NOM": "CyberHero",
+            "LOCALISATION": "RU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:07",
+            "ACRONYME": "CH"
+        },
+        {
+            "ID": 139340,
+            "NOM": "LEGION",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:26:55",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139517,
+            "NOM": "Froglings",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:26:59",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139662,
+            "NOM": "V",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:26:54",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139671,
+            "NOM": "RISE",
+            "LOCALISATION": "MY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:26:53",
+            "ACRONYME": "RISE"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 1699,
+                "NOM": "Natus Vincere",
+                "LOCALISATION": "UA",
+                "ACRONYME": "Na`Vi",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 42025,
+                    "PSEUDO": "gotthejuice",
+                    "ROLE": "1",
+                    "PRENOM": "Taras",
+                    "NOM": "Linnikov",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-05-07",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+                },
+                {
+                    "ID": 46471,
+                    "PSEUDO": "Riddys",
+                    "ROLE": "5",
+                    "PRENOM": "Stanislav",
+                    "NOM": "Mitroshkyn",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-11-07",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                },
+                {
+                    "ID": 46472,
+                    "PSEUDO": "pma",
+                    "ROLE": "3",
+                    "PRENOM": "Yurii",
+                    "NOM": "Prots",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-05-02",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:06"
+                },
+                {
+                    "ID": 46473,
+                    "PSEUDO": "daze",
+                    "ROLE": "4",
+                    "PRENOM": "Tamir",
+                    "NOM": "Tokpanov",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-12-20",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:06"
+                },
+                {
+                    "ID": 50548,
+                    "PSEUDO": "Niku",
+                    "ROLE": "2",
+                    "PRENOM": "Artem",
+                    "NOM": "Bachkur",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": "2009-02-06",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:06"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 1931,
+                "NOM": "Yellow Submarine",
+                "LOCALISATION": "RU",
+                "ACRONYME": "YeS",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 27292,
+                    "PSEUDO": "Vazya",
+                    "ROLE": "3",
+                    "PRENOM": "Ivan",
+                    "NOM": "German",
+                    "AGE": 30,
+                    "DATE DE NAISSANCE": "1996-09-18",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+                },
+                {
+                    "ID": 50669,
+                    "PSEUDO": "aik",
+                    "ROLE": "5",
+                    "PRENOM": "Alim",
+                    "NOM": "Bespaev",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-08-11",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+                },
+                {
+                    "ID": 51355,
+                    "PSEUDO": "Rain",
+                    "ROLE": "2",
+                    "PRENOM": "Aleksandr",
+                    "NOM": "Nekrasov",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-12-16",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:55"
+                },
+                {
+                    "ID": 53663,
+                    "PSEUDO": "Rincyq",
+                    "ROLE": "1",
+                    "PRENOM": "Denys",
+                    "NOM": "Bohushev",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-02-16",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:57"
+                },
+                {
+                    "ID": 58110,
+                    "PSEUDO": "mrls",
+                    "ROLE": "4",
+                    "PRENOM": "Artem",
+                    "NOM": "Selepko",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 134208,
+                "NOM": "Kalmychata",
+                "LOCALISATION": "RU",
+                "ACRONYME": "KALMY",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9341,
+                    "PSEUDO": "GH",
+                    "ROLE": "5",
+                    "PRENOM": "Maroun",
+                    "NOM": "Merhej",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-06-17",
+                    "NATIONALITE": "LB",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+                },
+                {
+                    "ID": 27632,
+                    "PSEUDO": "No!ob",
+                    "ROLE": "2",
+                    "PRENOM": "Tony",
+                    "NOM": "Assaf",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-09-06",
+                    "NATIONALITE": "LB",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+                },
+                {
+                    "ID": 33521,
+                    "PSEUDO": "OmaR",
+                    "ROLE": "4",
+                    "PRENOM": "Omar",
+                    "NOM": "Moughrabi",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-11-28",
+                    "NATIONALITE": "LB",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+                },
+                {
+                    "ID": 37182,
+                    "PSEUDO": "Shigetsu",
+                    "ROLE": "1",
+                    "PRENOM": "Maxim",
+                    "NOM": "Popadinec",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-09-12",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:59"
+                },
+                {
+                    "ID": 38313,
+                    "PSEUDO": "alberkaaa",
+                    "ROLE": "3",
+                    "PRENOM": "Albert ",
+                    "NOM": "Chernoivanov ",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-20",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:00"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139339,
+                "NOM": "CyberHero",
+                "LOCALISATION": "RU",
+                "ACRONYME": "CH",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 27481,
+                    "PSEUDO": "Ainkrad",
+                    "ROLE": "2",
+                    "PRENOM": "Aliaksei",
+                    "NOM": "Dziveyeuski",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-09-24",
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                },
+                {
+                    "ID": 38121,
+                    "PSEUDO": "bb3px",
+                    "ROLE": "3",
+                    "PRENOM": "Nikolai",
+                    "NOM": "Evdokimychev",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-09-25",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                },
+                {
+                    "ID": 41872,
+                    "PSEUDO": "WoE",
+                    "ROLE": "1",
+                    "PRENOM": "Nikolay",
+                    "NOM": "Ruban",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-10-07",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                },
+                {
+                    "ID": 53184,
+                    "PSEUDO": "Wein",
+                    "ROLE": "4",
+                    "PRENOM": "Maxim",
+                    "NOM": "Kravchenkov",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-09-16",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                },
+                {
+                    "ID": 58408,
+                    "PSEUDO": "Htrd",
+                    "ROLE": "5",
+                    "PRENOM": "Andrey",
+                    "NOM": "Fedorov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-03-07",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139340,
+                "NOM": "LEGION",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:26:55"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9993,
+                    "PSEUDO": "Zayac",
+                    "ROLE": "4",
+                    "PRENOM": "Bakyt",
+                    "NOM": "Emilzhanov",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-12-02",
+                    "NATIONALITE": "KG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 24495,
+                    "PSEUDO": "Malik",
+                    "ROLE": "3",
+                    "PRENOM": "Abdimalik",
+                    "NOM": "Sailau",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-02-17",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:55"
+                },
+                {
+                    "ID": 28042,
+                    "PSEUDO": "Copy",
+                    "ROLE": "2",
+                    "PRENOM": "Philipp",
+                    "NOM": "Bühler",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-01-08",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 37208,
+                    "PSEUDO": "Xakoda",
+                    "ROLE": "5",
+                    "PRENOM": "Egor",
+                    "NOM": "Lipartia",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-05-25",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:55"
+                },
+                {
+                    "ID": 38393,
+                    "PSEUDO": "DarkLord^",
+                    "ROLE": "1",
+                    "PRENOM": "Mikhail",
+                    "NOM": "Blinov",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-24",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139517,
+                "NOM": "Froglings",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:26:59"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 10703,
+                    "PSEUDO": "Immersion",
+                    "ROLE": "4",
+                    "PRENOM": "Alexander",
+                    "NOM": "Hmelevskoy",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-08-09",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:59"
+                },
+                {
+                    "ID": 10784,
+                    "PSEUDO": "xsvampire",
+                    "ROLE": "4",
+                    "PRENOM": "Danial",
+                    "NOM": "Alibaev",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-11-20",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+                },
+                {
+                    "ID": 18127,
+                    "PSEUDO": "V-Tune",
+                    "ROLE": "1",
+                    "PRENOM": "Alik",
+                    "NOM": "Vorobey",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-08-11",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:58"
+                },
+                {
+                    "ID": 33942,
+                    "PSEUDO": "squad1x",
+                    "ROLE": "2",
+                    "PRENOM": "Ilya",
+                    "NOM": "Kuvaldin",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-06-14",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:59"
+                },
+                {
+                    "ID": 50100,
+                    "PSEUDO": "Infernal",
+                    "ROLE": "3",
+                    "PRENOM": "Rodion",
+                    "NOM": "Kylakov",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-09-18",
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:59"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139662,
+                "NOM": "V",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 10006,
+                    "PSEUDO": "Palantimos",
+                    "ROLE": "3",
+                    "PRENOM": "Nikita",
+                    "NOM": "Grinkevich",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-06-05",
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 10416,
+                    "PSEUDO": "Ponlo",
+                    "ROLE": "4",
+                    "PRENOM": "Remus",
+                    "NOM": "Goh Zhi Xian",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-01-08",
+                    "NATIONALITE": "SG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 21700,
+                    "PSEUDO": "meLes",
+                    "ROLE": "5",
+                    "PRENOM": "Andrey",
+                    "NOM": "Romanov",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-04-20",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 21888,
+                    "PSEUDO": "Mo13ei",
+                    "ROLE": "2",
+                    "PRENOM": "Fabian",
+                    "NOM": "Knehr",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-04-29",
+                    "NATIONALITE": "DE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:54"
+                },
+                {
+                    "ID": 37816,
+                    "PSEUDO": "Nande",
+                    "ROLE": "1",
+                    "PRENOM": "Lasha",
+                    "NOM": "Narsia",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-09-17",
+                    "NATIONALITE": "GE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139671,
+                "NOM": "RISE",
+                "LOCALISATION": "MY",
+                "ACRONYME": "RISE",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9385,
+                    "PSEUDO": "MidOne",
+                    "ROLE": "2",
+                    "PRENOM": "Naizheng",
+                    "NOM": "Yeik",
+                    "AGE": 30,
+                    "DATE DE NAISSANCE": "1996-06-03",
+                    "NATIONALITE": "MY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                },
+                {
+                    "ID": 9831,
+                    "PSEUDO": "xNova",
+                    "ROLE": "5",
+                    "PRENOM": "Jianwei",
+                    "NOM": "Yap",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-10-01",
+                    "NATIONALITE": "MY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                },
+                {
+                    "ID": 20097,
+                    "PSEUDO": "yamich",
+                    "ROLE": "4",
+                    "PRENOM": "Daniyal",
+                    "NOM": "Lazebnyy",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-03-07",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                },
+                {
+                    "ID": 25974,
+                    "PSEUDO": "Ghost",
+                    "ROLE": "1",
+                    "PRENOM": "Daniel",
+                    "NOM": "Chan",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-01-14",
+                    "NATIONALITE": "MY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                },
+                {
+                    "ID": 46360,
+                    "PSEUDO": "CodeX",
+                    "ROLE": "3",
+                    "PRENOM": "Danilo",
+                    "NOM": "Popovic",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-03-22",
+                    "NATIONALITE": "RS",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+                    "HEURE DE LA DERNIERE MODIFICATION": "17:26:53"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "EPL Masters",
         "DATE DE LA DERNIERE MODIFICATION": "2026-07-16",
