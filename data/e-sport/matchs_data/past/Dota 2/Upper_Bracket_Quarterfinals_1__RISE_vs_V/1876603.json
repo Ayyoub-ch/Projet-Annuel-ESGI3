@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1876603,
+        "NOM": "Upper_Bracket_Quarterfinals_1__RISE_vs_V",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-24",
+        "HEURE DE DEBUT": "10:07:51",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "12:15:45",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "23:30:42",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742933,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2520,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "10:07:52",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "11:04:04",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139671,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742934,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2323,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "11:23:29",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "12:15:46",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139671,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139671,
+            "NOM": "RISE",
+            "LOCALISATION": "MY",
+            "ACRONYME": "RISE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:26:04"
+        },
+        {
+            "ID": 139662,
+            "NOM": "V",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:58:29"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139671
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139662
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22678,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-24",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-24",
+        "HEURE DE MODIFICATION": "12:58:29",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5544,
+        "NOM": "EPL Masters",
+        "DATE DE MODIFICATION": "2026-07-16",
+        "HEURE DE MODIFICATION": "14:21:14"
+    },
+    "SERIE": {
+        "ID": 11301,
+        "NOM": "Season 4 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "23:30:42"
+    }
+}

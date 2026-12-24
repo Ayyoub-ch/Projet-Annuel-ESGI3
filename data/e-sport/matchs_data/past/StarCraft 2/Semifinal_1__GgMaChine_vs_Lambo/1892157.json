@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1892157,
+        "NOM": "Semifinal_1__GgMaChine_vs_Lambo",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-24",
+        "HEURE DE DEBUT": "13:25:34",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "14:07:55",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:10:50",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20337,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 406,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "13:25:34",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "13:32:21",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 65878,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20338,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 430,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "13:32:33",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "13:39:43",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 65878,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20339,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 593,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "13:39:45",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "13:49:39",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43051,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20340,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 549,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "13:49:46",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "13:58:56",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43051,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20341,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 537,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "13:58:58",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "14:07:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43051,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 65878,
+            "NOM": "GgMaChine",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:59:05"
+        },
+        {
+            "ID": 43051,
+            "NOM": "Lambo",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:59:05"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22717,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "c",
+        "CASH PRIZE": "5,000 Australian Dollar",
+        "VAINQUEUR": 43057,
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:10:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "16:30:00",
+        "DATE DE MODIFICATION": "2026-12-24",
+        "HEURE DE MODIFICATION": "16:27:02",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5598,
+        "NOM": "OSC 5000",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:51:55"
+    },
+    "SERIE": {
+        "ID": 11322,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-23",
+        "HEURE DE DEBUT": "13:10:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "16:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:10:50"
+    }
+}
