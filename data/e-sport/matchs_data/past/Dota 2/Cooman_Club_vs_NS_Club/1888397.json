@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1888397,
+        "NOM": "Cooman_Club_vs_NS_Club",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-24",
+        "HEURE DE DEBUT": "16:11:16",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "20:13:57",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 743159,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2763,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "16:11:16",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "17:13:25",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139233,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743160,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3804,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "17:18:34",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "18:52:12",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138725,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743161,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2212,
+            "DATE DE DEBUT DE PARTIE": "2026-12-24",
+            "HEURE DE DEBUT DE PARTIE": "18:57:22",
+            "DATE DE FIN DE PARTIE": "2026-12-24",
+            "HEURE DE FIN DE PARTIE": "20:13:58",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138725,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139233,
+            "NOM": "Cooman Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:52:04"
+        },
+        {
+            "ID": 138725,
+            "NOM": "NS Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:20:46"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139233
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138725
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22708,
+        "NOM": "Group B",
+        "TYPE": "online",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-24",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-24",
+        "HEURE DE MODIFICATION": "20:18:21",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5490,
+        "NOM": "Winline Star Series",
+        "DATE DE MODIFICATION": "2026-01-21",
+        "HEURE DE MODIFICATION": "17:10:47"
+    },
+    "SERIE": {
+        "ID": 11315,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06"
+    }
+}
