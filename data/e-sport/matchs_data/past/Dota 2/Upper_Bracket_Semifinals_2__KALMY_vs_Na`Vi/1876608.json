@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1876608,
+        "NOM": "Upper_Bracket_Semifinals_2__KALMY_vs_Na`Vi",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "16:03:22",
+        "DATE DE FIN": "2026-12-25",
+        "HEURE DE FIN": "17:54:57",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "23:30:42",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742948,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2360,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "16:03:26",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "16:55:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1699,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742949,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1695,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "17:13:10",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "17:54:57",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1699,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 134208,
+            "NOM": "Kalmychata",
+            "LOCALISATION": "RU",
+            "ACRONYME": "KALMY",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:12:57"
+        },
+        {
+            "ID": 1699,
+            "NOM": "Natus Vincere",
+            "LOCALISATION": "UA",
+            "ACRONYME": "Na`Vi",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:27:07"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 134208
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 1699
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22678,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-24",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-24",
+        "HEURE DE MODIFICATION": "18:12:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5544,
+        "NOM": "EPL Masters",
+        "DATE DE MODIFICATION": "2026-07-16",
+        "HEURE DE MODIFICATION": "14:21:14"
+    },
+    "SERIE": {
+        "ID": 11301,
+        "NOM": "Season 4 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-16",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-15",
+        "HEURE DE MODIFICATION": "23:30:42"
+    }
+}

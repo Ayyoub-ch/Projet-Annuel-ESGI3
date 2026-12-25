@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1894328,
+        "NOM": "Lower_Bracket_Quarterfinals_1__Rostikfacekid_Club_vs_Stariy_Bog_Club",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "19:12:21",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 743168,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2972,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "19:12:21",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "20:21:17",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138727,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743169,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2754,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "20:32:57",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "21:18:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138721,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 743170,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "running",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "21:32:03",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138721,
+            "NOM": "Rostikfacekid Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:23:55"
+        },
+        {
+            "ID": 138727,
+            "NOM": "Stariy Bog Club",
+            "LOCALISATION": "RU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:20:45"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138721
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138727
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22720,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "19:00:00",
+        "DATE DE MODIFICATION": "2026-12-24",
+        "HEURE DE MODIFICATION": "22:32:59",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5490,
+        "NOM": "Winline Star Series",
+        "DATE DE MODIFICATION": "2026-01-21",
+        "HEURE DE MODIFICATION": "17:10:47"
+    },
+    "SERIE": {
+        "ID": 11315,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-20",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:16:06"
+    }
+}
