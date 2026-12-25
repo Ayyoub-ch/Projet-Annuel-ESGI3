@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2026-12-25",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
-        "HEURE DE LA DERNIERE MODIFICATION": "15:27:09",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:04:20",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -91,74 +91,24 @@
         {
             "NOM": "TS.A vs Legends Gaming",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-25",
-            "HEURE PRÉVUE": "12:00:00",
-            "DATE DE DEBUT": "2026-12-25",
-            "HEURE DE DEBUT": "2026-12-25",
-            "DATE DE FIN": "2026-12-25",
-            "HEURE DE FIN": "2026-12-25",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:54:26",
-            "PRIZEPOOL": "Prizepool du tournoi inconnu",
-            "SLUG": "dota-2-esports-pro-circuit-5-2026-group-a",
-            "TIER": "d",
-            "STATISTIQUES DETAILLEES": true,
-            "INFO DE STREAMING": {
-                "MAIN": false,
-                "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
-            }
-        },
-        {
-            "NOM": "LYNX vs Pandilo Brothers",
-            "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
-            "LIVE SUPPORTÉ": false,
-            "TYPE DE MATCH": "best_of",
-            "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-25",
-            "HEURE PRÉVUE": "15:00:00",
+            "HEURE PRÉVUE": "12:10:00",
             "DATE DE DEBUT": "2026-12-25",
             "HEURE DE DEBUT": "2026-12-25",
             "DATE DE FIN": "2026-12-25",
             "HEURE DE FIN": "2026-12-25",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:00:09",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:13:38",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-5-2026-group-a",
             "TIER": "d",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": false,
-                "LANGUE": "ru",
-                "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
-            }
-        },
-        {
-            "NOM": "Legends Gaming vs Pandilo Brothers",
-            "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
-            "LIVE SUPPORTÉ": false,
-            "TYPE DE MATCH": "best_of",
-            "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-25",
-            "HEURE PRÉVUE": "18:00:00",
-            "DATE DE DEBUT": "2026-12-25",
-            "HEURE DE DEBUT": "2026-12-25",
-            "DATE DE FIN": "2026-12-25",
-            "HEURE DE FIN": "2026-12-25",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-24",
-            "HEURE DE LA DERNIERE MODIFICATION": "23:54:52",
-            "PRIZEPOOL": "Prizepool du tournoi inconnu",
-            "SLUG": "dota-2-esports-pro-circuit-5-2026-group-a",
-            "TIER": "d",
-            "STATISTIQUES DETAILLEES": true,
-            "INFO DE STREAMING": {
-                "MAIN": false,
+                "MAIN": true,
                 "LANGUE": "ru",
                 "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
             }
@@ -262,6 +212,56 @@
                 "LANGUE": "ru",
                 "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
             }
+        },
+        {
+            "NOM": "LYNX vs Pandilo Brothers",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-25",
+            "HEURE PRÉVUE": "15:00:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:29:55",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "dota-2-esports-pro-circuit-5-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
+            }
+        },
+        {
+            "NOM": "Legends Gaming vs Pandilo Brothers",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-25",
+            "HEURE PRÉVUE": "18:00:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:29:57",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "dota-2-esports-pro-circuit-5-2026-group-a",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/epc_ru"
+            }
         }
     ],
     "EQUIPES": [
@@ -293,8 +293,8 @@
             "ID": 139664,
             "NOM": "Legends Gaming",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-            "HEURE DE LA DERNIERE MODIFICATION": "07:33:22",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:04:20",
             "ACRONYME": null
         },
         {
@@ -570,8 +570,8 @@
                 "NOM": "Legends Gaming",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
-                "HEURE DE LA DERNIERE MODIFICATION": "07:33:22"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:04:20"
             },
             "JOUEURS": [
                 {
@@ -638,6 +638,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
                     "HEURE DE LA DERNIERE MODIFICATION": "07:33:22"
+                },
+                {
+                    "ID": 54574,
+                    "PSEUDO": "PERDAN4IK",
+                    "ROLE": "5",
+                    "PRENOM": "Suslov",
+                    "NOM": "Anton",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": "2006-03-17",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:04:20"
                 },
                 {
                     "ID": 55723,

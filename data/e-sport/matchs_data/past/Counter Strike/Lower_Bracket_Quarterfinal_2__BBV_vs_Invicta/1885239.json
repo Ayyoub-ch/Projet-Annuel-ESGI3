@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885239,
+        "NOM": "Lower_Bracket_Quarterfinal_2__BBV_vs_Invicta",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "11:43:10",
+        "DATE DE FIN": "2026-12-25",
+        "HEURE DE FIN": "13:49:55",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:49:21",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243129,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2231,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "11:43:10",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "12:20:22",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137951,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243130,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 4188,
+            "DATE DE DEBUT DE PARTIE": "2026-12-25",
+            "HEURE DE DEBUT DE PARTIE": "12:40:07",
+            "DATE DE FIN DE PARTIE": "2026-12-25",
+            "HEURE DE FIN DE PARTIE": "13:49:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137951,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139500,
+            "NOM": "Bad Beavers",
+            "LOCALISATION": "TR",
+            "ACRONYME": "BBV",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:19"
+        },
+        {
+            "ID": 137951,
+            "NOM": "Invicta",
+            "LOCALISATION": "DK",
+            "ACRONYME": "Invicta",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:22"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139500
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137951
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22709,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "10000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "15:33:47",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11280,
+        "NOM": "Season 60 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-12-20",
+        "HEURE DE MODIFICATION": "09:49:21"
+    }
+}
