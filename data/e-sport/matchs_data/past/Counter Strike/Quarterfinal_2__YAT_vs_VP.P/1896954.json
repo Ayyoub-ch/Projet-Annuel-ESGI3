@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1896954,
+        "NOM": "Quarterfinal_2__YAT_vs_VP.P",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "11:25:33",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "12:32:59",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "07:51:37",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243189,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1459,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "11:25:34",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "11:49:54",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127899,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243190,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1677,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "12:05:02",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "12:32:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 127899,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139824,
+            "NOM": "YATOROGOD",
+            "LOCALISATION": "",
+            "ACRONYME": "YAT",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:13:49"
+        },
+        {
+            "ID": 127899,
+            "NOM": "VP.Prodigy",
+            "LOCALISATION": "RU",
+            "ACRONYME": "VP.P",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:13:47"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139824
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 127899
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22723,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "300000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "11:13:49",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5600,
+        "NOM": "GLuck Community RAVE",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "07:40:17"
+    },
+    "SERIE": {
+        "ID": 11324,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "07:51:37"
+    }
+}

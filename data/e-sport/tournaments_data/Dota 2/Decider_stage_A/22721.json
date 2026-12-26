@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-29",
         "HEURE DE FIN": "17:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-        "HEURE DE LA DERNIERE MODIFICATION": "06:52:28",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:35:28",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -16,18 +16,18 @@
         {
             "NOM": "TS.A vs ECP",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-26",
-            "HEURE PRÉVUE": "09:00:00",
+            "HEURE PRÉVUE": "09:20:00",
             "DATE DE DEBUT": "2026-12-26",
             "HEURE DE DEBUT": "2026-12-26",
             "DATE DE FIN": "2026-12-26",
             "HEURE DE FIN": "2026-12-26",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "06:53:18",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:13:35",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-5-2026-decider-stage-a",
             "TIER": "d",
@@ -41,18 +41,18 @@
         {
             "NOM": "ECP vs TS",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
             "DATE PRÉVUE": "2026-12-26",
-            "HEURE PRÉVUE": "12:00:00",
+            "HEURE PRÉVUE": "12:30:00",
             "DATE DE DEBUT": "2026-12-26",
             "HEURE DE DEBUT": "2026-12-26",
             "DATE DE FIN": "2026-12-26",
             "HEURE DE FIN": "2026-12-26",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "06:53:04",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:39:31",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "dota-2-esports-pro-circuit-5-2026-decider-stage-a",
             "TIER": "d",
@@ -177,16 +177,16 @@
             "ID": 137540,
             "NOM": "Spirit Academy",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:12:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:28:51",
             "ACRONYME": "TS.A"
         },
         {
             "ID": 139124,
             "NOM": "Team Synapse",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "20:12:16",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:35:27",
             "ACRONYME": "TS"
         },
         {
@@ -282,8 +282,8 @@
                 "NOM": "Spirit Academy",
                 "LOCALISATION": "RU",
                 "ACRONYME": "TS.A",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:12:16"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                "HEURE DE LA DERNIERE MODIFICATION": "11:28:51"
             },
             "JOUEURS": [
                 {
@@ -339,6 +339,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "20:12:15"
                 },
                 {
+                    "ID": 66284,
+                    "PSEUDO": "sailyn",
+                    "ROLE": "5",
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "BY",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "11:28:51"
+                },
+                {
                     "ID": 69372,
                     "PSEUDO": "saillyn",
                     "ROLE": "5",
@@ -359,10 +372,49 @@
                 "NOM": "Team Synapse",
                 "LOCALISATION": "",
                 "ACRONYME": "TS",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "20:12:16"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:35:27"
             },
             "JOUEURS": [
+                {
+                    "ID": 28041,
+                    "PSEUDO": "Filminy",
+                    "ROLE": "4",
+                    "PRENOM": "Filip",
+                    "NOM": "Komín",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:35:27"
+                },
+                {
+                    "ID": 31712,
+                    "PSEUDO": "Atoufix",
+                    "ROLE": "5",
+                    "PRENOM": "Mathis ",
+                    "NOM": "Monino",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "FR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:35:27"
+                },
+                {
+                    "ID": 40456,
+                    "PSEUDO": "KaChal",
+                    "ROLE": "3",
+                    "PRENOM": "Ali",
+                    "NOM": "Akbar Jalilvand ",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-04-17",
+                    "NATIONALITE": "IR",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:35:27"
+                },
                 {
                     "ID": 41089,
                     "PSEUDO": " emptiness死",

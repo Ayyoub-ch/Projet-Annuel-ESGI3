@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1887924,
+        "NOM": "Lower_Bracket_Round_1_match_1__Titan_Esports_Club_vs_4AM",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "12:08:48",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "14:06:39",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 14763,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 4125,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "12:08:48",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "13:17:34",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137675,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14764,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2086,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "13:31:53",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "14:06:40",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137675,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137675,
+            "NOM": "Titan Esports Club",
+            "LOCALISATION": "",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:12:52"
+        },
+        {
+            "ID": 137678,
+            "NOM": "Four Angry Men",
+            "LOCALISATION": "CN",
+            "ACRONYME": "4AM",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:12:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137675
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 137678
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22716,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4311,
+        "NOM": "Six Invitational",
+        "DATE DE MODIFICATION": "2020-02-06",
+        "HEURE DE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "ID": 11321,
+        "NOM": "China Last Chance Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02"
+    }
+}

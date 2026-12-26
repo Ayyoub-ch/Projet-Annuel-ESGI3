@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872468,
+        "NOM": "Lower_bracket_semifinal__TEN_vs_BRU",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "11:23:15",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "14:18:14",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19944,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1345,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "11:23:15",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "11:45:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133855,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19945,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1414,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "11:57:25",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "12:21:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19946,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1660,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "12:43:20",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "13:11:01",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19947,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1322,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "13:20:06",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "13:42:09",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19948,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1607,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "13:51:27",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "14:18:14",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138017,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138017,
+            "NOM": "Tenacity",
+            "LOCALISATION": "TH",
+            "ACRONYME": "TEN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:41:55"
+        },
+        {
+            "ID": 133855,
+            "NOM": "Buriram United Esports",
+            "LOCALISATION": "TH",
+            "ACRONYME": "BRU",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-13",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:41:58"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 138017
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 133855
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22652,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "VN",
+        "REGION": "ASIA",
+        "TIER": "b",
+        "CASH PRIZE": "500000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-17",
+        "HEURE DE DEBUT": "06:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "13:30:44",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5168,
+        "NOM": "Arena of Valor International Championship",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:04:27"
+    },
+    "SERIE": {
+        "ID": 11242,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-03",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "21:50:00"
+    }
+}

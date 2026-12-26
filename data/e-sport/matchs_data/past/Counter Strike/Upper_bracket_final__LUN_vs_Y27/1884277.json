@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1884277,
+        "NOM": "Upper_bracket_final__LUN_vs_Y27",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "12:07:33",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "14:04:54",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "18:37:51",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243081,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2904,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "12:07:36",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "12:56:00",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139245,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243082,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2668,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "13:20:26",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "14:04:55",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139245,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139594,
+            "NOM": "LUNTIKI",
+            "LOCALISATION": "",
+            "ACRONYME": "LUN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:39:28"
+        },
+        {
+            "ID": 139245,
+            "NOM": "Young27",
+            "LOCALISATION": "RU",
+            "ACRONYME": "Y27",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139594
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139245
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22701,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "KZ",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "2000000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "18:37:51",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5569,
+        "NOM": "CyberClash",
+        "DATE DE MODIFICATION": "2026-10-13",
+        "HEURE DE MODIFICATION": "18:17:56"
+    },
+    "SERIE": {
+        "ID": 11310,
+        "NOM": "Season 3 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "18:37:51"
+    }
+}
