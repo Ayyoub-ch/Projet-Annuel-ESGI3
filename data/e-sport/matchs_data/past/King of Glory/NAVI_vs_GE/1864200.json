@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1864200,
+        "NOM": "NAVI_vs_GE",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:41:34",
+        "DATE DE FIN": "2026-12-26",
+        "HEURE DE FIN": "07:03:04",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19871,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 982,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "05:41:34",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "05:57:57",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138583,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19872,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1354,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "06:12:28",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "06:35:02",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138583,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19873,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1031,
+            "DATE DE DEBUT DE PARTIE": "2026-12-26",
+            "HEURE DE DEBUT DE PARTIE": "06:45:53",
+            "DATE DE FIN DE PARTIE": "2026-12-26",
+            "HEURE DE FIN DE PARTIE": "07:03:05",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138583,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139299,
+            "NOM": "Natus Vincere",
+            "LOCALISATION": "",
+            "ACRONYME": "NAVI",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:26:31"
+        },
+        {
+            "ID": 138583,
+            "NOM": "Geekay Esports",
+            "LOCALISATION": "MY",
+            "ACRONYME": "GE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:26:30"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139299
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 138583
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22608,
+        "NOM": "Group C",
+        "TYPE": "offline",
+        "PAYS": "PL",
+        "REGION": "EEU",
+        "TIER": "a",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:26:31",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11272,
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "16:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13"
+    }
+}
