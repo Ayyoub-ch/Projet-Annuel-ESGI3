@@ -8,7 +8,7 @@
         "DATE DE FIN": "2026-12-29",
         "HEURE DE FIN": "20:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-        "HEURE DE LA DERNIERE MODIFICATION": "17:11:04",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:18:32",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -91,7 +91,7 @@
         {
             "NOM": "Upper bracket quarterfinal 4: MODUS vs GGS",
             "TYPE": "Type de match inconnu",
-            "STATUT": "running",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2026-12-26",
             "HEURE DE FIN": "2026-12-26",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "18:43:30",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:13:34",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "dota-2-cis-battle-5-2026-playoffs",
             "TIER": "c",
@@ -139,7 +139,7 @@
             }
         },
         {
-            "NOM": "Lower bracket round 1 match 2: TS.A vs TBD",
+            "NOM": "Lower bracket round 1 match 2: TS.A vs GGS",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -152,7 +152,7 @@
             "DATE DE FIN": "2026-12-27",
             "HEURE DE FIN": "2026-12-27",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:46:46",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:35:41",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "dota-2-cis-battle-5-2026-playoffs",
             "TIER": "c",
@@ -189,7 +189,7 @@
             }
         },
         {
-            "NOM": "Upper bracket semifinal 2: Z10 vs TBD",
+            "NOM": "Upper bracket semifinal 2: Z10 vs MODUS",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -202,7 +202,7 @@
             "DATE DE FIN": "2026-12-27",
             "HEURE DE FIN": "2026-12-27",
             "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-            "HEURE DE LA DERNIERE MODIFICATION": "17:46:46",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:35:41",
             "PRIZEPOOL": "20000 United States Dollar",
             "SLUG": "dota-2-cis-battle-5-2026-playoffs",
             "TIER": "c",
@@ -409,8 +409,8 @@
             "ID": 138442,
             "NOM": "MODUS",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:58:44",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:31",
             "ACRONYME": "MODUS"
         },
         {
@@ -425,8 +425,8 @@
             "ID": 139808,
             "NOM": "ggsel",
             "LOCALISATION": "RU",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-            "HEURE DE LA DERNIERE MODIFICATION": "19:58:44",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:32",
             "ACRONYME": "GGS"
         }
     ],
@@ -861,8 +861,8 @@
                 "NOM": "MODUS",
                 "LOCALISATION": "RU",
                 "ACRONYME": "MODUS",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "19:58:44"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:18:31"
             },
             "JOUEURS": [
                 {
@@ -916,6 +916,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
                     "HEURE DE LA DERNIERE MODIFICATION": "19:58:43"
+                },
+                {
+                    "ID": 58409,
+                    "PSEUDO": "ssnovv1",
+                    "ROLE": "1",
+                    "PRENOM": "Ilya",
+                    "NOM": "Kondrashov",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-02-22",
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:31"
                 },
                 {
                     "ID": 60562,
@@ -1041,8 +1054,8 @@
                 "NOM": "ggsel",
                 "LOCALISATION": "RU",
                 "ACRONYME": "GGS",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
-                "HEURE DE LA DERNIERE MODIFICATION": "19:58:44"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                "HEURE DE LA DERNIERE MODIFICATION": "19:18:32"
             },
             "JOUEURS": [
                 {
@@ -1085,6 +1098,19 @@
                     "HEURE DE LA DERNIERE MODIFICATION": "19:58:44"
                 },
                 {
+                    "ID": 64280,
+                    "PSEUDO": "да это мой мейн",
+                    "ROLE": "4",
+                    "PRENOM": "Mikhail",
+                    "NOM": "Pavlov",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:32"
+                },
+                {
                     "ID": 69563,
                     "PSEUDO": "shprot",
                     "ROLE": null,
@@ -1109,6 +1135,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
                     "HEURE DE LA DERNIERE MODIFICATION": "19:58:44"
+                },
+                {
+                    "ID": 69572,
+                    "PSEUDO": "papa Fezor~",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": null,
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+                    "HEURE DE LA DERNIERE MODIFICATION": "19:18:32"
                 }
             ]
         }
