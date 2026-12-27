@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872372,
+        "NOM": "Lower_bracket_round_1_match_2__TS.A_vs_GGS",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "17:21:33",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "19:36:54",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742760,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2811,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "17:21:57",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "18:26:20",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139808,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742761,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2553,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "18:41:43",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "19:36:55",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139808,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137540,
+            "NOM": "Spirit Academy",
+            "LOCALISATION": "RU",
+            "ACRONYME": "TS.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:14:38"
+        },
+        {
+            "ID": 139808,
+            "NOM": "ggsel",
+            "LOCALISATION": "RU",
+            "ACRONYME": "GGS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:18:32"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 137540
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139808
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22651,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "16:05:19",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5425,
+        "NOM": "CIS Battle",
+        "DATE DE MODIFICATION": "2025-07-30",
+        "HEURE DE MODIFICATION": "08:04:34"
+    },
+    "SERIE": {
+        "ID": 11290,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30"
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1897437,
+        "NOM": "Elimination_Match__Replicant_vs_JEROS",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "17:46:18",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "18:23:59",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20408,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 467,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "17:46:18",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "17:54:06",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 69651,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20409,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 523,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "17:54:57",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "18:03:40",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 69653,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20410,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1145,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "18:04:54",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "18:23:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 69651,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 69651,
+            "NOM": "Replicant",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:42:06"
+        },
+        {
+            "ID": 69653,
+            "NOM": "JEROS",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:42:06"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22727,
+        "NOM": "Group D",
+        "TYPE": "offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 65878,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "15:45:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "21:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "17:38:05",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5601,
+        "NOM": "3D!+Pomi Series",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:28:49"
+    },
+    "SERIE": {
+        "ID": 11325,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59"
+    }
+}

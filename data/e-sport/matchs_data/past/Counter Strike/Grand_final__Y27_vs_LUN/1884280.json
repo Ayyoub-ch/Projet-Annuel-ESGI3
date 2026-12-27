@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1884280,
+        "NOM": "Grand_final__Y27_vs_LUN",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "16:48:46",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "19:39:53",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "18:37:51",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243090,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3272,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "16:48:48",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "17:43:20",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139245,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243091,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2441,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "17:52:57",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "18:33:38",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139594,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243092,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2950,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "18:50:43",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "19:39:54",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139594,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139245,
+            "NOM": "Young27",
+            "LOCALISATION": "RU",
+            "ACRONYME": "Y27",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:47:18"
+        },
+        {
+            "ID": 139594,
+            "NOM": "LUNTIKI",
+            "LOCALISATION": "",
+            "ACRONYME": "LUN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:51:19"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139245
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139594
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22701,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "KZ",
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "2000000 Russian Ruble",
+        "VAINQUEUR": 139594,
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "19:39:54",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5569,
+        "NOM": "CyberClash",
+        "DATE DE MODIFICATION": "2026-10-13",
+        "HEURE DE MODIFICATION": "18:17:56"
+    },
+    "SERIE": {
+        "ID": 11310,
+        "NOM": "Season 3 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "18:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "18:37:51"
+    }
+}
