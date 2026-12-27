@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1897430,
+        "NOM": "Maxmor_vs_youngYakov",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "13:35:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "13:56:01",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20387,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 513,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "13:35:00",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "13:43:33",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20388,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 522,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "13:47:19",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "13:56:01",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 69650,
+            "NOM": "Maxmor",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:39:54"
+        },
+        {
+            "ID": 44791,
+            "NOM": "youngYakov",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "12:39:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22726,
+        "NOM": "Group C",
+        "TYPE": "offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "15:28:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "15:35:43",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5601,
+        "NOM": "3D!+Pomi Series",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:28:49"
+    },
+    "SERIE": {
+        "ID": 11325,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59"
+    }
+}

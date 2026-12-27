@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1887922,
+        "NOM": "Upper_Bracket_Semifinal_2__KZ_vs_LGD",
+        "JEU VIDEO": "Rainbow 6 Siege",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "11:03:15",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "14:05:42",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 14757,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2929,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "11:03:15",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "11:52:05",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137677,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14758,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3936,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "12:05:54",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "13:11:30",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139090,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 14759,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2593,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "13:22:29",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "14:05:43",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137677,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137677,
+            "NOM": "KINGZERO eSports",
+            "LOCALISATION": "CN",
+            "ACRONYME": "KZ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:12:53"
+        },
+        {
+            "ID": 139090,
+            "NOM": "LGD Gaming",
+            "LOCALISATION": "CN",
+            "ACRONYME": "LGD",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-21",
+            "HEURE DE LA DERNIERE MODIFICATION": "14:12:55"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137677
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139090
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22716,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4311,
+        "NOM": "Six Invitational",
+        "DATE DE MODIFICATION": "2020-02-06",
+        "HEURE DE MODIFICATION": "19:01:25"
+    },
+    "SERIE": {
+        "ID": 11321,
+        "NOM": "China Last Chance Qualifier 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-25",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-21",
+        "HEURE DE MODIFICATION": "14:13:02"
+    }
+}

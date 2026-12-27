@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1882384,
+        "NOM": "Lower_Bracket_Final__Shadowkek_vs_CHO",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-27",
+        "HEURE DE DEBUT": "09:26:39",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "12:45:55",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "20:58:34",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243064,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 4383,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "09:26:39",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "10:39:42",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137747,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243065,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3306,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "10:53:25",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "11:48:31",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139800,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243066,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2405,
+            "DATE DE DEBUT DE PARTIE": "2026-12-27",
+            "HEURE DE DEBUT DE PARTIE": "12:05:50",
+            "DATE DE FIN DE PARTIE": "2026-12-27",
+            "HEURE DE FIN DE PARTIE": "12:45:56",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 137747,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 137747,
+            "NOM": "Team Shadowkek",
+            "LOCALISATION": "RU",
+            "ACRONYME": "Shadowkek",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:46"
+        },
+        {
+            "ID": 139800,
+            "NOM": "Team chopper",
+            "LOCALISATION": "RU",
+            "ACRONYME": "CHO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-22",
+            "HEURE DE LA DERNIERE MODIFICATION": "01:21:47"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 137747
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139800
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22692,
+        "NOM": "Playoffs",
+        "TYPE": "online/offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "4,000,000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-22",
+        "HEURE DE DEBUT": "11:30:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-22",
+        "HEURE DE MODIFICATION": "11:32:41",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5472,
+        "NOM": "BetBoom Streamers Battle",
+        "DATE DE MODIFICATION": "2025-12-18",
+        "HEURE DE MODIFICATION": "09:49:17"
+    },
+    "SERIE": {
+        "ID": 11306,
+        "NOM": "Season 7 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-18",
+        "HEURE DE DEBUT": "11:00:00",
+        "DATE DE FIN": "2026-12-27",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-18",
+        "HEURE DE MODIFICATION": "20:58:34"
+    }
+}

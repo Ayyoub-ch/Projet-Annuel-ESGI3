@@ -7,14 +7,14 @@
         "HEURE DE DEBUT": "03:00:00",
         "DATE DE FIN": "2026-12-30",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
-        "HEURE DE LA DERNIERE MODIFICATION": "08:04:11",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+        "HEURE DE LA DERNIERE MODIFICATION": "10:06:08",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Upper Bracket Semifinal 1: TBD vs TBD",
+            "NOM": "Upper Bracket Semifinal 2: 5S vs MSTAR",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -26,8 +26,8 @@
             "HEURE DE DEBUT": "2026-12-28",
             "DATE DE FIN": "2026-12-28",
             "HEURE DE FIN": "2026-12-28",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:47:31",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:53",
             "PRIZEPOOL": "15000 United States Dollar",
             "SLUG": "cs-go-void-masters-2026-playoffs",
             "TIER": "d",
@@ -39,7 +39,7 @@
             }
         },
         {
-            "NOM": "Upper Bracket Semifinal 2: TBD vs TBD",
+            "NOM": "Upper Bracket Semifinal 1: LVG vs WXM",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -51,8 +51,8 @@
             "HEURE DE DEBUT": "2026-12-28",
             "DATE DE FIN": "2026-12-28",
             "HEURE DE FIN": "2026-12-28",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-10",
-            "HEURE DE LA DERNIERE MODIFICATION": "14:47:31",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:55",
             "PRIZEPOOL": "15000 United States Dollar",
             "SLUG": "cs-go-void-masters-2026-playoffs",
             "TIER": "d",
@@ -164,8 +164,350 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 126439,
+            "NOM": "Lynn Vision",
+            "LOCALISATION": "CN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:06:06",
+            "ACRONYME": "LVG"
+        },
+        {
+            "ID": 137763,
+            "NOM": "Morningstar",
+            "LOCALISATION": "CN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:06:08",
+            "ACRONYME": "MSTAR"
+        },
+        {
+            "ID": 138284,
+            "NOM": "5star",
+            "LOCALISATION": "MN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:06:07",
+            "ACRONYME": "5S"
+        },
+        {
+            "ID": 139430,
+            "NOM": "Wept Xyloid Melancholy",
+            "LOCALISATION": "CN",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:06:07",
+            "ACRONYME": "WXM"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 126439,
+                "NOM": "Lynn Vision",
+                "LOCALISATION": "CN",
+                "ACRONYME": "LVG",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24434,
+                    "PSEUDO": "z4kr",
+                    "ROLE": null,
+                    "PRENOM": "Sike",
+                    "NOM": "Zhang",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-11-14",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                },
+                {
+                    "ID": 24435,
+                    "PSEUDO": "Westmelon",
+                    "ROLE": null,
+                    "PRENOM": "Niu",
+                    "NOM": "Zhe",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-02-04",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:05"
+                },
+                {
+                    "ID": 26541,
+                    "PSEUDO": "Starry",
+                    "ROLE": null,
+                    "PRENOM": "Lizhi ",
+                    "NOM": "Ye",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": "2005-01-03",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:05"
+                },
+                {
+                    "ID": 47577,
+                    "PSEUDO": "EmiliaQAQ",
+                    "ROLE": null,
+                    "PRENOM": "Junjie",
+                    "NOM": "Tang",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-08-23",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:05"
+                },
+                {
+                    "ID": 48423,
+                    "PSEUDO": "C4LLM3SU3",
+                    "ROLE": null,
+                    "PRENOM": "Qihao ",
+                    "NOM": "Su",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-03-09",
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:00"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 137763,
+                "NOM": "Morningstar",
+                "LOCALISATION": "CN",
+                "ACRONYME": "MSTAR",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17795,
+                    "PSEUDO": "buster",
+                    "ROLE": null,
+                    "PRENOM": "Timur",
+                    "NOM": "Tulepov",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-12-17",
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+                },
+                {
+                    "ID": 17812,
+                    "PSEUDO": "Freeman",
+                    "ROLE": null,
+                    "PRENOM": "Winghei",
+                    "NOM": "Cheung",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-07-25",
+                    "NATIONALITE": "HK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+                },
+                {
+                    "ID": 49428,
+                    "PSEUDO": "fineshine",
+                    "ROLE": null,
+                    "PRENOM": "Ivan",
+                    "NOM": "Lukin",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "RU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+                },
+                {
+                    "ID": 55740,
+                    "PSEUDO": "kenz1",
+                    "ROLE": null,
+                    "PRENOM": "Bayas",
+                    "NOM": "Maatkalymov",
+                    "AGE": 19,
+                    "DATE DE NAISSANCE": "2007-08-01",
+                    "NATIONALITE": "KG",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+                },
+                {
+                    "ID": 67143,
+                    "PSEUDO": "Apraki",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "HK",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:08"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 138284,
+                "NOM": "5star",
+                "LOCALISATION": "MN",
+                "ACRONYME": "5S",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 24513,
+                    "PSEUDO": "neuz",
+                    "ROLE": null,
+                    "PRENOM": "Uuganbayar",
+                    "NOM": "Nyam-Otgon",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-10-12",
+                    "NATIONALITE": "MN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+                },
+                {
+                    "ID": 26740,
+                    "PSEUDO": "clouden",
+                    "ROLE": null,
+                    "PRENOM": "Gereltod",
+                    "NOM": "Jargal",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "MN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+                },
+                {
+                    "ID": 39181,
+                    "PSEUDO": "ariucle",
+                    "ROLE": null,
+                    "PRENOM": "Ariunjargal ",
+                    "NOM": "Yadam",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": "2004-09-29",
+                    "NATIONALITE": "MN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+                },
+                {
+                    "ID": 51801,
+                    "PSEUDO": "hoolig4n",
+                    "ROLE": null,
+                    "PRENOM": "Dulguun",
+                    "NOM": "Batsaikhan",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "MN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+                },
+                {
+                    "ID": 55755,
+                    "PSEUDO": "Aapestt",
+                    "ROLE": null,
+                    "PRENOM": "Munkhnaran",
+                    "NOM": "Zorigtbaatar",
+                    "AGE": 20,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "MN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139430,
+                "NOM": "Wept Xyloid Melancholy",
+                "LOCALISATION": "CN",
+                "ACRONYME": "WXM",
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                "HEURE DE LA DERNIERE MODIFICATION": "10:06:07"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 48098,
+                    "PSEUDO": "tutu",
+                    "ROLE": null,
+                    "PRENOM": "JianCong",
+                    "NOM": "Wu",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                },
+                {
+                    "ID": 68473,
+                    "PSEUDO": "1romma",
+                    "ROLE": null,
+                    "PRENOM": "Mahejiang",
+                    "NOM": "Tilek",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                },
+                {
+                    "ID": 68474,
+                    "PSEUDO": "outccc",
+                    "ROLE": null,
+                    "PRENOM": "Xicheng",
+                    "NOM": "Wang",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                },
+                {
+                    "ID": 68475,
+                    "PSEUDO": "Kinatie",
+                    "ROLE": null,
+                    "PRENOM": "Jiahao",
+                    "NOM": "Nan",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                },
+                {
+                    "ID": 69239,
+                    "PSEUDO": "Liesr",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+                    "HEURE DE LA DERNIERE MODIFICATION": "10:06:06"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "VOID Masters",
         "DATE DE LA DERNIERE MODIFICATION": "2025-12-25",
