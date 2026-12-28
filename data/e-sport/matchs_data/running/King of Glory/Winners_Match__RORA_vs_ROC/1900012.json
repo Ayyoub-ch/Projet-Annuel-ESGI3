@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900012,
+        "NOM": "Winners_Match__RORA_vs_ROC",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "running",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "05:22:35",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20477,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1086,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "05:22:35",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "05:40:41",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138910,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20478,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1616,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "05:51:19",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "06:18:16",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20479,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1714,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "06:29:20",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "06:57:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20480,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 4,
+            "STATUT": "not_started",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
+            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20481,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 5,
+            "STATUT": "not_started",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
+            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138653,
+            "NOM": "Aurora Gaming",
+            "LOCALISATION": "MY",
+            "ACRONYME": "RORA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:23:50"
+        },
+        {
+            "ID": 138910,
+            "NOM": "ROC Esports",
+            "LOCALISATION": "MY",
+            "ACRONYME": "ROC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:23:50"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138653
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138910
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22607,
+        "NOM": "Group B",
+        "TYPE": "offline",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "a",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "07:30:00",
+        "DATE DE FIN": "2027-01-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "09:23:52",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11272,
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "16:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13"
+    }
+}

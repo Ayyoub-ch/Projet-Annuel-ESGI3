@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900834,
+        "NOM": "Upper_Bracket_Semifinal_1__TS_vs_EVIL",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "06:55:47",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "07:09:29",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8925,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "06:55:47",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "06:55:50",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135118,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8926,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "06:55:52",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "06:55:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135118,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8927,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 2,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "06:55:57",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "06:55:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139822,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8930,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 808,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "06:56:01",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "07:09:30",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135118,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139822,
+            "NOM": "Team Secret",
+            "LOCALISATION": "MM",
+            "ACRONYME": "TS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:15"
+        },
+        {
+            "ID": 135118,
+            "NOM": "Evil",
+            "LOCALISATION": "SG",
+            "ACRONYME": "EVIL",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:16"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 139822
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 135118
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22719,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "10,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "11:41:19",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5599,
+        "NOM": "EPL World Series",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:21:35"
+    },
+    "SERIE": {
+        "ID": 11323,
+        "NOM": "Southeast Asia season 1 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05"
+    }
+}
