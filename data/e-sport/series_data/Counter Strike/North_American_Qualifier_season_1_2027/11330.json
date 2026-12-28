@@ -8,7 +8,7 @@
         "DATE DE FIN": "2027-01-05",
         "HEURE DE FIN": "04:00:00",
         "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
-        "HEURE DE LA DERNIERE MODIFICATION": "20:50:00",
+        "HEURE DE LA DERNIERE MODIFICATION": "20:51:43",
         "ANNEE": 2027,
         "SAISON": "1"
     },
@@ -18,5 +18,23 @@
         "DATE DE LA DERNIERE MODIFICATION": "2025-07-30",
         "HEURE DE LA DERNIERE MODIFICATION": "08:36:49"
     },
-    "TOURNOIS": []
+    "TOURNOIS": [
+        {
+            "NOM": "Playoffs",
+            "TYPE": "online",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "NA",
+            "DATE DE DEBUT": "2027-01-02",
+            "HEURE DE DEBUT": "17:00:00",
+            "DATE DE FIN": "2027-01-05",
+            "HEURE DE FIN": "04:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:53:58",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
+            "TIER": "c",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": false
+        }
+    ]
 }
