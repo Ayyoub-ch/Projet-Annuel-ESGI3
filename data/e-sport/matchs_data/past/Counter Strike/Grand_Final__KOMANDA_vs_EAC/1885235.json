@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1885235,
+        "NOM": "Grand_Final__KOMANDA_vs_EAC",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "09:20:49",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "11:42:58",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "17:13:58",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243117,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2618,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "09:20:49",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "10:04:27",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138685,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243118,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1889,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "10:17:43",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "10:49:13",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139741,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243119,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1929,
+            "DATE DE DEBUT DE PARTIE": "2026-12-28",
+            "HEURE DE DEBUT DE PARTIE": "11:10:49",
+            "DATE DE FIN DE PARTIE": "2026-12-28",
+            "HEURE DE FIN DE PARTIE": "11:42:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139741,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139741,
+            "NOM": "KOMANDA",
+            "LOCALISATION": "NO",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:21"
+        },
+        {
+            "ID": 138685,
+            "NOM": "Esport Academy Copenhagen",
+            "LOCALISATION": "DK",
+            "ACRONYME": "EAC",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-20",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:31:23"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139741
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 138685
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22709,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "10000 United States Dollar",
+        "VAINQUEUR": 139741,
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "11:42:00",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "17:13:58",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11280,
+        "NOM": "Season 60 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-11",
+        "HEURE DE DEBUT": "14:00:00",
+        "DATE DE FIN": "2026-12-28",
+        "HEURE DE FIN": "11:42:00",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "17:13:58"
+    }
+}

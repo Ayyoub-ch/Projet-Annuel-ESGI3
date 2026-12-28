@@ -1,0 +1,57 @@
+{
+    "DONNEES GENERALES DE LA SERIE": {
+        "ID": 11332,
+        "NOM": "Lock-In",
+        "JEU VIDEO": "LoL",
+        "DATE DE DEBUT": "2027-01-22",
+        "HEURE DE DEBUT": "23:00:00",
+        "DATE DE FIN": "2027-03-14",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+        "HEURE DE LA DERNIERE MODIFICATION": "09:19:12",
+        "ANNEE": 2027,
+        "SAISON": null
+    },
+    "LIGUE": {
+        "ID": 4198,
+        "NOM": "LCS",
+        "DATE DE LA DERNIERE MODIFICATION": "2024-04-17",
+        "HEURE DE LA DERNIERE MODIFICATION": "19:57:27"
+    },
+    "TOURNOIS": [
+        {
+            "NOM": "Group A",
+            "TYPE": "offline",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "NA",
+            "DATE DE DEBUT": "2027-01-22",
+            "HEURE DE DEBUT": "23:00:00",
+            "DATE DE FIN": "2027-03-14",
+            "HEURE DE FIN": "23:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:24:23",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "league-of-legends-lcs-lock-in-2027-group-a",
+            "TIER": "a",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": true
+        },
+        {
+            "NOM": "Group B",
+            "TYPE": "online",
+            "PAYS": "Pays du tournoi inconnu",
+            "REGION": "NA",
+            "DATE DE DEBUT": "2027-01-22",
+            "HEURE DE DEBUT": "23:00:00",
+            "DATE DE FIN": "2027-03-14",
+            "HEURE DE FIN": "23:00:00",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:24:31",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "league-of-legends-lcs-lock-in-2027-group-b",
+            "TIER": "a",
+            "STATISTIQUES DETAILLEES": true,
+            "LIVE SUPPORTÉ": true
+        }
+    ]
+}
