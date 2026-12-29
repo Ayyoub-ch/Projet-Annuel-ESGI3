@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1872384,
+        "NOM": "Grand_final__YeS_vs_Z10",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "16:02:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "22:04:50",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 742784,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2426,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "16:02:07",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "16:57:01",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742785,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2516,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "17:08:51",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "18:03:17",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1931,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742786,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3438,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "18:16:09",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "19:28:31",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1931,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742787,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 2902,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "19:41:15",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "20:47:05",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135854,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 742788,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 3112,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "20:59:23",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "22:04:51",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 1931,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 1931,
+            "NOM": "Yellow Submarine",
+            "LOCALISATION": "RU",
+            "ACRONYME": "YeS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-26",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:32:18"
+        },
+        {
+            "ID": 135854,
+            "NOM": "Zero Tenacity",
+            "LOCALISATION": "RS",
+            "ACRONYME": "Z10",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-25",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:58:42"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 1931
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 135854
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22651,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "c",
+        "CASH PRIZE": "20000 United States Dollar",
+        "VAINQUEUR": 1931,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "22:04:52",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5425,
+        "NOM": "CIS Battle",
+        "DATE DE MODIFICATION": "2025-07-30",
+        "HEURE DE MODIFICATION": "08:04:34"
+    },
+    "SERIE": {
+        "ID": 11290,
+        "NOM": "Season 5 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-14",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "20:00:00",
+        "DATE DE MODIFICATION": "2026-12-13",
+        "HEURE DE MODIFICATION": "17:50:30"
+    }
+}

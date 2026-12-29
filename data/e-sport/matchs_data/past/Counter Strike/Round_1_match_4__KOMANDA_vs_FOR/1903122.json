@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1903122,
+        "NOM": "Round_1_match_4__KOMANDA_vs_FOR",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "16:33:17",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "17:49:57",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "09:52:39",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243297,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2167,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "16:33:20",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "17:09:28",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139741,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243298,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1642,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "17:22:35",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "17:49:57",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139741,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139741,
+            "NOM": "KOMANDA",
+            "LOCALISATION": "NO",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:42:18"
+        },
+        {
+            "ID": 137953,
+            "NOM": "Fortress",
+            "LOCALISATION": "DK",
+            "ACRONYME": "FOR",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:13:44"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139741
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 137953
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22741,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "10:22:44",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5078,
+        "NOM": "United21",
+        "DATE DE MODIFICATION": "2023-12-22",
+        "HEURE DE MODIFICATION": "16:36:10"
+    },
+    "SERIE": {
+        "ID": 11336,
+        "NOM": "Christmas Cup season 2 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-05",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "09:52:39"
+    }
+}
