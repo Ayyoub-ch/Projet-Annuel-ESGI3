@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1901147,
+        "NOM": "Elimination_match__JGE_vs_LOS",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "05:25:50",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "07:47:58",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20497,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1244,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "05:25:50",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "05:46:35",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139616,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20498,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1298,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "05:55:30",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "06:17:09",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139732,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20499,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1190,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "06:25:22",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "06:45:12",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139616,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20500,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1259,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "06:52:57",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "07:13:56",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139732,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20501,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1551,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "07:22:07",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "07:47:59",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139616,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139616,
+            "NOM": "JGame Esports",
+            "LOCALISATION": "",
+            "ACRONYME": "JGE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:23:51"
+        },
+        {
+            "ID": 139732,
+            "NOM": "LOS",
+            "LOCALISATION": "BR",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:23:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139616
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139732
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22607,
+        "NOM": "Group B",
+        "TYPE": "offline",
+        "PAYS": null,
+        "REGION": "EEU",
+        "TIER": "a",
+        "CASH PRIZE": null,
+        "VAINQUEUR": 138653,
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "07:30:00",
+        "DATE DE FIN": "2027-01-09",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "08:01:41",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11272,
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "16:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13"
+    }
+}
