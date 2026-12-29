@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1892213,
+        "NOM": "Lower_Bracket_Semifinal__TS_vs_NAVI.J",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-29",
+        "HEURE DE DEBUT": "09:17:37",
+        "DATE DE FIN": "2026-12-29",
+        "HEURE DE FIN": "11:20:35",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8905,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 909,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "09:17:37",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "09:32:47",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139822,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8906,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1543,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "09:39:20",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "10:05:03",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139820,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8907,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1078,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "10:11:47",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "10:29:45",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139822,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8908,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1147,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "10:36:08",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "10:55:15",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139820,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8909,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1122,
+            "DATE DE DEBUT DE PARTIE": "2026-12-29",
+            "HEURE DE DEBUT DE PARTIE": "11:01:53",
+            "DATE DE FIN DE PARTIE": "2026-12-29",
+            "HEURE DE FIN DE PARTIE": "11:20:35",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139822,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 139822,
+            "NOM": "Team Secret",
+            "LOCALISATION": "MM",
+            "ACRONYME": "TS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:15"
+        },
+        {
+            "ID": 139820,
+            "NOM": "NAVI Junior",
+            "LOCALISATION": "ID",
+            "ACRONYME": "NAVI.J",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:17"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 139822
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139820
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22719,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "10,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "11:41:19",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5599,
+        "NOM": "EPL World Series",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:21:35"
+    },
+    "SERIE": {
+        "ID": 11323,
+        "NOM": "Southeast Asia season 1 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05"
+    }
+}
