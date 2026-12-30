@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1892214,
+        "NOM": "Lower_Bracket_Final__PRO_vs_TS",
+        "JEU VIDEO": "Mobile Legends Bang Bang",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "05:05:51",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "06:32:51",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 8910,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1988,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "05:05:51",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "05:39:00",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135447,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8911,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1094,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "05:46:36",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "06:04:50",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135447,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 8912,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1071,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "06:15:00",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "06:32:51",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135447,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 135447,
+            "NOM": "PRO Esports",
+            "LOCALISATION": "KH",
+            "ACRONYME": "PRO",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:18"
+        },
+        {
+            "ID": 139822,
+            "NOM": "Team Secret",
+            "LOCALISATION": "MM",
+            "ACRONYME": "TS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:41:15"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 135447
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139822
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22719,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": "10,000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-28",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "11:41:19",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5599,
+        "NOM": "EPL World Series",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:21:35"
+    },
+    "SERIE": {
+        "ID": 11323,
+        "NOM": "Southeast Asia season 1 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-21",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "10:30:00",
+        "DATE DE MODIFICATION": "2026-12-23",
+        "HEURE DE MODIFICATION": "16:55:05"
+    }
+}

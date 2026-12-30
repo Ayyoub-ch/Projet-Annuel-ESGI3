@@ -7,8 +7,8 @@
         "HEURE DE DEBUT": "09:00:00",
         "DATE DE FIN": "2027-01-05",
         "HEURE DE FIN": "22:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-        "HEURE DE LA DERNIERE MODIFICATION": "10:22:44",
+        "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+        "HEURE DE LA DERNIERE MODIFICATION": "07:19:06",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
@@ -66,7 +66,7 @@
         {
             "NOM": "Round 1 match 5: TOOBISIE vs BALU TEAM",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "finished",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -76,33 +76,8 @@
             "HEURE DE DEBUT": "2026-12-30",
             "DATE DE FIN": "2026-12-30",
             "HEURE DE FIN": "2026-12-30",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:04:10",
-            "PRIZEPOOL": "Prizepool du tournoi inconnu",
-            "SLUG": "cs-go-united21-christmas-cup-2-2026-playoffs",
-            "TIER": "d",
-            "STATISTIQUES DETAILLEES": false,
-            "INFO DE STREAMING": {
-                "MAIN": true,
-                "LANGUE": "en",
-                "LIEN BRUTE": "https://kick.com/united21_en"
-            }
-        },
-        {
-            "NOM": "Round 1 match 6: PSN.A vs HDC LAB",
-            "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
-            "LIVE SUPPORTÉ": false,
-            "TYPE DE MATCH": "best_of",
-            "NOMBRE DE PARTIES": 3,
-            "DATE PRÉVUE": "2026-12-30",
-            "HEURE PRÉVUE": "11:30:00",
-            "DATE DE DEBUT": "2026-12-30",
-            "HEURE DE DEBUT": "2026-12-30",
-            "DATE DE FIN": "2026-12-30",
-            "HEURE DE FIN": "2026-12-30",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "15:04:11",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:26:33",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-christmas-cup-2-2026-playoffs",
             "TIER": "d",
@@ -214,7 +189,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 3: TBD vs TBD",
+            "NOM": "Quarterfinal 3: PSN.A vs TOOBISIE",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -226,8 +201,8 @@
             "HEURE DE DEBUT": "2027-01-03",
             "DATE DE FIN": "2027-01-03",
             "HEURE DE FIN": "2027-01-03",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:57:36",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:26:32",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-united21-christmas-cup-2-2026-playoffs",
             "TIER": "d",
@@ -362,6 +337,31 @@
                 "LANGUE": "en",
                 "LIEN BRUTE": "https://kick.com/united21_en"
             }
+        },
+        {
+            "NOM": "Round 1 match 6: PSN.A vs HDC LAB",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "canceled",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2026-12-30",
+            "HEURE PRÉVUE": "11:30:00",
+            "DATE DE DEBUT": "Date de debut de match inconnue",
+            "HEURE DE DEBUT": "Date de debut de match inconnue",
+            "DATE DE FIN": "Date de debut de match inconnue",
+            "HEURE DE FIN": "Date de debut de match inconnue",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:30:18",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "cs-go-united21-christmas-cup-2-2026-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": false,
+            "INFO DE STREAMING": {
+                "MAIN": true,
+                "LANGUE": "en",
+                "LIEN BRUTE": "https://kick.com/united21_en"
+            }
         }
     ],
     "EQUIPES": [
@@ -377,8 +377,8 @@
             "ID": 138281,
             "NOM": "Passion Academy",
             "LOCALISATION": "UA",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "16:12:01",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:19:06",
             "ACRONYME": "PSN.A"
         },
         {
@@ -465,8 +465,8 @@
             "ID": 139843,
             "NOM": "South Park",
             "LOCALISATION": "",
-            "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-            "HEURE DE LA DERNIERE MODIFICATION": "10:25:03",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "07:19:06",
             "ACRONYME": null
         },
         {
@@ -570,8 +570,8 @@
                 "NOM": "Passion Academy",
                 "LOCALISATION": "UA",
                 "ACRONYME": "PSN.A",
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "16:12:01"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "07:19:06"
             },
             "JOUEURS": [
                 {
@@ -599,6 +599,19 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
                     "HEURE DE LA DERNIERE MODIFICATION": "16:11:43"
+                },
+                {
+                    "ID": 65741,
+                    "PSEUDO": "excien",
+                    "ROLE": null,
+                    "PRENOM": "Titusz",
+                    "NOM": "Botzheim",
+                    "AGE": 18,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "HU",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:19:06"
                 },
                 {
                     "ID": 65742,
@@ -1404,8 +1417,8 @@
                 "NOM": "South Park",
                 "LOCALISATION": "",
                 "ACRONYME": null,
-                "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
-                "HEURE DE LA DERNIERE MODIFICATION": "10:25:03"
+                "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+                "HEURE DE LA DERNIERE MODIFICATION": "07:19:06"
             },
             "JOUEURS": [
                 {
@@ -1446,6 +1459,32 @@
                     "EN ACTVITE": true,
                     "DATE DE LA DERNIERE MODIFICATION": "2026-12-29",
                     "HEURE DE LA DERNIERE MODIFICATION": "09:59:12"
+                },
+                {
+                    "ID": 69676,
+                    "PSEUDO": "razoriche",
+                    "ROLE": null,
+                    "PRENOM": "Christopher",
+                    "NOM": "Laukkanen",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:19:06"
+                },
+                {
+                    "ID": 69677,
+                    "PSEUDO": "chigo",
+                    "ROLE": null,
+                    "PRENOM": "Daniel",
+                    "NOM": "Brolin",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "SE",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+                    "HEURE DE LA DERNIERE MODIFICATION": "07:19:06"
                 }
             ]
         },

@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1878550,
+        "NOM": "AG.SP_vs_TES.A",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "09:32:17",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "10:53:54",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "22:25:54",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 19972,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1129,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "09:32:17",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "09:51:07",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129030,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19973,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1249,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "10:00:53",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "10:21:43",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129030,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 19974,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1238,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "10:33:16",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "10:53:55",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129030,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129030,
+            "NOM": "AG Super Play",
+            "LOCALISATION": "CN",
+            "ACRONYME": "AG.SP",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:31:57"
+        },
+        {
+            "ID": 129644,
+            "NOM": "TOP Esports Armor",
+            "LOCALISATION": "CN",
+            "ACRONYME": "TES.A",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-16",
+            "HEURE DE LA DERNIERE MODIFICATION": "22:41:46"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 129030
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 129644
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22681,
+        "NOM": "Stage 1 Group 1",
+        "TYPE": "offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-17",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "12:24:19",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4591,
+        "NOM": "King Pro League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:04:28"
+    },
+    "SERIE": {
+        "ID": 10978,
+        "NOM": "Spring 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-09-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-04-02",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "22:25:54"
+    }
+}
