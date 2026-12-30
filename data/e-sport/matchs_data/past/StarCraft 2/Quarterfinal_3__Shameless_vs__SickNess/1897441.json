@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1897441,
+        "NOM": "Quarterfinal_3__Shameless_vs__SickNess",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "16:06:33",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "16:29:25",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20420,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 346,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "16:06:33",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "16:12:20",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 61136,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20421,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 515,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "16:13:09",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "16:21:45",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 61136,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20422,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 406,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "16:22:39",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "16:29:25",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 61136,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 61136,
+            "NOM": "Shameless",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:49:08"
+        },
+        {
+            "ID": 69652,
+            "NOM": " SickNess",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:49:08"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22728,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "70000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "18:56:43",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5601,
+        "NOM": "3D!+Pomi Series",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:28:49"
+    },
+    "SERIE": {
+        "ID": 11325,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59"
+    }
+}

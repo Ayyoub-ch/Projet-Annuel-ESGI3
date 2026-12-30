@@ -1,0 +1,148 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1897439,
+        "NOM": "Quarterfinal_1__ART_vs_youngYakov",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "16:42:45",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "17:24:50",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20414,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 556,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "16:42:45",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "16:52:02",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20415,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 769,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "16:53:48",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "17:06:38",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20416,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 259,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "17:08:45",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "17:13:04",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 67748,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20443,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 568,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "17:15:22",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "17:24:50",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44791,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 67748,
+            "NOM": "ART",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:46:11"
+        },
+        {
+            "ID": 44791,
+            "NOM": "youngYakov",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-28",
+            "HEURE DE LA DERNIERE MODIFICATION": "18:46:11"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 3,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22728,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "RU",
+        "REGION": "EEU",
+        "TIER": "d",
+        "CASH PRIZE": "70000 Russian Ruble",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "16:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-28",
+        "HEURE DE MODIFICATION": "18:56:43",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5601,
+        "NOM": "3D!+Pomi Series",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:28:49"
+    },
+    "SERIE": {
+        "ID": 11325,
+        "NOM": "Winter 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "13:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-26",
+        "HEURE DE MODIFICATION": "12:44:59"
+    }
+}

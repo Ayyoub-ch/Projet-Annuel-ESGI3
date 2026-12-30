@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1903238,
+        "NOM": "MaxPax_vs_SHIN",
+        "JEU VIDEO": "StarCraft 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "12:36:58",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "13:10:09",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20454,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 528,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "12:36:59",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "12:45:47",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44154,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20455,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 518,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "12:47:17",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "12:55:56",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 43052,
+            "TYPE DU VAINQUEUR": "Player"
+        },
+        {
+            "ID": 20456,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 617,
+            "DATE DE DEBUT DE PARTIE": "2026-12-30",
+            "HEURE DE DEBUT DE PARTIE": "12:59:52",
+            "DATE DE FIN DE PARTIE": "2026-12-30",
+            "HEURE DE FIN DE PARTIE": "13:10:09",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 44154,
+            "TYPE DU VAINQUEUR": "Player"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 44154,
+            "NOM": "MaxPax",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-23",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:59:05"
+        },
+        {
+            "ID": 43052,
+            "NOM": "SHIN",
+            "LOCALISATION": "Localisation inconnue",
+            "ACRONYME": "Acronyme inconnu",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-19",
+            "HEURE DE LA DERNIERE MODIFICATION": "10:38:54"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": "Id de l'equipe inconnu"
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22698,
+        "NOM": "Seeding Group 1",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-19",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2026-12-30",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-29",
+        "HEURE DE MODIFICATION": "12:30:37",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4840,
+        "NOM": "WardiTV",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "21:06:28"
+    },
+    "SERIE": {
+        "ID": 11308,
+        "NOM": "2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-15",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2027-02-01",
+        "HEURE DE FIN": "23:00:00",
+        "DATE DE MODIFICATION": "2026-12-19",
+        "HEURE DE MODIFICATION": "10:49:15"
+    }
+}
