@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1906370,
+        "NOM": "Round_16_match_1__RORA_vs_INF",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2026-12-31",
+        "HEURE DE DEBUT": "09:20:44",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "11:39:34",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20807,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1534,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "09:20:44",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "09:46:18",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20808,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1232,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "09:50:26",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "10:10:58",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20809,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1115,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "10:19:16",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "10:37:52",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20810,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1408,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "10:48:01",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "11:11:30",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 135684,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20811,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1245,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "11:18:49",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "11:39:35",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138653,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138653,
+            "NOM": "Aurora Gaming",
+            "LOCALISATION": "MY",
+            "ACRONYME": "RORA",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:00:13"
+        },
+        {
+            "ID": 135684,
+            "NOM": "Influence Rage",
+            "LOCALISATION": "BR",
+            "ACRONYME": "INF",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:00:14"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 138653
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 135684
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22753,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "PL",
+        "REGION": "EEU",
+        "TIER": "a",
+        "CASH PRIZE": "1000000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-31",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "13:30:00",
+        "DATE DE MODIFICATION": "2026-12-30",
+        "HEURE DE MODIFICATION": "20:10:29",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11272,
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "16:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13"
+    }
+}

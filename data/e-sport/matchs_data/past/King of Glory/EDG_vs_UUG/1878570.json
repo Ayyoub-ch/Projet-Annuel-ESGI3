@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1878570,
+        "NOM": "EDG_vs_UUG",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 5,
+        "DATE DE DEBUT": "2026-12-31",
+        "HEURE DE DEBUT": "06:10:14",
+        "DATE DE FIN": "2026-12-31",
+        "HEURE DE FIN": "08:29:06",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "22:25:54",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20052,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1203,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "06:10:14",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "06:30:18",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129032,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20053,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1239,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "06:40:51",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "07:01:31",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136594,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20054,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 1475,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "07:13:03",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "07:37:38",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136594,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20055,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 1256,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "07:43:43",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "08:04:40",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129032,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20056,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 248,
+            "DATE DE DEBUT DE PARTIE": "2026-12-31",
+            "HEURE DE DEBUT DE PARTIE": "08:24:58",
+            "DATE DE FIN DE PARTIE": "2026-12-31",
+            "HEURE DE FIN DE PARTIE": "08:29:07",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 129032,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 129032,
+            "NOM": "EDward Gaming",
+            "LOCALISATION": "CN",
+            "ACRONYME": "EDG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:36:46"
+        },
+        {
+            "ID": 136594,
+            "NOM": "UU Gamers",
+            "LOCALISATION": "CN",
+            "ACRONYME": "UUG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-17",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:36:55"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 3,
+            "ID EQUIPE": 129032
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 136594
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22682,
+        "NOM": "Stage 1 Group 2",
+        "TYPE": "offline",
+        "PAYS": "CN",
+        "REGION": "ASIA",
+        "TIER": "s",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-30",
+        "HEURE DE DEBUT": "12:00:00",
+        "DATE DE FIN": "2027-01-16",
+        "HEURE DE FIN": "15:00:00",
+        "DATE DE MODIFICATION": "2026-12-17",
+        "HEURE DE MODIFICATION": "09:36:55",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4591,
+        "NOM": "King Pro League",
+        "DATE DE MODIFICATION": "2024-04-17",
+        "HEURE DE MODIFICATION": "20:04:28"
+    },
+    "SERIE": {
+        "ID": 10978,
+        "NOM": "Spring 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-09-17",
+        "HEURE DE DEBUT": "04:00:00",
+        "DATE DE FIN": "2027-04-02",
+        "HEURE DE FIN": "22:00:00",
+        "DATE DE MODIFICATION": "2026-12-16",
+        "HEURE DE MODIFICATION": "22:25:54"
+    }
+}
