@@ -1,0 +1,103 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1911937,
+        "NOM": "Semifinal_1__XctN_vs_Team_Imperial_Power",
+        "JEU VIDEO": "Dota 2",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "not_started",
+        "NOMBRE DE PARTIE": 1,
+        "DATE DE DEBUT": "2027-01-03",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "Date de fin non définie",
+        "HEURE DE FIN": "Heure de fin non définie",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "15:10:57",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 743254,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 1,
+            "STATUT": "not_started",
+            "LONGUEUR": "Pas de longueur disponible",
+            "DATE DE DEBUT DE PARTIE": "Date de début de partie non définie",
+            "HEURE DE DEBUT DE PARTIE": "Heure de début de partie non définie",
+            "DATE DE FIN DE PARTIE": "Date de fin de partie non définie",
+            "HEURE DE FIN DE PARTIE": "Heure de fin de partie non définie",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": "Pas de Vainqueur disponible",
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 1660,
+            "NOM": "Execration",
+            "LOCALISATION": "PH",
+            "ACRONYME": "XctN",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+        },
+        {
+            "ID": 139852,
+            "NOM": "Team Imperial Power",
+            "LOCALISATION": "PH",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:08:52"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 1660
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 139852
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22754,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2027-01-03",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "15:10:57",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4125,
+        "NOM": "DreamLeague",
+        "DATE DE MODIFICATION": "2019-03-05",
+        "HEURE DE MODIFICATION": "11:02:02"
+    },
+    "SERIE": {
+        "ID": 11339,
+        "NOM": "Southeast Asia Open Qualifier 1 season 31 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2027-01-03",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "15:10:57"
+    }
+}

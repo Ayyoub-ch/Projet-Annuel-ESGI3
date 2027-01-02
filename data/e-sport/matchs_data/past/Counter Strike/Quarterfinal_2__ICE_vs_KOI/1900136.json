@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900136,
+        "NOM": "Quarterfinal_2__ICE_vs_KOI",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "12:15:46",
+        "DATE DE FIN": "2027-01-02",
+        "HEURE DE FIN": "13:57:52",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "19:46:32",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243207,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2221,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "12:15:49",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "12:52:50",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 125785,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243208,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 3210,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "13:04:22",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "13:57:53",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 125785,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136497,
+            "NOM": "Inner Circle Esports",
+            "LOCALISATION": "",
+            "ACRONYME": "ICE",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:06:49"
+        },
+        {
+            "ID": 125785,
+            "NOM": "Movistar KOI",
+            "LOCALISATION": "ES",
+            "ACRONYME": "KOI",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
+            "HEURE DE LA DERNIERE MODIFICATION": "19:51:19"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 136497
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 125785
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22730,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": null,
+        "TIER": "c",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "15:14:20",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5421,
+        "NOM": "RES Showdown",
+        "DATE DE MODIFICATION": "2026-02-06",
+        "HEURE DE MODIFICATION": "11:14:53"
+    },
+    "SERIE": {
+        "ID": 11327,
+        "NOM": "Europe season 5 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "10:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "14:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "19:46:32"
+    }
+}

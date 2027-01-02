@@ -1,0 +1,449 @@
+{
+    "DONNEES GENERALES DU TOURNOIS": {
+        "ID": 22754,
+        "NOM": "Playoffs",
+        "JEU VIDEO": "Dota 2",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "08:00:00",
+        "DATE DE FIN": "2027-01-03",
+        "HEURE DE FIN": "13:00:00",
+        "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:10:57",
+        "ANNEE": "Année inconnue",
+        "SAISON": "Saison inconnue"
+    },
+    "MATCHES": [
+        {
+            "NOM": "Semifinal 1: XctN vs Team Imperial Power",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 1,
+            "DATE PRÉVUE": "2027-01-03",
+            "HEURE PRÉVUE": "08:00:00",
+            "DATE DE DEBUT": "2027-01-03",
+            "HEURE DE DEBUT": "2027-01-03",
+            "DATE DE FIN": "2027-01-03",
+            "HEURE DE FIN": "2027-01-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:10:57",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "dreamleague-southeast-asia-open-qualifier-1-31-2027-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        },
+        {
+            "NOM": "Semifinal 2: Ryvex Esports vs Team Kinetix",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 1,
+            "DATE PRÉVUE": "2027-01-03",
+            "HEURE PRÉVUE": "08:00:00",
+            "DATE DE DEBUT": "2027-01-03",
+            "HEURE DE DEBUT": "2027-01-03",
+            "DATE DE FIN": "2027-01-03",
+            "HEURE DE FIN": "2027-01-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:20:25",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "dreamleague-southeast-asia-open-qualifier-1-31-2027-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        },
+        {
+            "NOM": "Grand Final: TBD vs TBD",
+            "TYPE": "Type de match inconnu",
+            "STATUT": "not_started",
+            "LIVE SUPPORTÉ": false,
+            "TYPE DE MATCH": "best_of",
+            "NOMBRE DE PARTIES": 3,
+            "DATE PRÉVUE": "2027-01-03",
+            "HEURE PRÉVUE": "09:30:00",
+            "DATE DE DEBUT": "2027-01-03",
+            "HEURE DE DEBUT": "2027-01-03",
+            "DATE DE FIN": "2027-01-03",
+            "HEURE DE FIN": "2027-01-03",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:10:57",
+            "PRIZEPOOL": "Prizepool du tournoi inconnu",
+            "SLUG": "dreamleague-southeast-asia-open-qualifier-1-31-2027-playoffs",
+            "TIER": "d",
+            "STATISTIQUES DETAILLEES": true,
+            "INFO DE STREAMING": {
+                "MAIN": null,
+                "LANGUE": null,
+                "LIEN BRUTE": null
+            }
+        }
+    ],
+    "EQUIPES": [
+        {
+            "ID": 1660,
+            "NOM": "Execration",
+            "LOCALISATION": "PH",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:05:01",
+            "ACRONYME": "XctN"
+        },
+        {
+            "ID": 139148,
+            "NOM": "Team Kinetix",
+            "LOCALISATION": "PH",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:07:38",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139605,
+            "NOM": "Ryvex Esports",
+            "LOCALISATION": "",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:20:25",
+            "ACRONYME": null
+        },
+        {
+            "ID": 139852,
+            "NOM": "Team Imperial Power",
+            "LOCALISATION": "PH",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:08:52",
+            "ACRONYME": null
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 1660,
+                "NOM": "Execration",
+                "LOCALISATION": "PH",
+                "ACRONYME": "XctN",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 10063,
+                    "PSEUDO": "Grimz",
+                    "ROLE": "5",
+                    "PRENOM": "Jomari",
+                    "NOM": "Anis",
+                    "AGE": 30,
+                    "DATE DE NAISSANCE": "1996-04-17",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+                },
+                {
+                    "ID": 10754,
+                    "PSEUDO": "Tino",
+                    "ROLE": "3",
+                    "PRENOM": "Justine Ryan Evangelista",
+                    "NOM": "Grimaldo",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-06-21",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+                },
+                {
+                    "ID": 23696,
+                    "PSEUDO": "Shanks",
+                    "ROLE": "4",
+                    "PRENOM": "Mark Jubert",
+                    "NOM": "Redira",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-07-21",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:00"
+                },
+                {
+                    "ID": 30851,
+                    "PSEUDO": "Palos",
+                    "ROLE": "1",
+                    "PRENOM": "Jinn Marrey",
+                    "NOM": "Lamatao",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-10-30",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:04:55"
+                },
+                {
+                    "ID": 30852,
+                    "PSEUDO": "Bob",
+                    "ROLE": "2",
+                    "PRENOM": "Mark Anthony",
+                    "NOM": "Urbina",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-09-13",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:00"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139148,
+                "NOM": "Team Kinetix",
+                "LOCALISATION": "PH",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:07:38"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 9673,
+                    "PSEUDO": "Teehee",
+                    "ROLE": "5",
+                    "PRENOM": "John Linuel",
+                    "NOM": "Abanto",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-11-20",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 31382,
+                    "PSEUDO": "Rupido",
+                    "ROLE": "3",
+                    "PRENOM": "Glenard Lei",
+                    "NOM": "C. Rugay",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-06-17",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 46957,
+                    "PSEUDO": "gohan",
+                    "ROLE": "1",
+                    "PRENOM": "Dex Mhalon",
+                    "NOM": "Dignadice",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-08-28",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 61865,
+                    "PSEUDO": "z3",
+                    "ROLE": "4",
+                    "PRENOM": " Zedrik John ",
+                    "NOM": "Dizon",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 69692,
+                    "PSEUDO": "Eli",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:07:38"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139605,
+                "NOM": "Ryvex Esports",
+                "LOCALISATION": "",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:20:25"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 13946,
+                    "PSEUDO": "Mac",
+                    "ROLE": "2",
+                    "PRENOM": "Mc",
+                    "NOM": "Villanueva",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-10-25",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+                },
+                {
+                    "ID": 20541,
+                    "PSEUDO": "Krish",
+                    "ROLE": "1",
+                    "PRENOM": "Krish",
+                    "NOM": "Gupta",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-10-13",
+                    "NATIONALITE": "IN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:01"
+                },
+                {
+                    "ID": 22938,
+                    "PSEUDO": "DRIC-",
+                    "ROLE": "4",
+                    "PRENOM": "Carl",
+                    "NOM": "Edric Ricafrente",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-02-17",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 24947,
+                    "PSEUDO": "PlayHard",
+                    "ROLE": "5",
+                    "PRENOM": "Prieme Ejay",
+                    "NOM": "Banquil",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-10-09",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                },
+                {
+                    "ID": 63502,
+                    "PSEUDO": "quietam viatorem",
+                    "ROLE": "4",
+                    "PRENOM": "Yerlan",
+                    "NOM": "Lesbek",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:05:02"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139852,
+                "NOM": "Team Imperial Power",
+                "LOCALISATION": "PH",
+                "ACRONYME": null,
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "15:08:52"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 10061,
+                    "PSEUDO": "Erice",
+                    "ROLE": "4",
+                    "PRENOM": "James  Erice",
+                    "NOM": "Guerra",
+                    "AGE": 31,
+                    "DATE DE NAISSANCE": "1995-12-06",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:08:37"
+                },
+                {
+                    "ID": 35781,
+                    "PSEUDO": "YoungGod",
+                    "ROLE": "3",
+                    "PRENOM": "Levi",
+                    "NOM": "Lagaret",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-04-21",
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:08:37"
+                },
+                {
+                    "ID": 38262,
+                    "PSEUDO": "Yona",
+                    "ROLE": "2",
+                    "PRENOM": "Edrian",
+                    "NOM": "Corabot Sandigan",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:08:36"
+                },
+                {
+                    "ID": 68105,
+                    "PSEUDO": "jolibepos5",
+                    "ROLE": "5",
+                    "PRENOM": "Rex",
+                    "NOM": "Ordonez",
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "PH",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:08:37"
+                },
+                {
+                    "ID": 69693,
+                    "PSEUDO": "Sparrow",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "15:08:52"
+                }
+            ]
+        }
+    ],
+    "LIGUE": {
+        "NOM": "DreamLeague",
+        "DATE DE LA DERNIERE MODIFICATION": "2019-03-05",
+        "HEURE DE LA DERNIERE MODIFICATION": "11:02:02"
+    },
+    "SERIE": {
+        "NOM": "Southeast Asia Open Qualifier 1 season 31 2027",
+        "ANNEE": 2027,
+        "SAISON": "31",
+        "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+        "HEURE DE LA DERNIERE MODIFICATION": "15:10:57",
+        "ID DU VAINQUEUR": null
+    }
+}

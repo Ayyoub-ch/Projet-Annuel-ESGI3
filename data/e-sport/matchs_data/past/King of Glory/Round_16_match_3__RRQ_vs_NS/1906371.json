@@ -1,0 +1,163 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1906371,
+        "NOM": "Round_16_match_3__RRQ_vs_NS",
+        "JEU VIDEO": "King of Glory",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 7,
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "12:26:46",
+        "DATE DE FIN": "2027-01-02",
+        "HEURE DE FIN": "14:57:23",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13",
+        "STATS DETAILLEES": false,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 20814,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1529,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "12:26:46",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "12:52:16",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136543,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20815,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 1458,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "12:58:49",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "13:23:07",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136543,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20816,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 618,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "13:34:58",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "13:45:16",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136543,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20817,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 4,
+            "STATUT": "finished",
+            "LONGUEUR": 987,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "14:02:15",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "14:18:42",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136630,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 20818,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 5,
+            "STATUT": "finished",
+            "LONGUEUR": 1844,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "14:26:39",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "14:57:23",
+            "DETAIL STAT": false,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 136543,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 136630,
+            "NOM": "Rex Regum Qeon",
+            "LOCALISATION": "ID",
+            "ACRONYME": "RRQ",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:00:16"
+        },
+        {
+            "ID": 136543,
+            "NOM": "Nongshim RedForce",
+            "LOCALISATION": "KR",
+            "ACRONYME": "NS",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "20:00:16"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 136630
+        },
+        {
+            "SCORE": 4,
+            "ID EQUIPE": 136543
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22753,
+        "NOM": "Playoffs",
+        "TYPE": "offline",
+        "PAYS": "PL",
+        "REGION": "EEU",
+        "TIER": "a",
+        "CASH PRIZE": "1000000 United States Dollar",
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2026-12-31",
+        "HEURE DE DEBUT": "09:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "13:30:00",
+        "DATE DE MODIFICATION": "2026-12-30",
+        "HEURE DE MODIFICATION": "20:10:29",
+        "STATS DETAILLEES": false,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 4606,
+        "NOM": "Honor of Kings",
+        "DATE DE MODIFICATION": "2023-12-26",
+        "HEURE DE MODIFICATION": "22:12:49"
+    },
+    "SERIE": {
+        "ID": 11272,
+        "NOM": "International Championship 2026",
+        "ANNEE": 2026,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2026-12-26",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-10",
+        "HEURE DE FIN": "16:00:00",
+        "DATE DE MODIFICATION": "2026-12-09",
+        "HEURE DE MODIFICATION": "17:14:13"
+    }
+}

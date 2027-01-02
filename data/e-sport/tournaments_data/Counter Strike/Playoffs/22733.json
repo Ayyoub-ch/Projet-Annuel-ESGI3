@@ -7,16 +7,16 @@
         "HEURE DE DEBUT": "17:00:00",
         "DATE DE FIN": "2027-01-05",
         "HEURE DE FIN": "04:00:00",
-        "DATE DE LA DERNIERE MODIFICATION": "2026-12-27",
-        "HEURE DE LA DERNIERE MODIFICATION": "20:53:58",
+        "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+        "HEURE DE LA DERNIERE MODIFICATION": "13:21:36",
         "ANNEE": "Année inconnue",
         "SAISON": "Saison inconnue"
     },
     "MATCHES": [
         {
-            "NOM": "Quarterfinal 1: TBD vs TBD",
+            "NOM": "Quarterfinal 1: VOCA vs ELU",
             "TYPE": "Type de match inconnu",
-            "STATUT": "not_started",
+            "STATUT": "running",
             "LIVE SUPPORTÉ": false,
             "TYPE DE MATCH": "best_of",
             "NOMBRE DE PARTIES": 3,
@@ -27,19 +27,19 @@
             "DATE DE FIN": "2027-01-02",
             "HEURE DE FIN": "2027-01-02",
             "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:16:29",
+            "HEURE DE LA DERNIERE MODIFICATION": "17:06:21",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
             "TIER": "c",
             "STATISTIQUES DETAILLEES": true,
             "INFO DE STREAMING": {
-                "MAIN": null,
-                "LANGUE": null,
-                "LIEN BRUTE": null
+                "MAIN": false,
+                "LANGUE": "ru",
+                "LIEN BRUTE": "https://www.twitch.tv/lamm1k"
             }
         },
         {
-            "NOM": "Quarterfinal 2: TBD vs TBD",
+            "NOM": "Quarterfinal 2: LAG vs CCE",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -52,7 +52,7 @@
             "DATE DE FIN": "2027-01-02",
             "HEURE DE FIN": "2027-01-02",
             "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:16:56",
+            "HEURE DE LA DERNIERE MODIFICATION": "15:16:08",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
             "TIER": "c",
@@ -64,7 +64,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 3: TBD vs TBD",
+            "NOM": "Quarterfinal 3: WC vs N6",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -77,7 +77,7 @@
             "DATE DE FIN": "2027-01-02",
             "HEURE DE FIN": "2027-01-02",
             "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:17:15",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:22:44",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
             "TIER": "c",
@@ -89,7 +89,7 @@
             }
         },
         {
-            "NOM": "Quarterfinal 4: TBD vs TBD",
+            "NOM": "Quarterfinal 4: WaR vs REGAIN",
             "TYPE": "Type de match inconnu",
             "STATUT": "not_started",
             "LIVE SUPPORTÉ": false,
@@ -102,7 +102,7 @@
             "DATE DE FIN": "2027-01-03",
             "HEURE DE FIN": "2027-01-03",
             "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
-            "HEURE DE LA DERNIERE MODIFICATION": "09:17:29",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:22:56",
             "PRIZEPOOL": "Prizepool du tournoi inconnu",
             "SLUG": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
             "TIER": "c",
@@ -189,8 +189,664 @@
             }
         }
     ],
-    "EQUIPES": "Pas d'informations sur l'equipe",
-    "MEMBRES DE L'EQUIPE": "Pas d'informations sur l'equipe",
+    "EQUIPES": [
+        {
+            "ID": 132366,
+            "NOM": "LAG Gaming",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:09",
+            "ACRONYME": "LAG"
+        },
+        {
+            "ID": 133997,
+            "NOM": "regain",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:10",
+            "ACRONYME": "REGAIN"
+        },
+        {
+            "ID": 135273,
+            "NOM": "Wildcard",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:14:52",
+            "ACRONYME": "WC"
+        },
+        {
+            "ID": 136064,
+            "NOM": "Chicken Coop Esports",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:11",
+            "ACRONYME": "CCE"
+        },
+        {
+            "ID": 137510,
+            "NOM": "Voca",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:06",
+            "ACRONYME": "VOCA"
+        },
+        {
+            "ID": 139012,
+            "NOM": "Elusive",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:11",
+            "ACRONYME": "ELU"
+        },
+        {
+            "ID": 139158,
+            "NOM": "Without a Roof",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:19:07",
+            "ACRONYME": "WaR"
+        },
+        {
+            "ID": 139851,
+            "NOM": "N6 Esports",
+            "LOCALISATION": "US",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "13:21:36",
+            "ACRONYME": "N6"
+        }
+    ],
+    "MEMBRES DE L'EQUIPE": [
+        {
+            "EQUIPE": {
+                "ID": 132366,
+                "NOM": "LAG Gaming",
+                "LOCALISATION": "US",
+                "ACRONYME": "LAG",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:09"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 23743,
+                    "PSEUDO": "Bwills",
+                    "ROLE": null,
+                    "PRENOM": "Brendan",
+                    "NOM": "Williams",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-05-11",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:09"
+                },
+                {
+                    "ID": 23776,
+                    "PSEUDO": "djay",
+                    "ROLE": null,
+                    "PRENOM": "Jonathan",
+                    "NOM": "Dallal",
+                    "AGE": 33,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:08"
+                },
+                {
+                    "ID": 25284,
+                    "PSEUDO": "SLIGHT",
+                    "ROLE": null,
+                    "PRENOM": "Keller",
+                    "NOM": "Nilan",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-10-24",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:07"
+                },
+                {
+                    "ID": 32107,
+                    "PSEUDO": "Cryptic",
+                    "ROLE": null,
+                    "PRENOM": "Matthew",
+                    "NOM": "Whitmore",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-02-25",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:08"
+                },
+                {
+                    "ID": 39725,
+                    "PSEUDO": "Sandman",
+                    "ROLE": null,
+                    "PRENOM": "Justin",
+                    "NOM": "Saulle",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:08"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 133997,
+                "NOM": "regain",
+                "LOCALISATION": "US",
+                "ACRONYME": "REGAIN",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 26589,
+                    "PSEUDO": "grape",
+                    "ROLE": null,
+                    "PRENOM": "Brennan",
+                    "NOM": "Greer",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-12-08",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:09"
+                },
+                {
+                    "ID": 45989,
+                    "PSEUDO": "z0mb1e",
+                    "ROLE": null,
+                    "PRENOM": "Noah",
+                    "NOM": "Velez",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                },
+                {
+                    "ID": 48632,
+                    "PSEUDO": "sasha",
+                    "ROLE": null,
+                    "PRENOM": "Alexander",
+                    "NOM": "Burke",
+                    "AGE": 22,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:09"
+                },
+                {
+                    "ID": 48633,
+                    "PSEUDO": "Zucar",
+                    "ROLE": null,
+                    "PRENOM": "Eric",
+                    "NOM": "Zuccaro",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                },
+                {
+                    "ID": 57538,
+                    "PSEUDO": "fuzenko",
+                    "ROLE": null,
+                    "PRENOM": "Kyryl",
+                    "NOM": "Kotov",
+                    "AGE": 17,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "UA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 135273,
+                "NOM": "Wildcard",
+                "LOCALISATION": "US",
+                "ACRONYME": "WC",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:14:52"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 25059,
+                    "PSEUDO": "nEMANHA",
+                    "ROLE": null,
+                    "PRENOM": "Nemanja",
+                    "NOM": "Đukić",
+                    "AGE": 29,
+                    "DATE DE NAISSANCE": "1997-09-21",
+                    "NATIONALITE": "RS",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:14:51"
+                },
+                {
+                    "ID": 25202,
+                    "PSEUDO": "cxzi",
+                    "ROLE": null,
+                    "PRENOM": "Danny",
+                    "NOM": "Strzelczyk",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-06-15",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:14:52"
+                },
+                {
+                    "ID": 25316,
+                    "PSEUDO": "HexT",
+                    "ROLE": null,
+                    "PRENOM": "Jadan",
+                    "NOM": "Postma",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-10-30",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:14:51"
+                },
+                {
+                    "ID": 25333,
+                    "PSEUDO": "reck",
+                    "ROLE": null,
+                    "PRENOM": "Ethan",
+                    "NOM": "Serrano",
+                    "AGE": 23,
+                    "DATE DE NAISSANCE": "2003-11-22",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:14:50"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 136064,
+                "NOM": "Chicken Coop Esports",
+                "LOCALISATION": "US",
+                "ACRONYME": "CCE",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 27387,
+                    "PSEUDO": "Wolffe",
+                    "ROLE": null,
+                    "PRENOM": "Kyle",
+                    "NOM": "Greenfield",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-11-10",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                },
+                {
+                    "ID": 48477,
+                    "PSEUDO": "Drop",
+                    "ROLE": null,
+                    "PRENOM": "Evindar ",
+                    "NOM": "Isik",
+                    "AGE": 21,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                },
+                {
+                    "ID": 52283,
+                    "PSEUDO": "Crisp_cs",
+                    "ROLE": null,
+                    "PRENOM": "Chad",
+                    "NOM": "Bredeson",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                },
+                {
+                    "ID": 54468,
+                    "PSEUDO": "Fruitcupx",
+                    "ROLE": null,
+                    "PRENOM": "Gavin",
+                    "NOM": "Norman",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-03-20",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                },
+                {
+                    "ID": 59930,
+                    "PSEUDO": "jared",
+                    "ROLE": null,
+                    "PRENOM": "Jared",
+                    "NOM": "Habib",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 137510,
+                "NOM": "Voca",
+                "LOCALISATION": "US",
+                "ACRONYME": "VOCA",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 18354,
+                    "PSEUDO": "MarKE",
+                    "ROLE": null,
+                    "PRENOM": "Edgar",
+                    "NOM": "Maldonado",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-05-10",
+                    "NATIONALITE": "MX",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+                },
+                {
+                    "ID": 24106,
+                    "PSEUDO": "junior",
+                    "ROLE": null,
+                    "PRENOM": "Paytyn",
+                    "NOM": "Johnson",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": "2000-12-10",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+                },
+                {
+                    "ID": 27444,
+                    "PSEUDO": "snav",
+                    "ROLE": null,
+                    "PRENOM": "Wyatt",
+                    "NOM": "Phillippi",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-01-16",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+                },
+                {
+                    "ID": 27445,
+                    "PSEUDO": "dare",
+                    "ROLE": null,
+                    "PRENOM": "Derek",
+                    "NOM": "Brown",
+                    "AGE": 25,
+                    "DATE DE NAISSANCE": "2001-07-17",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:05"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139012,
+                "NOM": "Elusive",
+                "LOCALISATION": "US",
+                "ACRONYME": "ELU",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 20692,
+                    "PSEUDO": "Jonji",
+                    "ROLE": null,
+                    "PRENOM": "Jonathan",
+                    "NOM": "Carey",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-09-05",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                },
+                {
+                    "ID": 41662,
+                    "PSEUDO": "LittleBEER",
+                    "ROLE": null,
+                    "PRENOM": "Joshua",
+                    "NOM": "Stuckley",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:11"
+                },
+                {
+                    "ID": 44430,
+                    "PSEUDO": "Austin",
+                    "ROLE": null,
+                    "PRENOM": "Austin ",
+                    "NOM": "Meadows",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": "2002-06-02",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                },
+                {
+                    "ID": 55205,
+                    "PSEUDO": "Treehen",
+                    "ROLE": null,
+                    "PRENOM": "Tristin",
+                    "NOM": "Young",
+                    "AGE": 26,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                },
+                {
+                    "ID": 56490,
+                    "PSEUDO": "frizzy",
+                    "ROLE": null,
+                    "PRENOM": "Justin",
+                    "NOM": "Gillis",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:10"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139158,
+                "NOM": "Without a Roof",
+                "LOCALISATION": "US",
+                "ACRONYME": "WaR",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:19:07"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 17605,
+                    "PSEUDO": "steel",
+                    "ROLE": null,
+                    "PRENOM": "Joshua",
+                    "NOM": "Nissan",
+                    "AGE": 37,
+                    "DATE DE NAISSANCE": "1989-12-28",
+                    "NATIONALITE": "CA",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:07"
+                },
+                {
+                    "ID": 17656,
+                    "PSEUDO": "autimatic",
+                    "ROLE": null,
+                    "PRENOM": "Timothy",
+                    "NOM": "Ta",
+                    "AGE": 30,
+                    "DATE DE NAISSANCE": "1996-09-10",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+                },
+                {
+                    "ID": 17657,
+                    "PSEUDO": "Stewie2K",
+                    "ROLE": null,
+                    "PRENOM": "Jake",
+                    "NOM": "Yip",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-01-07",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:07"
+                },
+                {
+                    "ID": 17714,
+                    "PSEUDO": "Brehze",
+                    "ROLE": null,
+                    "PRENOM": "Vincent",
+                    "NOM": "Cayonte",
+                    "AGE": 28,
+                    "DATE DE NAISSANCE": "1998-05-22",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:06"
+                },
+                {
+                    "ID": 20561,
+                    "PSEUDO": "oSee",
+                    "ROLE": null,
+                    "PRENOM": "Josh",
+                    "NOM": "Ohm",
+                    "AGE": 27,
+                    "DATE DE NAISSANCE": "1999-05-31",
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:19:07"
+                }
+            ]
+        },
+        {
+            "EQUIPE": {
+                "ID": 139851,
+                "NOM": "N6 Esports",
+                "LOCALISATION": "US",
+                "ACRONYME": "N6",
+                "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                "HEURE DE LA DERNIERE MODIFICATION": "13:21:36"
+            },
+            "JOUEURS": [
+                {
+                    "ID": 59754,
+                    "PSEUDO": "sleepz0rk",
+                    "ROLE": null,
+                    "PRENOM": "Aibek",
+                    "NOM": "Zhumabekuly",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "KZ",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:21:35"
+                },
+                {
+                    "ID": 64000,
+                    "PSEUDO": "Jolts",
+                    "ROLE": null,
+                    "PRENOM": "Connor",
+                    "NOM": "Haines",
+                    "AGE": 24,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:21:35"
+                },
+                {
+                    "ID": 69441,
+                    "PSEUDO": "Michael Weki",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "CN",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:21:35"
+                },
+                {
+                    "ID": 69442,
+                    "PSEUDO": "atyla",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:21:36"
+                },
+                {
+                    "ID": 69516,
+                    "PSEUDO": "LiLScoop",
+                    "ROLE": null,
+                    "PRENOM": null,
+                    "NOM": null,
+                    "AGE": null,
+                    "DATE DE NAISSANCE": null,
+                    "NATIONALITE": "US",
+                    "EN ACTVITE": true,
+                    "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+                    "HEURE DE LA DERNIERE MODIFICATION": "13:21:35"
+                }
+            ]
+        }
+    ],
     "LIGUE": {
         "NOM": "BLAST Bounty",
         "DATE DE LA DERNIERE MODIFICATION": "2025-07-30",

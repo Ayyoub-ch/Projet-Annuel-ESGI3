@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900164,
+        "NOM": "Quarterfinal_3__TYLOO_vs_madlikewizards",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "10:13:26",
+        "DATE DE FIN": "2027-01-02",
+        "HEURE DE FIN": "11:31:37",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243255,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 1453,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "10:13:28",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "10:37:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3248,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243256,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2063,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "10:57:14",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "11:31:37",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 3248,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 3248,
+            "NOM": "TYLOO",
+            "LOCALISATION": "CN",
+            "ACRONYME": "TYLOO",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:42:21"
+        },
+        {
+            "ID": 126269,
+            "NOM": "madlikewizards",
+            "LOCALISATION": "AU",
+            "ACRONYME": null,
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "11:42:27"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 3248
+        },
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 126269
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22732,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "14:00:43",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5393,
+        "NOM": "Asian Champions League",
+        "DATE DE MODIFICATION": "2025-04-30",
+        "HEURE DE MODIFICATION": "12:09:45"
+    },
+    "SERIE": {
+        "ID": 11329,
+        "NOM": "Challenger season 1 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56"
+    }
+}
