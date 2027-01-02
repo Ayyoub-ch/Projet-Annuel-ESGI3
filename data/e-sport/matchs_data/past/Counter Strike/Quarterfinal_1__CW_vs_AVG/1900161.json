@@ -1,0 +1,118 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900161,
+        "NOM": "Quarterfinal_1__CW_vs_AVG",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:25:56",
+        "DATE DE FIN": "2027-01-02",
+        "HEURE DE FIN": "07:17:38",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243246,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 3675,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "05:26:00",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "06:27:15",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139702,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243247,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2560,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "06:34:58",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "07:17:39",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 139702,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 134264,
+            "NOM": "Chinggis Warriors",
+            "LOCALISATION": "MN",
+            "ACRONYME": "CW",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "06:55:55"
+        },
+        {
+            "ID": 139702,
+            "NOM": "Avengers",
+            "LOCALISATION": "CN",
+            "ACRONYME": "AVG",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:51:44"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 0,
+            "ID EQUIPE": 134264
+        },
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 139702
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22732,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "09:12:24",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5393,
+        "NOM": "Asian Champions League",
+        "DATE DE MODIFICATION": "2025-04-30",
+        "HEURE DE MODIFICATION": "12:09:45"
+    },
+    "SERIE": {
+        "ID": 11329,
+        "NOM": "Challenger season 1 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56"
+    }
+}

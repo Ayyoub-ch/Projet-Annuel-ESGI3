@@ -1,0 +1,133 @@
+{
+    "DONNEES GENERALES DU MATCH": {
+        "ID": 1900162,
+        "NOM": "Quarterfinal_2__5S_vs_THE",
+        "JEU VIDEO": "Counter Strike",
+        "VERSION ACTUELLE DU JEU": "Version indisponible",
+        "STATUT": "finished",
+        "NOMBRE DE PARTIE": 3,
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "07:41:40",
+        "DATE DE FIN": "2027-01-02",
+        "HEURE DE FIN": "10:04:52",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56",
+        "STATS DETAILLEES": true,
+        "LIVE": {
+            "SUPPORT": false,
+            "OUVERTURE": "Pas d'information sur l'ouverture"
+        },
+        "AVANTAGE DURANT LA PARTIE": "Pas d'avantage lors de la partie"
+    },
+    "PARTIES": [
+        {
+            "ID": 243249,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 1,
+            "STATUT": "finished",
+            "LONGUEUR": 2025,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "07:41:56",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "08:15:42",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138284,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243250,
+            "PARTIE FINIE": true,
+            "POSITION PARTIE": 2,
+            "STATUT": "finished",
+            "LONGUEUR": 2193,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "08:25:29",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "09:02:02",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 133900,
+            "TYPE DU VAINQUEUR": "Team"
+        },
+        {
+            "ID": 243251,
+            "PARTIE FINIE": false,
+            "POSITION PARTIE": 3,
+            "STATUT": "finished",
+            "LONGUEUR": 3288,
+            "DATE DE DEBUT DE PARTIE": "2027-01-02",
+            "HEURE DE DEBUT DE PARTIE": "09:10:04",
+            "DATE DE FIN DE PARTIE": "2027-01-02",
+            "HEURE DE FIN DE PARTIE": "10:04:52",
+            "DETAIL STAT": true,
+            "FORFAIT": false,
+            "ID DU VAINQUEUR": 138284,
+            "TYPE DU VAINQUEUR": "Team"
+        }
+    ],
+    "ADVERSAIRES": [
+        {
+            "ID": 138284,
+            "NOM": "5star",
+            "LOCALISATION": "MN",
+            "ACRONYME": "5S",
+            "DATE DE LA DERNIERE MODIFICATION": "2027-01-02",
+            "HEURE DE LA DERNIERE MODIFICATION": "09:12:24"
+        },
+        {
+            "ID": 133900,
+            "NOM": "The Huns Esports",
+            "LOCALISATION": "MN",
+            "ACRONYME": "THE",
+            "DATE DE LA DERNIERE MODIFICATION": "2026-12-30",
+            "HEURE DE LA DERNIERE MODIFICATION": "21:51:46"
+        }
+    ],
+    "RESULTATS": [
+        {
+            "SCORE": 2,
+            "ID EQUIPE": 138284
+        },
+        {
+            "SCORE": 1,
+            "ID EQUIPE": 133900
+        }
+    ],
+    "TOURNOI": {
+        "ID": 22732,
+        "NOM": "Playoffs",
+        "TYPE": "online",
+        "PAYS": null,
+        "REGION": "ASIA",
+        "TIER": "d",
+        "CASH PRIZE": null,
+        "VAINQUEUR": "Pas d'information sur le vainqueur du tournoi",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2027-01-02",
+        "HEURE DE MODIFICATION": "09:12:24",
+        "STATS DETAILLEES": true,
+        "LIVE SUPPORT": false
+    },
+    "LIGUE": {
+        "ID": 5393,
+        "NOM": "Asian Champions League",
+        "DATE DE MODIFICATION": "2025-04-30",
+        "HEURE DE MODIFICATION": "12:09:45"
+    },
+    "SERIE": {
+        "ID": 11329,
+        "NOM": "Challenger season 1 2027",
+        "ANNEE": 2027,
+        "VAINQUEUR": "Vainqueur iconnu",
+        "DATE DE DEBUT": "2027-01-02",
+        "HEURE DE DEBUT": "05:00:00",
+        "DATE DE FIN": "2027-01-04",
+        "HEURE DE FIN": "10:00:00",
+        "DATE DE MODIFICATION": "2026-12-27",
+        "HEURE DE MODIFICATION": "20:20:56"
+    }
+}
